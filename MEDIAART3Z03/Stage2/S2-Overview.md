@@ -28,11 +28,11 @@ The stage concludes with a **Class Exhibition and Final Portfolio**, where you w
 
 | Activity | Main focus |
 |---|---|
-| **W6 — Version 4: First Artistic Prototype** | Develop an initial working version of the artwork, integrating the conceptual framework and technical research. Document creative decisions, progress, and challenges. |
-| **W7–W8 — Midterm Production Review and Critique** | Present the first prototype, explain its conceptual and technical development, and receive structured feedback from peers and the instructor. |
-| **W10 — Version 5: Artistic Development and Second Prototype** | Revise and expand the artwork based on the midterm critique. Test artistic and technical decisions, address identified challenges, and document the development process. |
-| **W11 — Pre-Flight Critique and Feedback Session** | Present an almost-complete version of the artwork for formal critique, incorporating feedback received on Version 5. Focus on form, content, meaning, and technical execution to identify final revisions before the class exhibition. |
-| **W13 — Class Exhibition** | Install and publicly present the developed artwork in a shared class exhibition. Engage with audiences, observe how the work is experienced, and gather feedback to inform final revisions. |
+| **Version 4: First Artistic Prototype** | Develop an initial working version of the artwork, integrating the conceptual framework and technical research. Document creative decisions, progress, and challenges. |
+| **Midterm Production Review and Critique** | Present the first prototype, explain its conceptual and technical development, and receive structured feedback from peers and the instructor. |
+| **Version 5: Artistic Development and Second Prototype** | Revise and expand the artwork based on the midterm critique. Test artistic and technical decisions, address identified challenges, and document the development process. |
+| **Pre-Flight Critique and Feedback Session** | Present an almost-complete version of the artwork for formal critique, incorporating feedback received on Version 5. Focus on form, content, meaning, and technical execution to identify final revisions before the class exhibition. |
+| **Class Exhibition** | Install and publicly present the developed artwork in a shared class exhibition. Engage with audiences, observe how the work is experienced, and gather feedback to inform final revisions. |
 | **Final Portfolio** | Submit the completed artistic project with process documentation, relevant research, technical information, and a critical reflection on its development. |
 
 > Each activity contributes to the development of your final artwork. Keep your prototypes, project files, production records, documentation, critique notes, and revisions organized throughout the stage. These materials will support your Final Portfolio and help demonstrate how your work developed from the initial proposal to the completed artwork.

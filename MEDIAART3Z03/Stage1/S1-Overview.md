@@ -28,11 +28,11 @@ The stage concludes with a **Concept Proposal and Project Pitch**, bringing toge
 
 | Activity | Main focus |
 |---|---|
-| **W1 — Initial Project Ideas and Feedback Session** | Introduce preliminary artistic interests, ideas, possible media, and creative goals. Receive initial feedback from peers and the instructor before developing the research proposal. |
-| **W2 — Version 1: Artistic Research Direction** | Define a preliminary project direction, identify relevant artists and artworks, establish initial research questions, and gather sources. |
-| **W3 — Version 2: Critical Research and Analysis** | Analyze artistic references through form, content, meaning, and denotative/connotative analysis. Establish connections between artistic research and the proposed project. |
-| **W4 — Technical Research and Experimentation** | Research and learn an unfamiliar technology, technique, or workflow relevant to the proposed project. Produce practical tests, document the process and results, and identify technical challenges, creative possibilities, and necessary adjustments to the artistic direction. |
-| **W5 — Version 3: Concept Proposal and Project Pitch** | Present a developed artistic proposal connecting critical research, artistic references, and technical experimentation. Include a clear conceptual framework, preliminary sketches or experiments, technical requirements, and a production plan outlining the steps and resources needed to complete the project. Receive feedback to refine the proposal before production. |
+| **Initial Project Ideas and Feedback Session** | Introduce preliminary artistic interests, ideas, possible media, and creative goals. Receive initial feedback from peers and the instructor before developing the research proposal. |
+| **Version 1: Artistic Research Direction** | Define a preliminary project direction, identify relevant artists and artworks, establish initial research questions, and gather sources. |
+| **Version 2: Critical Research and Analysis** | Analyze artistic references through form, content, meaning, and denotative/connotative analysis. Establish connections between artistic research and the proposed project. |
+| **Technical Research and Experimentation** | Research and learn an unfamiliar technology, technique, or workflow relevant to the proposed project. Produce practical tests, document the process and results, and identify technical challenges, creative possibilities, and necessary adjustments to the artistic direction. |
+| **Version 3: Concept Proposal and Project Pitch** | Present a developed artistic proposal connecting critical research, artistic references, and technical experimentation. Include a clear conceptual framework, preliminary sketches or experiments, technical requirements, and a production plan outlining the steps and resources needed to complete the project. Receive feedback to refine the proposal before production. |
 
 > Each activity contributes to the development of your independent project. Keep your research notes, references, critical analyses, technical tests, sketches, experiments, and feedback organized so you can revisit and use them throughout Stage 2.
 
