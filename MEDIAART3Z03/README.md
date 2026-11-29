@@ -47,7 +47,7 @@ To access the booking system:
 
 ### Winter Break Activity
 
--[Dream Journal](Dream-Journal.md)
+- [Dream Journal](Dream-Journal.md)
 
 ### Course Project
 
