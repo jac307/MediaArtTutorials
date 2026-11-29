@@ -1,7 +1,8 @@
 
 [MEDIAART 3Z03](../README.md)
 
-# Dream Journal: Recording Dreams as Creative Material
+# Dream Journal
+## Recording Dreams as Creative Material
 
 ## Overview
 
