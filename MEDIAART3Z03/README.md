@@ -43,18 +43,18 @@ To access the booking system:
 </div>
 </details>
 
-# Assessments
+## Assessments
 
-## Winter Break Activity
+### Winter Break Activity
 
 -[Dream Journal](Dream-Journal.md)
 
-## Course Project
+### Course Project
 
 Throughout the course, students will develop an independent media arts project through two connected stages: **Critical Research and Artistic Direction** and **Technical Research and Artistic Production**. Through artistic research, experimentation with unfamiliar technologies, prototyping, and critique sessions, students will progressively develop and refine their work, culminating in a class exhibition and final portfolio.
 
-[Stage 1: Critical Research and Artistic Direction](Stage1/S1-Overview.md)
-[Stage 2: Technical Research and Artistic Production](Stage2/S2-Overview.md)
+- [Stage 1: Critical Research and Artistic Direction](Stage1/S1-Overview.md)
+- [Stage 2: Technical Research and Artistic Production](Stage2/S2-Overview.md)
 
 ________________________________________________________________________
 
