@@ -11,7 +11,7 @@ Dreams often contain unusual combinations of places, people, objects, sounds, an
 
 **Almost everyone dreams, but we do not always remember our dreams.** Dream recall varies between people and from one night to another. Forgetting dreams is normal, and keeping a journal can help develop the habit of paying attention to what remains after waking.
 
-For more information, see the [Sleep Foundation's overview of dreams](https://www.sleepfoundation.org/dreams) and the [Timeside dream journaling guide](https://timeside.com/blogs/guided-journaling/dream-journal-guide).
+> For more information, see the [Sleep Foundation's overview of dreams](https://www.sleepfoundation.org/dreams){:target="_blank"} and the [Timeside dream journaling guide](https://timeside.com/blogs/guided-journaling/dream-journal-guide){:target="_blank"}.
 
 ## Activity: Your Dream Journal
 
@@ -60,7 +60,7 @@ For example, you might write:
 
 Even a single word, drawing, or brief observation is useful. There is no expectation that you will remember dreams every morning.
 
-The [Timeside dream journaling guide](https://timeside.com/blogs/guided-journaling/dream-journal-guide) also recommends recording fragments and maintaining the habit even on mornings without dream recall.
+> The [Timeside dream journaling guide](https://timeside.com/blogs/guided-journaling/dream-journal-guide){:target="_blank"} also recommends recording fragments and maintaining the habit even on mornings without dream recall.
 
 ## Bringing your journal to class
 
@@ -72,15 +72,32 @@ Bring your notebook to our first class after the winter break. We will use the e
 
 ### Videos
 
-- [Dreams and creative inspiration](https://www.youtube.com/watch?v=q20CHT6zMtA)
-- [Starting a dream journal](https://www.youtube.com/watch?v=XS5smunKHAU)
+<iframe
+  style="width: 80%; aspect-ratio: 16 / 9; height: auto; display: block; margin: 20px auto;"
+  src="https://www.youtube.com/embed/q20CHT6zMtA"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
+
+<iframe
+  style="width: 80%; aspect-ratio: 16 / 9; height: auto; display: block; margin: 20px auto;"
+  src="https://www.youtube.com/embed/XS5smunKHAU"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
 
 ### Guides and examples
 
-- [Timeside — Dream Journaling Guide](https://timeside.com/blogs/guided-journaling/dream-journal-guide). A guide to recording dream fragments, developing a routine, and using prompts.
-- [Timeside — Dream Journal](https://timeside.com/products/dream-journal). An example of a structured journal with sections for dream descriptions, people, places, objects, emotions, and themes.
-- [Sleep Foundation — Dreams](https://www.sleepfoundation.org/dreams). Background information about dreaming and dream recall.
-- [American Psychological Association — Exploring Dreams](https://www.apa.org/news/podcasts/speaking-of-psychology/exploring-dreams.html). A discussion with dream researcher Antonio Zadra about dreaming and differences in dream recall.
+- [Timeside — Dream Journaling Guide](https://timeside.com/blogs/guided-journaling/dream-journal-guide){:target="_blank"}. A guide to recording dream fragments, developing a routine, and using prompts.
+- [Timeside — Dream Journal](https://timeside.com/products/dream-journal){:target="_blank"}. An example of a structured journal with sections for dream descriptions, people, places, objects, emotions, and themes.
+- [Sleep Foundation — Dreams](https://www.sleepfoundation.org/dreams){:target="_blank"}. Background information about dreaming and dream recall.
+- [American Psychological Association — Exploring Dreams](https://www.apa.org/news/podcasts/speaking-of-psychology/exploring-dreams.html){:target="_blank"}. A discussion with dream researcher Antonio Zadra about dreaming and differences in dream recall.
 
 ---
 
