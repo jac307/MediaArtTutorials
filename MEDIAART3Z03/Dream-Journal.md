@@ -16,23 +16,23 @@ Dreams often contain unusual combinations of places, people, objects, sounds, an
 
 ## Activity: Your Dream Journal
 
-During the winter break, you will receive a notebook to use as your personal dream journal. Your goal is to **record something every morning**, whether you remember a complete dream, a small fragment, or nothing at all.
+Before the winter break, you will receive a notebook to use as your personal dream journal. Your goal is to **record something every morning**, whether you remember a complete dream, a small fragment, or nothing at all.
 
 This is an exercise in observation, memory, and imagination. You do not need to interpret your dreams, write complete stories, or create polished drawings.
 
 ### How to keep your journal
 
-1. **Prepare your notebook before going to sleep.** Keep it beside your bed with a pen or pencil, within easy reach.
+1. **<span style="color: #8B0000;">Prepare your notebook before going to sleep.</span>** Keep it beside your bed with a pen or pencil, within easy reach.
 
-2. **Write immediately after waking up.** Before checking your phone, looking at other things, talking to someone, or beginning your morning routine, reach for your notebook and try to recall your dream.
+2. **<span style="color: #8B0000;">Write immediately after waking up.</span>** Before checking your phone, looking at other things, talking to someone, or beginning your morning routine, reach for your notebook and try to recall your dream.
 
-3. **Record whatever you remember.** Start with the first image, feeling, sound, place, person, or event that comes to mind. Write freely without worrying about grammar, organization, or whether the dream makes sense.
+3. **<span style="color: #8B0000;">Record whatever you remember.</span>** Start with the first image, feeling, sound, place, person, or event that comes to mind. Write freely without worrying about grammar, organization, or whether the dream makes sense.
 
-4. **If you cannot remember a dream, write anyway.** Describe how you feel when you wake up, a colour that comes to mind, a sensation, a word, or an image. You can also simply write that you do not remember anything. The important part is maintaining the practice.
+4. **<span style="color: #8B0000;">If you cannot remember a dream, write anyway.</span>** Describe how you feel when you wake up, a colour that comes to mind, a sensation, a word, or an image. You can also simply write that you do not remember anything. The important part is maintaining the practice.
 
-5. **Add the date to every entry.** Once you have attempted to recall and record your dream, write the date so you can follow your entries throughout the break.
+5. **<span style="color: #8B0000;">Add the date to every entry.</span>** Once you have attempted to recall and record your dream, write the date so you can follow your entries throughout the break.
 
-6. **Use any language or creative format.** You can write in your preferred language, draw, sketch, create diagrams, use symbols, or combine words and images. Your journal does not need to follow a fixed structure.
+6. **<span style="color: #8B0000;">Use any language or creative format.</span>** You can write in your preferred language, draw, sketch, create diagrams, use symbols, or combine words and images. Your journal does not need to follow a fixed structure.
 
 ### What can you record?
 
