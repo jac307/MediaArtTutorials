@@ -22,7 +22,7 @@ This is an exercise in observation, memory, and imagination. You do not need to 
 
 ### How to keep your journal
 
-1. **<span style="color: #8B0000;">Prepare your notebook before going to sleep.</span>** Keep it beside your bed with a pen or pencil, within easy reach.
+1. **<span style="color: #000000;">Prepare your notebook before going to sleep.</span>** Keep it beside your bed with a pen or pencil, within easy reach.
 
 2. **<span style="color: #8B0000;">Write immediately after waking up.</span>** Before checking your phone, looking at other things, talking to someone, or beginning your morning routine, reach for your notebook and try to recall your dream.
 
@@ -30,9 +30,9 @@ This is an exercise in observation, memory, and imagination. You do not need to 
 
 4. **<span style="color: #8B0000;">If you cannot remember a dream, write anyway.</span>** Describe how you feel when you wake up, a colour that comes to mind, a sensation, a word, or an image. You can also simply write that you do not remember anything. The important part is maintaining the practice.
 
-5. **<span style="color: #8B0000;">Add the date to every entry.</span>** Once you have attempted to recall and record your dream, write the date so you can follow your entries throughout the break.
+5. **<span style="color: #000000;">Add the date to every entry.</span>** Once you have attempted to recall and record your dream, write the date so you can follow your entries throughout the break.
 
-6. **<span style="color: #8B0000;">Use any language or creative format.</span>** You can write in your preferred language, draw, sketch, create diagrams, use symbols, or combine words and images. Your journal does not need to follow a fixed structure.
+6. **<span style="color: #000000;">Use any language or creative format.</span>** You can write in your preferred language, draw, sketch, create diagrams, use symbols, or combine words and images. Your journal does not need to follow a fixed structure.
 
 ### What can you record?
 
