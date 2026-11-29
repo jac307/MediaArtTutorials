@@ -36,8 +36,8 @@ The materials support students who are learning a tool or process for the first 
 ### Third-Year Courses
 
 - [IARTS 3MD3 - Making Art 4: Key Issues of Equity, Diversity, and Inclusion in the Arts](IARTS3MD3/README.md)
-
-<!-- - [MEDIAART 3I03 — Narrative Strategies](MEDIAART3I03/README.md) -->
+- [MEDIAART 3I03 — Narrative Strategies](MEDIAART3I03/README.md)
+- [MEDIAART 3Z03 - Production and Critique](MEDIAART3Z03/README.md)
 
 ---
 
