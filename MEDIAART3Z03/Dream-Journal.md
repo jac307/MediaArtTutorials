@@ -7,8 +7,7 @@
 <img
   src="imgs/00-dream-journal.jpg"
   alt="Example of dream journal that will be given to students"
-  style="display: block; width: 80%; max-width: 100%; height: auto; margin: 20px auto;"
->
+  style="display: block; width: 80%; max-width: 100%; height: auto; margin: 20px auto;" >
 
 ## Overview
 
