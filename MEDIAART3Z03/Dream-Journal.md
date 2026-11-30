@@ -4,6 +4,12 @@
 # Dream Journal
 ## Recording Dreams as Creative Material
 
+<img
+  src="00-dream-journal.jpg"
+  alt="Example of dream journal that will be given to students"
+  style="display: block; width: 80%; max-width: 100%; height: auto; margin: 20px auto;"
+>
+
 ## Overview
 
 A **dream journal** is a notebook used to record dreams, images, emotions, sensations, and thoughts remembered upon waking. Keeping a dream journal can help artists observe their imagination, notice recurring visual elements, and collect unexpected ideas that may inspire future creative work.
