@@ -56,9 +56,9 @@ To access the booking system:
 
 ---
 
-<!-- ## Grading & Expectations (Maintenance-Based System)
+## Grading system
 
-This course uses a **maintenance-based grading system**. All students begin the term at **100 points**, and grades are maintained through **consistent engagement, preparation, and completion of process work**. -->
+Your course grade is based on four equally weighted areas: **Consistent Engagement (25%)**, **Creative Work (25%)**, **Collaboration (25%)**, and **Artistic Development (25%)**. You will receive a **midterm assessment worth 50%** and a **final assessment worth 50%**, each using its corresponding rubric.
 
 ________________________________________________________________________
 
