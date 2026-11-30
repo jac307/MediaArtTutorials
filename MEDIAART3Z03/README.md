@@ -43,6 +43,8 @@ To access the booking system:
 </div>
 </details>
 
+---
+
 ## Assessments
 
 ### Winter Break Activity
