@@ -51,7 +51,7 @@ If you need some guidance, consider the following elements:
 
 You can also give your dream a title, describe its atmosphere, or create a drawing of one memorable detail.
 
-> These prompts are optional. You can develop your own system as you become more comfortable with the activity. You can also have a format but only complete the sections you remember and leave empty others that you don't. 
+> **These prompts are optional.** You can develop your own system as you become more comfortable with the activity. You can also have a format but only complete the sections you remember and leave empty others that you don't. 
 
 ### What if you do not remember anything?
 
