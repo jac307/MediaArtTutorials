@@ -23,7 +23,7 @@ Your ideas do not need to be fully developed or finalized. You will have opportu
 
 <div class="section-content" markdown="1">
 
-## Step 1: Develop your initial project idea
+## <span class="step-label">Step 1:</span> Develop your initial project idea
 
 Create a document outlining your preliminary ideas for an independent media arts project. **Address the four elements below** using short paragraphs, keywords, and relevant visual references.
 
@@ -107,7 +107,7 @@ A **technology or technique** refers to a tool, process, or workflow you want to
 
 > **Important:** These are preliminary ideas. You do not need a finalized concept, confirmed medium, or complete technical plan. Your artistic direction may change as you conduct research and receive feedback.
 
-## Step 2: Create a Moodboard
+## <span class="step-label">Step 2:</span> Create a Moodboard
 
 Using the initial ideas developed in Step 1, design **one slide (16:9 format)** that visually communicates your proposed artistic direction.
 
@@ -126,7 +126,7 @@ Your moodboard must combine images, visual references, and short written descrip
 </div>
 </details>
 
-## Submission
+### <span class="step-label">Submission</span>
 
 Submit **two PDF files** to the corresponding assignment folder on **Avenue to Learn** before your scheduled presentation:
 
