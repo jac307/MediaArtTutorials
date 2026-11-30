@@ -11,8 +11,6 @@ Your ideas do not need to be fully developed or finalized. You will have opportu
 
 ---
 
-**Complete the following in preparation for the first class/session:**
-
 <details class="tutorial-section" markdown="1">
 <summary>
   <span class="section-title" role="heading" aria-level="3">Prepare Your Initial Project Ideas</span>
@@ -107,6 +105,8 @@ A **technology or technique** refers to a tool, process, or workflow you want to
 
 > **Important:** These are preliminary ideas. You do not need a finalized concept, confirmed medium, or complete technical plan. Your artistic direction may change as you conduct research and receive feedback.
 
+---
+
 ## <span class="step-label">Step 2:</span> Create a Moodboard
 
 Using the initial ideas developed in Step 1, design **one slide (16:9 format)** that visually communicates your proposed artistic direction.
@@ -128,7 +128,7 @@ Your moodboard must combine images, visual references, and short written descrip
 
 ### <span class="step-label">Submission</span>
 
-Submit **two PDF files** to the corresponding assignment folder on **Avenue to Learn** before your scheduled presentation:
+Submit **two PDF files** to the corresponding assignment folder on **Avenue to Learn** <span class="step-label">before the first class</span>:
 
 1. **Initial Project Ideas Document:** Your written responses to the four elements outlined in Step 1, including artistic references.
 2. **Moodboard Slide:** One slide (16:9 format) visually communicating your initial artistic direction, as described in Step 2.
@@ -140,8 +140,6 @@ Submit **two PDF files** to the corresponding assignment folder on **Avenue to L
 > **Important:** All submitted files must follow the required **file naming protocol and submission formats**. Incorrectly named files, missing files, or submissions in formats other than those specified will result in point deductions.
 
 ---
-
-**Read the following information to prepare for the first class/session:**
 
 <details class="tutorial-section" markdown="1">
 <summary>
@@ -167,6 +165,8 @@ As a Presenter, you will introduce your initial project ideas using your moodboa
 - Finish with one or two questions you would like your peers to consider.
 - **Lead your own feedback session** by inviting questions, comments, and suggestions from your classmates.
 
+---
+
 ## <span class="step-label">Responders</span> (3 minutes)
 
 As a Responder, your role is to listen actively, ask questions, and provide constructive comments that help the Presenter explore their artistic direction.
@@ -174,8 +174,6 @@ As a Responder, your role is to listen actively, ask questions, and provide cons
 **All students must put away their computers, cellphones, and other electronic devices during the presentation and feedback session**, except when required for approved accommodations. Unauthorized device use will result in the loss of participation points for that session, and students will be instructed to put their devices away for the remainder of the activity.
 
 > Your attention and active participation are essential to creating a respectful and productive environment for artistic critique.
-
----
 
 ### Feedback procedure
 
@@ -194,6 +192,8 @@ At this early stage, you are encouraged to **use your own vocabulary and observa
 - **Questions and suggestions:** What could the Presenter explore, clarify, or reconsider as they begin their research?
 
 **All students are expected to participate as Responders**, even when they are not among the two initially selected.
+
+---
 
 ## Feedback expectations
 
