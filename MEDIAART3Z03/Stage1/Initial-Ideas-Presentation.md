@@ -11,6 +11,18 @@ Your ideas do not need to be fully developed or finalized. You will have opportu
 
 ---
 
+**Complete the following in preparation for the first class/session:**
+
+<details class="tutorial-section" markdown="1">
+<summary>
+  <span class="section-title" role="heading" aria-level="3">Prepare Your Initial Project Ideas</span>
+  <span class="section-description">
+    Develop a document outlining your initial artistic ideas and create a one-slide moodboard to communicate them visually.
+  </span>
+</summary>
+
+<div class="section-content" markdown="1">
+
 ## Step 1: Develop your initial project idea
 
 Create a document outlining your preliminary ideas for an independent media arts project. **Address the four elements below** using short paragraphs, keywords, and relevant visual references.
@@ -23,8 +35,6 @@ Create a document outlining your preliminary ideas for an independent media arts
 | **4. Artistic inspirations (2–4)** | Select 2–4 relevant artworks or creative projects. Include the artist or creator, title, year (if available), and an image or link. Briefly explain which conceptual, formal, or technical elements interest you. |
 
 > **Important:** These are preliminary ideas. You do not need a finalized concept, confirmed medium, or complete technical plan. Your artistic direction may change as you conduct research and receive feedback.
-
----
 
 ## Step 2: Create a Moodboard
 
@@ -42,9 +52,10 @@ Your moodboard must combine images, visual references, and short written descrip
 
 > You may use PowerPoint, Google Slides, Canva, Adobe Illustrator, or another design application.
 
----
+</div>
+</details>
 
-### Step 3: Submission
+## Submission
 
 Submit **two PDF files** to the corresponding assignment folder on **Avenue to Learn** before your scheduled presentation:
 
@@ -59,13 +70,21 @@ Submit **two PDF files** to the corresponding assignment folder on **Avenue to L
 
 ---
 
-## In-Person Presentation and Feedback Session
+<details class="tutorial-section" markdown="1">
+<summary>
+  <span class="section-title" role="heading" aria-level="3">In-Person Presentation and Feedback Session</span>
+  <span class="section-description">
+    Present your initial project ideas in 2 minutes, followed by 3 minutes of peer feedback and questions.
+  </span>
+</summary>
+
+<div class="section-content" markdown="1">
 
 Each student will have **5 minutes total**: 2 minutes to present their initial project ideas and 3 minutes for questions, comments, and feedback.
 
 During this activity, students will participate in two roles: **Presenter** and **Responder**.
 
-### Presenter (2 minutes)
+## Presenter (2 minutes)
 
 As a Presenter, you will introduce your initial project ideas using your moodboard.
 
@@ -75,22 +94,21 @@ As a Presenter, you will introduce your initial project ideas using your moodboa
 - Finish with one or two questions you would like your peers to consider.
 - **Lead your own feedback session** by inviting questions, comments, and suggestions from your classmates.
 
-
-### Responders (3 minutes)
+## Responders (3 minutes)
 
 As a Responder, your role is to listen actively, ask questions, and provide constructive comments that help the Presenter explore their artistic direction.
 
-**All students must put away their computers, cellphones, and other electronic devices during the presentation and feedback session.** Students who use these devices without permission will lose all of their participation points (for the session) and may be asked to give them away to the instructor for the remainder of the session.
+**All students must put away their computers, cellphones, and other electronic devices during the presentation and feedback session**, except when required for approved accommodations. Unauthorized device use will result in the loss of participation points for that session, and students will be instructed to put their devices away for the remainder of the activity.
 
 > Your attention and active participation are essential to creating a respectful and productive environment for artistic critique.
 
-**Feedback procedure:**
+### Feedback procedure
 
 1. Before each presentation, the instructor will select **two students to serve as initial Responders**.
 2. Following the presentation, these two students will provide the first comments or questions.
 3. The Presenter will then open the discussion to the rest of the class, inviting additional questions, comments, and suggestions.
 
-**What should Responders address?**
+### What should Responders address?
 
 At this early stage, you are encouraged to **use your own vocabulary and observations**. You do not need to apply formal artistic terminology yet. Consider the following:
 
@@ -102,7 +120,7 @@ At this early stage, you are encouraged to **use your own vocabulary and observa
 
 **All students are expected to participate as Responders**, even when they are not among the two initially selected.
 
-### Feedback expectations
+## Feedback expectations
 
 - Be respectful, specific, and constructive.
 - Explain your observations rather than simply saying that you like or dislike an idea.
@@ -110,6 +128,9 @@ At this early stage, you are encouraged to **use your own vocabulary and observa
 - Remember that these are preliminary ideas. The purpose is to explore creative possibilities, not evaluate a finished project.
 
 **Presenters should take notes on the feedback they receive**, as it will help inform their artistic research direction in Version 1.
+
+</div>
+</details>
 
 ---
 
