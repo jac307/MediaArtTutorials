@@ -29,11 +29,11 @@ This is an exercise in observation, memory, and imagination. You do not need to 
 
 1. **Prepare your notebook before going to sleep** Keep it beside your bed with a pen or pencil, within easy reach.
 
-2. ***Write immediately after waking up*** Before checking your phone, looking at other things, talking to someone, or beginning your morning routine, reach for your notebook and try to recall your dream.
+2. **Write immediately after waking up** Before checking your phone, looking at other things, talking to someone, or beginning your morning routine, reach for your notebook and try to recall your dream.
 
-3. ***Record whatever you remember.*** Start with the first image, feeling, sound, place, person, or event that comes to mind. Write freely without worrying about grammar, organization, or whether the dream makes sense.
+3. **Record whatever you remember.** Start with the first image, feeling, sound, place, person, or event that comes to mind. Write freely without worrying about grammar, organization, or whether the dream makes sense.
 
-4. ***If you cannot remember a dream, write anyway.*** Describe how you feel when you wake up, a colour that comes to mind, a sensation, a word, or an image. You can also simply write that you do not remember anything. The important part is maintaining the practice.
+4. **If you cannot remember a dream, write anyway.** Describe how you feel when you wake up, a colour that comes to mind, a sensation, a word, or an image. You can also simply write that you do not remember anything. The important part is maintaining the practice.
 
 5. **Add the date to every entry.>** Once you have attempted to recall and record your dream, write the date so you can follow your entries throughout the break.
 
