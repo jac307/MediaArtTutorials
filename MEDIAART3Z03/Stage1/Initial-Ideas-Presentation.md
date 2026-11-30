@@ -175,6 +175,8 @@ As a Responder, your role is to listen actively, ask questions, and provide cons
 
 > Your attention and active participation are essential to creating a respectful and productive environment for artistic critique.
 
+---
+
 ### Feedback procedure
 
 1. Before each presentation, the instructor will select **two students to serve as initial Responders**.
