@@ -157,7 +157,7 @@ Each student will have **5 minutes total**: 2 minutes to present their initial p
 
 During this activity, students will participate in two roles: **Presenter** and **Responder**.
 
-## Presenter (2 minutes)
+## <span class="step-label">Presenters</span> (2 minutes)
 
 As a Presenter, you will introduce your initial project ideas using your moodboard.
 
@@ -167,7 +167,7 @@ As a Presenter, you will introduce your initial project ideas using your moodboa
 - Finish with one or two questions you would like your peers to consider.
 - **Lead your own feedback session** by inviting questions, comments, and suggestions from your classmates.
 
-## Responders (3 minutes)
+## <span class="step-label">Responders</span> (3 minutes)
 
 As a Responder, your role is to listen actively, ask questions, and provide constructive comments that help the Presenter explore their artistic direction.
 
