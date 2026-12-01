@@ -41,6 +41,11 @@ This is an exercise in observation, memory, and imagination. You do not need to 
 
 ### What can you record?
 
+<img
+  src="imgs/01-journal-pages.jpg"
+  alt="Example of dream journal that will be given to students"
+  style="display: block; width: 100%; max-width: 100%; height: auto; margin: 20px auto;" >
+
 If you need some guidance, consider the following elements:
 
 - **Dream recap:** What happened? Can you remember a particular scene or sequence?
