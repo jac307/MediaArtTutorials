@@ -52,6 +52,7 @@ Dreams often contain unusual combinations of places, people, objects, sounds, an
 Before the winter break, you will receive a notebook to use as your personal dream journal. Your goal is to **record something every morning**, whether you remember a complete dream, a small fragment, or nothing at all.
 
 This is an exercise in observation, memory, and imagination. You do not need to interpret your dreams, write complete stories, or create polished drawings.
+</div>
 
 ### How to keep your journal
 
@@ -66,8 +67,6 @@ This is an exercise in observation, memory, and imagination. You do not need to 
 5. **Add the date to every entry.** Once you have attempted to recall and record your dream, write the date so you can follow your entries throughout the break.
 
 6. **Use any language or creative format.** You can write in your preferred language, draw, sketch, create diagrams, use symbols, or combine words and images. Your journal does not need to follow a fixed structure.
-
-</div>
 
 ### What can you record?
 
