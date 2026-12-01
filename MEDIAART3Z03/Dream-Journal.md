@@ -21,9 +21,25 @@ Dreams often contain unusual combinations of places, people, objects, sounds, an
 
 ## Activity: Your Dream Journal
 
-Before the winter break, you will receive a notebook to use as your personal dream journal. Your goal is to **record something every morning**, whether you remember a complete dream, a small fragment, or nothing at all.
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 1.5rem;">
+  <div style="flex: 0 1 240px;">
+    <img
+      src="imgs/02-journal-photo.JPG"
+      alt="Dream journal"
+      style="display: block; width: 100%; height: auto;"
+    >
+  </div>
 
-This is an exercise in observation, memory, and imagination. You do not need to interpret your dreams, write complete stories, or create polished drawings.
+  <div style="flex: 1 1 300px; min-width: 0;">
+    <p>
+      Before the winter break, you will receive a notebook to use as your personal dream journal. Your goal is to <strong>record something every morning</strong>, whether you remember a complete dream, a small fragment, or nothing at all.
+    </p>
+
+    <p>
+      This is an exercise in observation, memory, and imagination. You do not need to interpret your dreams, write complete stories, or create polished drawings.
+    </p>
+  </div>
+</div>
 
 ### How to keep your journal
 
