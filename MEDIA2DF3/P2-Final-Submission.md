@@ -22,16 +22,6 @@ Your final grade will consider the complete development of the project, includin
 - Exhibition presentation
 - Quality and consistency of the final documentation
 
-## Accessibility and participation options
-
-- Partners may divide mounting, installation, photography, documentation, and visitor-engagement responsibilities according to their strengths and access needs. Record each student’s contributions.
-- You may use prepared notes, written or digital supporting material, assistive technology, or another agreed communication method when discussing the work.
-- If cutting, mounting, lifting, installation, standing for long periods, speaking with visitors, photography, or another required process creates an access barrier, contact the instructor early to arrange an equivalent role.
-- Keep exhibition travel paths, entrances, doors, and signs clear. Secure work and materials so they do not create trip, sharp-edge, or falling-object hazards.
-- Make the final PDF text-based where possible. Use readable type, strong contrast, descriptive headings, a logical reading order, and captions or image descriptions.
-
-> The required **Printing Session** takes place during **Week 12**. Review the Printing Session instructions in [Part 2 – In-Class Work II](P2-InClassWork-II.md) before preparing the final exhibition.
-
 ---
 
 <!-- 
@@ -50,7 +40,7 @@ PART 1
 
 <div class="section-content" markdown="1">
 
-After the Printing Session, your pair will receive the final prints produced on the **22 × 30 in Somerset sheet**.
+After the Printing Session, your pair will receive the final prints.
 
 The complete printed series includes:
 
@@ -75,7 +65,6 @@ Consider:
 - Visual hierarchy
 - Relationship between images
 - Overall silhouette
-
 
 You may use external mounting materials such as:
 
@@ -180,7 +169,6 @@ Maintain consistency throughout the document in:
 - Spacing
 - Visual consistency
 
-
 ---
 
 #### 1. Create a title page
@@ -252,7 +240,6 @@ Explain how the images work collectively through elements such as:
 - Repetition and variation
 - Overall visual style
 
-
 Discuss how the four individual interpretations and the original photograph create a **cohesive series while maintaining distinct visual approaches**.
 
 > The collective reflection should explain both the **connections and differences between the five images**, and how these relationships strengthen the overall concept of the project.
@@ -315,7 +302,6 @@ Consider consistency in:
 - Framing
 - Perspective
 - Image quality
-
 
 The photographs should clearly show the work rather than unrelated activity in the space.
 

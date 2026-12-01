@@ -205,7 +205,7 @@ Import the final versions of all five images in a row:
 2. Student 1 – Abstract Composition
 3. Student 2 – Realistic or Figurative Composition
 4. Student 2 – Abstract Composition
-5. Original photograph
+5. Original photograph (record the credits of the author)
 
 For the four student compositions:
 
@@ -217,6 +217,8 @@ For the four student compositions:
 > Leave at least 4 inches in-between compositions + at least 2 inches on the edges. 
 
 #### Original photograph
+
+> Record the credits of the original photo: author + source.
 
 Select a **high-quality photograph** of the assigned animal with enough resolution for the final print size.
 

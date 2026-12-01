@@ -74,8 +74,7 @@ To access the booking system:
 ## General activities
 
 - [Student-Led Critical Discussion — teams of three](Presentations.md)
-
-<!-- - [Class Exhibition](Class-Exhibition.md) -->
+- [Class Exhibition](Class-Exhibition.md)
 
 ---
 
