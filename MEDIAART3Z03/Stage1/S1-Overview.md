@@ -15,9 +15,8 @@ The stage concludes with a **Concept Proposal and Project Pitch**, bringing toge
 
 ## Project index
 
-- [Initial Project Ideas and Feedback Session](Initial-Ideas-Presentation.md)
-
 <!--
+- [Initial Project Ideas and Feedback Session](Initial-Ideas-Presentation.md)
 - [Version 1: Artistic Research Direction](Version1-Artistic-Research-Direction.md)
 - [Version 2: Critical Research and Analysis](Version2-Critical-Research-and-Analysis.md)
 - [Technical Research and Experimentation](Technical-Research-and-Experimentation.md)
