@@ -58,7 +58,9 @@ To access the booking system:
 
 ## Grading system
 
-Your course grade is based on four equally weighted areas: **Consistent Engagement (25%)**, **Creative Work (25%)**, **Collaboration (25%)**, and **Artistic Development (25%)**. You will receive a **midterm assessment worth 50%** and a **final assessment worth 50%**, each using its corresponding rubric.
+Your course grade is based on four equally weighted areas: **Consistent Engagement (25%)**, **Creative Work (25%)**, **Collaboration (25%)**, and **Artistic Development (25%)**.  
+
+You will receive a **midterm assessment worth 50%** and a **final assessment worth 50%**, each using its corresponding rubric.
 
 ________________________________________________________________________
 
