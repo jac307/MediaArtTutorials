@@ -1,15 +1,8 @@
 # MEDIAART 2DF3 – Design Fundamentals
 
-This studio course introduces the fundamentals of visual design through weekly hands-on exercises and guided projects. You will work with digital and physical tools while developing skills in composition, colour, typography, layout, and visual communication.
+This studio course introduces the **fundamentals of visual design through weekly hands-on exercises and guided projects**. You will work with digital and physical tools while developing skills in composition, colour, typography, layout, and visual communication.
 
 > Tutorial links may be available only while the course is in session.
-
-## Accessibility and learning support
-
-- The written instructions contain the required information. Linked tutorials provide additional demonstrations.
-- You may use keyboard navigation, screen readers, screen magnification, adapted input devices, colour-identification tools, or other assistive technology.
-- If a tutorial, document, laboratory, piece of equipment, or required process creates an access barrier, contact the instructor to request an accessible format or equivalent method.
-- Do not rely on colour alone when organizing or communicating information.
 
 ## Course resources
 
