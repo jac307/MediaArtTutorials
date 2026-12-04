@@ -21,8 +21,11 @@ The materials support students who are learning a tool or process for the first 
 
 ## Course Resources
 
-<!-- ### First-Year Courses
+### First-Year Courses
 
+- [MEDIAART 1A03 — Media Arts](MEDIA1A03/README.md)
+
+<!-- 
 - [ART 1TI3 — Making Art and Understanding Technology and Images](ART1TI3/README.md)
 - [IARTS 1T03 — Story and Design in Theatre and Film](IARTS1T03/README.md) -->
 
