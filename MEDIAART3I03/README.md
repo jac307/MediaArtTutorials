@@ -51,8 +51,8 @@ To access the booking system:
 
 ### Course Projects
 
-- [Project 1 - Individual Project: Autobiographical Documentary](P1/P1-Overview.md)
-- [Project 2 - Group Project: Performative Storytelling](P2/P2-Overview.md)
+<!-- - [Project 1 - Individual Project: Autobiographical Documentary](P1/P1-Overview.md)
+- [Project 2 - Group Project: Performative Storytelling](P2/P2-Overview.md) -->
 
 ---
 
