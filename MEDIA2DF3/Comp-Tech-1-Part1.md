@@ -8,16 +8,6 @@
 
 Design and create **three black-and-white vector compositions** by building, repeating, and systematically altering a super-unit.
 
-Each composition must combine:
-
-- **One assigned Interrelationship of Form**
-- **One assigned principle from Wucius Wong**
-- **One spatial focus adapted from Timothy Samara’s “Form and Space”**
-- **One repetition grid and one grid structure**
-- **One super-unit repeated and altered across the complete composition**
-
-## Activity overview
-
 - **Outputs:** Three planning sketches and three digital compositions
 - **Interrelationships:** Touching, Overlapped, and Interpenetration
 - **Wong principles:** Repetition, Structure, Similarity, and Gradation
@@ -26,13 +16,6 @@ Each composition must combine:
 - **Shapes:** Geometric shapes only
 - **Colour:** Black and white only
 - **Software:** Adobe Illustrator
-
-## Accessibility and learning support
-
-- The written instructions on this page contain the required steps. Embedded tutorials provide additional demonstrations.
-- You may use zoom, screen magnification, keyboard navigation, adapted input devices, or other assistive technology.
-- If sketching, using Illustrator, or completing another required process creates an access barrier, contact the instructor to arrange an alternative method that demonstrates the same learning outcomes.
-- When preparing the sketches PDF, make each page upright, clearly focused, well lit, and easy to enlarge.
 
 ## Complete the activity in four stages
 
