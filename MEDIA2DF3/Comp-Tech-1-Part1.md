@@ -325,7 +325,7 @@ Ask the instructor for feedback before creating the final digital compositions.
 
 Create one separate Adobe Illustrator file for each composition.
 
-#### Set up the Illustrator files
+### Set up the Illustrator files
 
 Use the following settings:
 
@@ -338,9 +338,9 @@ Use the following settings:
 
 Create and name these layers:
 
-1. **Guides** — grid, margins, and construction lines
+1. **Guides** — non-printing grid, margins, and construction lines
 2. **Composition** — super-units and final vector forms
-3. **Background** — black or white background field
+3. **Background** — black or white background field and visible grid structures
 
 Use these working filenames:
 
@@ -348,17 +348,17 @@ Use these working filenames:
 - `Lastname-Firstname-CompTech1-Part1-2.ai`
 - `Lastname-Firstname-CompTech1-Part1-3.ai`
 
-##### Illustrator document setup
+#### Illustrator document setup
 
 > **Required tutorial:** Follow this tutorial step by step. It includes the required document settings, **margin guides**, bleed, colour mode, raster-effects resolution, and layer setup. Skipping steps or using different settings may result in lost marks.
 
 <iframe src="https://www.iorad.com/player/2802278/Adobe-Illustrator-1--Document-Setup?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-##### Basic Illustrator tools
+### Basic Illustrator tools
 
 <iframe title="Tutorial: Basic tools and behaviours in Adobe Illustrator" src="https://www.iorad.com/player/2496027/Basic-tools-and-behaviours-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-#### Create the grids
+### Create the grids
 
 ![Examples of grid structures](imgs/04.png)
 
@@ -380,7 +380,7 @@ A grid may remain visible only when its visible structure is an intentional part
   allowfullscreen>
 </iframe>
 
-#### Create the original super-units
+### Create the original super-units
 
 Use geometric shapes to create the assigned Interrelationship of Form and Samara form category:
 
@@ -396,27 +396,19 @@ Before repeating it, confirm that:
 - The assigned Samara category shapes the construction of the super-unit itself.
 - The super-unit is visually resolved and can support controlled variation.
 
-<iframe title="Tutorial: Interrelationships of Form in Adobe Illustrator 1" src="https://www.iorad.com/player/2496022/Interrelationships-of-Form-in-Adobe-Illustrator-1?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+<iframe src="https://www.iorad.com/player/2802340/Adobe-Illustrator-7--Interrelationships-of-From---Part-1?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-[Open the “Interrelationships of Form in Adobe Illustrator 1” tutorial directly](https://www.iorad.com/player/2496022/Interrelationships-of-Form-in-Adobe-Illustrator-1?src=iframe&oembed=1)
-
-#### Develop the complete compositions
+### Develop the complete compositions
 
 For each file:
 
-1. Repeat the super-unit at least eight times.
-2. Alter the repeated instances through controlled variables.
-   - **Composition 1:** one controlled variable
-   - **Composition 2:** one or two controlled variables
-   - **Composition 3:** two-three controlled variables
-3. Use the selected repetition grid to organize your composition.
-4. Use the assigned Wong principle across the complete composition:
+1. Repeat the super-unit at least eight times using the selected repetition grid to organize your composition.
+2. Use the assigned Wong principle across the complete composition:
    - **Composition 1:** Repetition
    - **Composition 2:** Similarity
    - **Composition 3:** Gradation
-7. Maintain the defining qualities of Dot, Plane and Mass, or Line as the super-unit is repeated and altered.
-8. Consider the relationship between the composition and the square format, including edges, cropping, margins, placement, and negative space.
-9. Refine the visual balance with your eyes rather than relying only on mathematical alignment.
+3. Consider the relationship between the composition and the square format, including edges, cropping, margins, placement, and negative space.
+4. Refine the visual balance with your eyes rather than relying only on mathematical alignment.
 
 > The repeated instances must operate as a complete composition. A single super-unit, a row of identical copies, or copies placed without a clear visual system will not meet the activity requirements.
 
@@ -429,7 +421,7 @@ For each file:
 
 <details class="tutorial-section" id="review-and-export-part-1">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 4: Review & Export Part 1</span>
+    <span class="section-title" role="heading" aria-level="3">Stage 4: Review & Export</span>
     <span class="section-description">
       Check the compositions, layers, guides, margins, and editable PDF settings before exporting and submitting Part 1.
     </span>
@@ -437,18 +429,18 @@ For each file:
 
 <div class="section-content" markdown="1">
 
-#### Before submitting
+## Before submitting
 
 > Your PDF files will be opened in Adobe Illustrator to review the document setup, layers, guides, margins, and construction of the compositions.
 
-##### Check the Illustrator document structure
+### Check the Illustrator document structure
 
 For each composition, confirm that the file contains the required layers:
 
 1. **Guides**
-   - Contains the selected grid structure
-   - Contains the margin guides created during the document setup
-   - Contains only guides and construction elements
+   - Contains the selected grid structure converted into guides when used only for positioning elements.
+   - Contains the margin guides created during document setup.
+   - Contains only non-printing guides and construction guides.
 
 2. **Composition**
    - Contains the original super-unit
@@ -456,25 +448,11 @@ For each composition, confirm that the file contains the required layers:
    - Contains the final black-and-white vector composition
 
 3. **Background**
-   - Contains only the black or white background field
+   - Contains the black or white background field.
+   - Contains any grid structure intentionally kept visible in the final composition.
+   - Sits behind the Composition layer.
 
-> Do not leave artwork on the wrong layer or create unnecessary unnamed layers. **You may create sub-collections (or groups inside layers)** for better organization. 
-
-##### Check the guides and margins
-
-Before saving the PDF:
-
-- Convert the grid structure into Illustrator guides.
-- Keep the grid and margin guides inside the **Guides** layer.
-- Confirm that **View → Guides → Show Guides** is active.
-- Keep the **Guides** layer visible when saving the file.
-- Confirm that the original margin guides from the document setup remain present.
-- Confirm that the grid and margins align correctly with the artboard.
-- Do not expand, delete, rasterize, or merge the guides with the composition.
-
-> Guides should be visible when the PDF is opened in Illustrator, but they will not appear as part of the printed or exported artwork.
-
-##### Save the editable PDF
+### Save the editable PDF
 
 Use **File → Save As → Adobe PDF**.
 
@@ -484,7 +462,9 @@ In the Adobe PDF settings, select:
 
 > This setting is required so that the layers, guides, editable vector objects, artboard, and document structure remain available when the PDF is reopened in Illustrator.
 
-##### Final file check
+<iframe src="https://www.iorad.com/player/2802346/Adobe-Illustrator-8--Exporting-Adobe-Illustrator-as-PDF-with-preserved-layers-?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
+### Final file check
 
 Open each submitted PDF twice:
 
@@ -492,11 +472,6 @@ Open each submitted PDF twice:
 
 - [ ] **Check the PDF in a PDF viewer.** Confirm that the final composition displays correctly and that no guides or construction elements appear in the exported artwork.
 - [ ] **Check the PDF in Adobe Illustrator.** Confirm that the file opens correctly and remains editable.
-- [ ] **Check the layers.** Confirm that the required layers remain separate, correctly named, and contain the correct material.
-- [ ] **Check the grid.** Confirm that the grid has been converted into guides unless it is intentionally part of the visible composition.
-- [ ] **Check the guides and margins.** Confirm that the grid guides and original margin guides remain available and visible in Illustrator.
-- [ ] **Check editability.** Confirm that all required vector objects remain editable and have not been flattened or rasterized.
-- [ ] **Check the document settings.** Confirm that the artboard size and bleed remain correct.
 - [ ] **Check the filename.** Confirm that the filename follows the required naming structure exactly.
 
 </div>
