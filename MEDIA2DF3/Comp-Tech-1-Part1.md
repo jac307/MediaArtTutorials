@@ -488,7 +488,7 @@ Open each submitted PDF twice:
 | Composition 2 PDF | `Lastname-Firstname-CompTech1-Part1-2.pdf` |
 | Composition 3 PDF | `Lastname-Firstname-CompTech1-Part1-3.pdf` |
 
-Files that cannot be opened, identified, or accessed may need to be resubmitted and may be considered late. Missing layers or margins, unconverted grids, flattened or non-editable files, incomplete repetition, or compositions based on only one isolated super-unit will affect the grade.
+> Files that cannot be opened, identified, or accessed may need to be resubmitted and may be considered late. Missing layers or margins, unconverted grids, flattened or non-editable files, incomplete repetition, or compositions based on only one isolated super-unit will affect the grade.
 
 ---
 
