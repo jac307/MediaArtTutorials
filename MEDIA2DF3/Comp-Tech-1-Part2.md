@@ -170,7 +170,15 @@ The assigned relationship inside the original super-unit must remain identifiabl
 
 **Graphic texture — Composition 1:** Create a visible surface quality through repeated vector shapes, points, lines, or marks. Vary their spacing, scale, direction, or density to make areas appear coarse, fine, dense, sparse, or irregular. Apply the process from your selected Illustrator pattern tutorial.
 
+![Examples from previous Composition Techniques I activities](imgs/benocds-examples.png)
+
+> **Source:** [@benocds on Instagram](https://www.instagram.com/benocds/){:target="_blank" rel="noopener noreferrer"}.
+
 **Photographic texture — Composition 2:** Capture the surface detail of physical materials with a flatbed or document scanner. The resulting image may show grain, fibres, folds, roughness, irregularities, or layered material. Process a copy of the scan in Photoshop and embed it in Illustrator.
+
+![Examples from previous Composition Techniques I activities](imgs/brontepalmer-examples)
+
+> **Source:** [@brontepalmer on Instagram](https://www.instagram.com/brontepalmer/){:target="_blank" rel="noopener noreferrer"}.
 
 In both compositions, texture must contribute to the organization of the work. Consider how it changes visual weight, emphasis, contrast, and the relationship between forms and their surrounding space.
 
