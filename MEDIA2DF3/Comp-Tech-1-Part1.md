@@ -208,15 +208,15 @@ The activity also applies three categories of form from Timothy Samara’s chapt
 
 Create **one planning page for each composition**.
 
-#### Select the repetition grids and grid structures
+## Select the repetition grids and grid structures
 
 Choose **one different repetition grid and grid structure for each composition**. Do not repeat the selections.
 
-##### Repetition Grid
+### Repetition Grid
 
 ![Examples of grid structures](imgs/04.png)
 
-##### Grid Structures
+### Grid Structures
 
 ![Additional grid examples](imgs/05.png)
 
@@ -229,7 +229,7 @@ Select the grid and structure that best supports:
 
 ---
 
-#### Composition 1
+## <span class="step-label">Composition 1</span>
 
 | Interrelationship of Form | Wong principle | Samara form category |
 |---|---|---|
@@ -247,7 +247,7 @@ On the planning page:
 
 ---
 
-#### Composition 2
+## <span class="step-label">Composition 2</span>
 
 | Interrelationship of Form | Wong principle | Samara form category |
 |---|---|---|
@@ -265,7 +265,7 @@ On the planning page:
 
 ---
 
-#### Composition 3
+## <span class="step-label">Composition 3</span>
 
 | Interrelationship of Form | Wong principle | Samara form category |
 |---|---|---|
@@ -283,7 +283,7 @@ On the planning page:
 
 ---
 
-#### Export Sketches
+### Export Sketches
 
 Combine the three planning pages into one PDF:
 

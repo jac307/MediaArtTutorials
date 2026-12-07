@@ -199,7 +199,7 @@ In both compositions, texture must contribute to the organization of the work. C
 
 Create **one planning page for each composition**.
 
-#### Select the repetition grids
+## Select the repetition grids
 
 Choose **one different repetition grid for each composition**. Do not repeat the same grid.
 
@@ -214,7 +214,7 @@ Select the grid that best supports:
 
 ---
 
-#### Composition 1 — Graphic texture
+## <span class="step-label">Composition 1</span>
 
 | Interrelationship of Form | Wong principles | Required process |
 |---|---|---|
@@ -243,7 +243,7 @@ On the planning page:
 
 ---
 
-### Composition 2 — Photographic texture and scanner experiments
+## <span class="step-label">Composition 2</span>
 
 | Interrelationship of Form | Wong principles | Required process |
 |---|---|---|
@@ -269,7 +269,7 @@ On the planning page:
 
 ---
 
-### Composition 3 — Repeated lines and space
+## <span class="step-label">Composition 3</span>
 
 | Wong principles | Required visual element | Required process |
 |---|---|---|
@@ -408,8 +408,6 @@ Use these working filenames:
 
 <iframe title="Tutorial: More tools and behaviours in Adobe Illustrator" src="https://www.iorad.com/player/2498938/More-tools-and-behaviours-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-[Open the “More tools and behaviours in Adobe Illustrator” tutorial directly](https://www.iorad.com/player/2498938/More-tools-and-behaviours-in-Adobe-Illustrator?src=iframe&oembed=1)
-
 ## Create the grids
 
 ![Examples of grid structures](imgs/11.png)
@@ -493,7 +491,7 @@ Possible materials to scan:
 
 Do not place wet, dirty, sharp, abrasive, sticky, or damaging materials on the scanner.
 
-### Scan Settings
+#### Scan Settings
 
 Use:
 
@@ -510,7 +508,7 @@ Save the original file immediately after scanning:
 
 Use `.png` only when the scanner does not provide TIFF.
 
-### Process a copy of the scanned texture
+#### Process a copy of the scanned texture
 
 Do not edit the original source scan.
 
@@ -527,7 +525,7 @@ Open a duplicate in Adobe Photoshop and convert it to grayscale or black and whi
 
 <iframe title="Tutorial: Working on Image Textures in Adobe Photoshop" src="https://www.iorad.com/player/2499003/Working-on-Image-Textures-in-Adobe-Photoshop?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-### Import and embed the texture
+#### Import and embed the texture
 
 - Import the processed texture into Composition 2.
 - If the texture appears only in the background, place it in the **Background layer**. Otherwise, place the texture in the **Composition layer**.
@@ -538,8 +536,6 @@ Open a duplicate in Adobe Photoshop and convert it to grayscale or black and whi
 > **Embed image before exporting.** Points will be deducted when linked images are missing or not embedded.
 
 <iframe title="Tutorial: Importing and Masking an Image in Adobe Illustrator" src="https://www.iorad.com/player/2499031/Importing-and-Masking-an-Image-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
-
-[Open the “Importing and Masking an Image in Adobe Illustrator” tutorial directly](https://www.iorad.com/player/2499031/Importing-and-Masking-an-Image-in-Adobe-Illustrator?src=iframe&oembed=1)
 
 ---
 
