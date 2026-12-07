@@ -6,33 +6,16 @@
 
 ## Goal
 
-Design and create **three black-and-white digital compositions** by building, repeating, and systematically altering a super-unit through more complex relationships of form, surface, contrast, and space.
+Design and create **three black-and-white digital compositions** that explore repetition, texture, contrast, and space.
 
-Each composition must combine:
-
-- **One assigned Interrelationship of Form**
-- **One assigned combination of principles from Wucius Wong**
-- **One assigned approach from Timothy Samara’s “Form and Space”**
-- **One repetition grid**
-- **One super-unit repeated and altered across the complete composition**
-
-## Activity overview
-
-- **Outputs:** Three planning sketches and three digital compositions
+- **Outputs:** Three planning sketches, three digital compositions, and one original unedited scan
 - **Interrelationships:** Union and Subtraction
 - **Wong principles:** Radiation, Anomaly, Concentration, Texture, Contrast, and Space
-- **Samara focuses:** Surface Activity, Breaking Space, and Arranging Form
-- **Original media:** One physical texture digitized with a flatbed or document scanner, not a phone-scanning app
-- **Shapes:** Geometric, organic, and accidental shapes
+- **Grid structures:** Inactive, Active, Visible, and Repetition-based
+- **Shapes:** Geometric, Accidental, Organic shapes
 - **Colour:** Black and white only
 - **Software:** Adobe Illustrator and Adobe Photoshop
-
-## Accessibility and learning support
-
-- The written instructions on this page contain the required steps. Embedded tutorials provide additional demonstrations.
-- You may use zoom, screen magnification, keyboard navigation, adapted input devices, or other assistive technology.
-- If sketching, scanning, using Illustrator or Photoshop, or completing another required process creates an access barrier, contact the instructor to arrange an alternative method that demonstrates the same learning outcomes.
-- When preparing the sketches PDF, make each page upright, clearly focused, well lit, and easy to enlarge.
+- **Scanning:** Use a flatbed or document scanner, not a phone-scanning app
 
 ## Complete the activity in four stages
 
@@ -50,9 +33,9 @@ Complete the following stages in order.
 
 <div class="section-content" markdown="1">
 
-#### Principles of Two-Dimensional Design
+## Principles of Two-Dimensional Design
 
-##### Interrelationships of Form
+### Interrelationships of Form
 
 ![Union, Subtraction, and Intersection](imgs/Interrrelations-Part2.png)
 
@@ -63,7 +46,7 @@ Each composition begins with a super-unit that clearly demonstrates one assigned
 - **Intersection:** Only the area shared by the overlapping forms remains visible.
 - **Coinciding:** Two forms occupy exactly the same position and overlap completely, appearing as a single form.
 
-##### Super-unit versus composition
+### Super-unit versus composition
 
 ![Examples of super-units](imgs/03.png)
 
@@ -79,7 +62,7 @@ The final composition must develop that starting structure into a larger visual 
 
 The assigned relationship inside the original super-unit must remain identifiable after the instances are repeated and altered.
 
-##### Other Principles
+### Other Principles
 
 <div class="gestalt-principles-grid">
   
@@ -183,63 +166,13 @@ The assigned relationship inside the original super-unit must remain identifiabl
 
 > **Source:** Wong, W. (1972). *Principles of Two-Dimensional Design*. Van Nostrand Reinhold Company.
 
-#### Form and Space
+### Two approaches to texture
 
-The activity also applies three approaches from Timothy Samara’s chapter **“Seeing Form and Space.”**
+**Graphic texture — Composition 1:** Create a visible surface quality through repeated vector shapes, points, lines, or marks. Vary their spacing, scale, direction, or density to make areas appear coarse, fine, dense, sparse, or irregular. Apply the process from your selected Illustrator pattern tutorial.
 
-<div class="gestalt-principles-grid">
+**Photographic texture — Composition 2:** Capture the surface detail of physical materials with a flatbed or document scanner. The resulting image may show grain, fibres, folds, roughness, irregularities, or layered material. Process a copy of the scan in Photoshop and embed it in Illustrator.
 
-  <!-- Surface Activity -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/samara-surface-activity.png"
-      alt="Examples showing surfaces changed through marks, density, direction, texture, and material variation"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Surface Activity</h3>
-      <p>
-        Surface activity changes how a plane is perceived through marks, patterns, texture, density, scale, direction, and material variation. These qualities can affect visual weight, movement, depth, and the relationship between a form and its surrounding space.
-      </p>
-    </figcaption>
-  </figure>
-
-  <!-- Breaking Space -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/samara-breaking-space.png"
-      alt="Examples showing forms and lines crossing, touching, dividing, and moving beyond the boundaries of a format"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Breaking Space</h3>
-      <p>
-        Breaking space treats the format as an active boundary. Forms may touch, divide, cross, interrupt, or move beyond its edges, changing how the viewer perceives tension, movement, continuity, and the limits of the composition.
-      </p>
-    </figcaption>
-  </figure>
-
-  <!-- Arranging Form -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/samara-arranging-form.png"
-      alt="Examples showing forms organized through alignment, clustering, separation, overlap, and hierarchy"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Arranging Form</h3>
-      <p>
-        Arranging form establishes relationships between multiple elements. Alignment, grouping, clustering, separation, overlap, scale, and placement can create hierarchy, rhythm, direction, emphasis, and visual order.
-      </p>
-    </figcaption>
-  </figure>
-
-</div>
-
-> **Source:** Samara, T. (2007). “Seeing Form and Space.” In *Design Elements: A Graphic Style Manual* (pp. 58–65). Rockport Publishers.
+In both compositions, texture must contribute to the organization of the work. Consider how it changes visual weight, emphasis, contrast, and the relationship between forms and their surrounding space.
 
 </div>
 </details>
@@ -273,57 +206,68 @@ Select the grid that best supports:
 
 ---
 
-#### Composition 1
+#### Composition 1 — Graphic texture
 
-| Interrelationship of Form | Wong principles | Samara approach |
+| Interrelationship of Form | Wong principles | Required process |
 |---|---|---|
-| **Union** | **Anomaly + Concentration** | **Arranging Form** |
+| **Union** | **Anomaly + Concentration + Texture** | **Illustrator pattern tutorial from benocds** |
 
-Create a super-unit by merging **organic shapes** through **Union**. The combined forms must read as one larger form without visible internal boundaries.
+Create a super-unit by merging **organic shapes** through **Union**. Organic shapes have irregular or flowing contours. The combined forms must read as one larger form without visible internal boundaries.
 
-Repeat the super-unit to create areas of increasing and decreasing concentration. Introduce one clear anomaly that interrupts the larger visual system and becomes an intentional point of emphasis.
+Use **Concentration** to create areas of increasing and decreasing density. Introduce one clear **Anomaly** that interrupts the visual system and becomes a point of emphasis. Texture may help distinguish the anomaly or reinforce the changes in concentration.
+
+**Introduce texture:** select one of the Illustrator pattern tutorial below and apply its process to develop a **graphic texture**.
+
+- [Illustrator pattern tutorial — Option 1](https://www.instagram.com/p/Dgc042uPldS/){:target="_blank"}
+- [Illustrator pattern tutorial — Option 2](https://www.instagram.com/p/DgaQF2FJuOc/){:target="_blank"}
+- [Illustrator pattern tutorial — Option 3](https://www.instagram.com/p/DgXrTMERKp5/){:target="_blank"}
+- [Illustrator pattern tutorial — Option 4](https://www.instagram.com/p/DgKzUc3xTd0/){:target="_blank"}
+- [Illustrator pattern tutorial — Option 5](https://www.instagram.com/p/DgDE7mECkLi/){:target="_blank"}
 
 On the planning page:
 
-1. Draw the super-unit applying the **Union** relationship of form.
-2. Label how the forms apply Samara’s concept of **Arranging Form**.
-3. Sketch at least eight repeated instances organized through the selected **repetition grid**.
-4. Show how changes in spacing, grouping, or density create **Concentration**.
-5. Identify one intentional **Anomaly** created through shape, size, position, direction, value, or positive–negative reversal.
+1. Draw the original super-unit and label how it applies **Union**.
+2. Include the selected tutorial's direct link and identify the process you will apply.
+3. Sketch at least **eight repeated instances** organized through the selected repetition grid.
+4. Show where the **graphic texture** will appear and how it will be constructed.
+5. Show how changes in spacing, grouping, or density create **Concentration**.
+6. Identify the **Anomaly** and explain what makes it different from the surrounding forms.
 
 ---
 
-#### Composition 2
+### Composition 2 — Photographic texture and scanner experiments
 
-| Interrelationship of Form | Wong principles        | Samara approach      |
-| ------------------------- | ---------------------- | -------------------- |
-| **Subtraction**           | **Texture + Contrast** | **Surface Activity** |
+| Interrelationship of Form | Wong principles | Required process |
+|---|---|---|
+| **Subtraction** | **Texture + Contrast** | **Original photographic texture created with a scanner** |
 
-Using **accidental shapes**, create a super-unit by using one form to subtract an area from another. The subtraction must create a clearly visible contour and negative space.
+Using **accidental shapes**, create a super-unit by subtracting one form from another. Accidental shapes are irregular forms that emerge from processes such as tearing, crumpling, spilling, or material experiments. The subtraction must create a clearly visible contour and negative space.
 
-Use at least **one original physical texture** digitized with a flatbed or document scanner to address Wong’s principle of **Texture**. Do not use a phone-scanning app for this requirement. The scanned material should contribute visible surface qualities such as grain, irregularity, roughness, density, or pattern.
+Create an original **photographic texture** by experimenting with a **flatbed or document scanner**. Here, photographic texture means an image of physical surface detail. A digital scan meets this requirement; a phone-scanning app does not. These are some examples:
 
-Then use **graphic elements**, such as shapes, points, lines, marks, or repeated forms, to address Samara’s concept of **Surface Activity**. These graphic elements should activate the surface of the composition through variation, repetition, density, direction, or visual rhythm.
+- [Illustrator pattern tutorial — Example 1](https://www.instagram.com/p/Dfmw9HRN_vA/){:target="_blank"}
+- [Illustrator pattern tutorial — Example 2](https://www.instagram.com/p/DfAKEOktjp5/){:target="_blank"}
+- [Illustrator pattern tutorial — Example 3](https://www.instagram.com/p/Df40j2DthyA/){:target="_blank"}
 
-Use **Contrast** to create a clear distinction between textured and untextured areas, dense and sparse marks, smooth and rough surfaces, or black and white values.
+Repeat and alter the super-unit, then integrate the processed texture into the forms, negative spaces, or background. Use **Contrast** to distinguish textured and untextured areas, rough and smooth surfaces, dense and sparse detail, or light and dark values.
 
 On the planning page:
 
-1. Draw the super-unit applying the **Subtraction** relationship of form.
-2. Label where Wong’s concept of **Texture** will appear through the scanned material.
-3. Label how Samara’s concept of **Surface Activity** will be developed through graphic elements such as shapes, points, lines, or marks.
-4. Sketch at least eight repeated instances organized through the selected **repetition grid** different from Composition 1.
-5. Introduce one intentional **Contrast** created through shape, size, texture, direction, or positive–negative reversal.
+1. Draw the original super-unit and label how it applies **Subtraction**.
+2. Identify the physical materials and scanner experiments you plan to try.
+3. Sketch at least **eight repeated instances** organized through a repetition grid different from Composition 1.
+4. Mark where the **photographic texture** will appear.
+5. Explain how the texture will create **Contrast** and contribute to the composition.
 
 ---
 
-#### Composition 3
+### Composition 3 — Repeated lines and space
 
-| Wong principles | Samara approach | Required visual element |
+| Wong principles | Required visual element | Required process |
 |---|---|---|
-| **Radiation + Space** | **Breaking Space** | **Repeated lines** |
+| **Radiation + Space** | **Repeated lines** | **Illustrator pattern tutorial from benocds** |
 
-Create a composition using **repeated lines only** varying their thinkness, curvature, direction, etc. This composition does not use an Interrelationship of Form or a super-unit.
+Follow your selected Illustrator pattern tutorial and apply its process to create a composition using **repeated lines only**. Vary their thickness, curvature, direction, spacing, or length. This composition does not use an Interrelationship of Form or a super-unit.
 
 Use **Radiation** to organize the lines around a common centre or multiple related centres. Changes in direction, spacing, length, thickness, and rotation should create movement and emphasis.
 
@@ -381,21 +325,16 @@ Use the repeated lines to explore one type of **Space**:
 
 </div>
 
-Apply Samara’s concept of **Breaking Space** by allowing lines to:
-
-- Divide or interrupt areas of the composition
-- Cross or move beyond the grid
-- Touch or extend beyond the margins
-- Enter or leave the artboard
-- Create tension between the interior and exterior of the format
+Consider how the lines relate to the square format. They may divide areas, cross the grid, touch the margins, or enter and leave the artboard. Use these decisions to support the selected type of Space.
 
 On the planning page:
 
-1. Identify the selected type of **Space**.
-2. Identify the centre or centres of **Radiation**.
-3. Show how the lines radiate inward, outward, or around the selected centre or centres.
-4. Introduce at least three controlled variations, such as direction, rotation, length, thickness, spacing, curvature, interruption, or cropping.
-5. Label how the lines apply **Breaking Space**.
+1. Include the selected tutorial's direct link and identify the process you will apply.
+2. Identify the selected type of **Space**.
+3. Identify the centre or centres of **Radiation**.
+4. Show how the lines radiate inward, outward, or around the selected centre or centres.
+5. Introduce at least **three controlled variations**, such as direction, rotation, length, thickness, spacing, curvature, interruption, or cropping.
+6. Explain how these variations support the selected type of Space.
 
 > The final work must be a developed composition of repeated and altered lines. A single line drawing, isolated group of lines, or regular pattern without controlled variation does not meet the requirements.
 
