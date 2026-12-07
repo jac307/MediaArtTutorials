@@ -308,7 +308,7 @@ Ask the instructor for feedback before creating the final digital compositions.
 
 Create one separate Adobe Illustrator file for each composition.
 
-### Set up the Illustrator files
+## Set up the Illustrator files
 
 Use the following settings:
 
@@ -331,7 +331,7 @@ Use these working filenames:
 - `Lastname-Firstname-CompTech1-Part1-2.ai`
 - `Lastname-Firstname-CompTech1-Part1-3.ai`
 
-#### Illustrator document setup
+### Illustrator document setup
 
 > **Required tutorial:** Follow this tutorial step by step. It includes the required document settings, **margin guides**, bleed, colour mode, raster-effects resolution, and layer setup. Skipping steps or using different settings may result in lost marks.
 
@@ -341,7 +341,7 @@ Use these working filenames:
 
 <iframe title="Tutorial: Basic tools and behaviours in Adobe Illustrator" src="https://www.iorad.com/player/2496027/Basic-tools-and-behaviours-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-### Create the grids
+## Create the grids
 
 ![Examples of grid structures](imgs/04.png)
 
@@ -363,7 +363,7 @@ A grid may remain visible only when its visible structure is an intentional part
   allowfullscreen>
 </iframe>
 
-### Create the original super-units
+## Create the original super-units
 
 Use geometric shapes to create the assigned Interrelationship of Form and Samara form category:
 
@@ -381,7 +381,7 @@ Before repeating it, confirm that:
 
 <iframe src="https://www.iorad.com/player/2802340/Adobe-Illustrator-7--Interrelationships-of-From---Part-1?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-### Develop the complete compositions
+## Develop the complete compositions
 
 For each file:
 

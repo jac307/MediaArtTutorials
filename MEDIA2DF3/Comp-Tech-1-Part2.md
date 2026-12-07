@@ -176,7 +176,7 @@ The assigned relationship inside the original super-unit must remain identifiabl
 
 **Photographic texture — Composition 2:** Capture the surface detail of physical materials with a flatbed or document scanner. The resulting image may show grain, fibres, folds, roughness, irregularities, or layered material. Process a copy of the scan in Photoshop and embed it in Illustrator.
 
-![Examples from previous Composition Techniques I activities](imgs/brontepalmer-examples)
+![Examples from previous Composition Techniques I activities](imgs/brontepalmer-examples.png)
 
 > **Source:** [@brontepalmer on Instagram](https://www.instagram.com/brontepalmer/){:target="_blank" rel="noopener noreferrer"}.
 
@@ -348,7 +348,7 @@ On the planning page:
 
 ---
 
-#### Export Sketches
+### Export Sketches
 
 Combine the three planning pages into one PDF:
 
@@ -373,7 +373,7 @@ Ask the instructor for feedback before creating the final digital compositions.
 
 Create one separate Adobe Illustrator file for each composition.
 
-#### Set up the Illustrator files
+## Set up the Illustrator files
 
 Use the following settings:
 
@@ -396,25 +396,27 @@ Use these working filenames:
 - `Lastname-Firstname-CompTech1-Part2-2.ai`
 - `Lastname-Firstname-CompTech1-Part2-3.ai`
 
-##### Illustrator document setup
+### Illustrator document setup
 
 > **Required tutorial:** Follow this tutorial step by step. It includes the required document settings, **margin guides**, bleed, colour mode, raster-effects resolution, and layer setup. Skipping steps or using different settings may result in lost marks.
 
-<iframe title="Tutorial: Adobe Illustrator 1 Document Setup" src="https://www.iorad.com/player/2588082/Adobe-Illustrator-1--Document-Setup-?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+<iframe src="https://www.iorad.com/player/2802278/Adobe-Illustrator-1--Document-Setup?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 [Open the “Adobe Illustrator 1 Document Setup” tutorial directly](https://www.iorad.com/player/2588082/Adobe-Illustrator-1--Document-Setup-?src=iframe&oembed=1)
 
-##### Additional Illustrator tools
+### Additional Illustrator tools
 
 <iframe title="Tutorial: More tools and behaviours in Adobe Illustrator" src="https://www.iorad.com/player/2498938/More-tools-and-behaviours-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 [Open the “More tools and behaviours in Adobe Illustrator” tutorial directly](https://www.iorad.com/player/2498938/More-tools-and-behaviours-in-Adobe-Illustrator?src=iframe&oembed=1)
 
-#### Create the grids
+## Create the grids
+
+![Examples of grid structures](imgs/11.png)
 
 Recreate the selected grid for each composition in the **Guides** layer.
 
-Use a different grid structure for each file. The grid should organize the placement, alignment, spacing, concentration, and movement of the repeated super-units.
+Use a different grid structure for each file. The grid should organize the placement, alignment, spacing, and movement of the repeated super-units.
 
 A grid may remain visible only when its visible structure is an intentional part of the final composition.
 
@@ -422,11 +424,7 @@ A grid may remain visible only when its visible structure is an intentional part
 
 <iframe title="Tutorial: Creating more complex grids in Adobe Illustrator" src="https://www.iorad.com/player/2498981/Creating-more-complex-grids-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-[Open the “Creating more complex grids in Adobe Illustrator” tutorial directly](https://www.iorad.com/player/2498981/Creating-more-complex-grids-in-Adobe-Illustrator?src=iframe&oembed=1)
-
->**Note**: If you're using the grid tool for this process, to convert it into guides press **Cmd + 5** (Mac) **Ctrl +5** (Windows) 
-
-#### Create the original super-units
+## Create the original super-units
 
 Use geometric, organic, or accidental shapes to create:
 
@@ -441,17 +439,45 @@ Before repeating it, confirm that:
 - The assigned Samara approach shapes the construction or spatial use of the super-unit.
 - The super-unit is visually resolved and can support controlled variation.
 
-<iframe title="Tutorial: Interrelationships of Form in Adobe Illustrator 2" src="https://www.iorad.com/player/2498921/Interrelationships-of-Form-in-Adobe-Illustrator-2?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+<iframe
+  src="tutorials/grid-tutorial-viewer-2.html"
+  title="Grid tutorials"
+  width="100%"
+  height="720"
+  style="border: 0;"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
 
-[Open the “Interrelationships of Form in Adobe Illustrator 2” tutorial directly](https://www.iorad.com/player/2498921/Interrelationships-of-Form-in-Adobe-Illustrator-2?src=iframe&oembed=1)
+---
 
-#### Create the original scanned texture
+## Create Textures
+
+### Composition 1
+
+1. Open the tutorial linked on the corresponding planning page.
+2. Follow the demonstrated Illustrator process to build your own artwork.
+3. Adapt the process to the assigned elements and principles.
+4. Compare the result with your planning sketch. Adjust the spacing, scale, direction, density, or cropping to develop the complete square composition.
+5. Keep the vector artwork editable. Do not replace it with a screenshot or flattened image of the pattern.
+
+- [Illustrator pattern tutorial — Option 1](https://www.instagram.com/p/Dgc042uPldS/){:target="_blank"}
+- [Illustrator pattern tutorial — Option 2](https://www.instagram.com/p/DgaQF2FJuOc/){:target="_blank"}
+- [Illustrator pattern tutorial — Option 3](https://www.instagram.com/p/DgXrTMERKp5/){:target="_blank"}
+- [Illustrator pattern tutorial — Option 4](https://www.instagram.com/p/DgKzUc3xTd0/){:target="_blank"}
+- [Illustrator pattern tutorial — Option 5](https://www.instagram.com/p/DgDE7mECkLi/){:target="_blank"}
+
+> Compositions must be in black and white.
+
+### Composition 2
+
+The texture used in Composition 2 must be created by you with a **flatbed or document scanner**.
 
 Check:
 - [Review the available equipment](Equipment.md){:target="_blank"}
 - [Introduction to Flatbed Scanners](Scanners.md){:target="_blank"}
 
-The texture used in Composition 2 must be created by you with a **flatbed or document scanner**.
+> **The professor will bring and set up scanners during class.** Use this time to experiment and scan your texture. Students who do not attend must book a scanner and complete the required steps independently.
 
 Possible materials to scan:
 
@@ -466,6 +492,8 @@ Possible materials to scan:
 - Other safe objects with visible surface detail
 
 Do not place wet, dirty, sharp, abrasive, sticky, or damaging materials on the scanner.
+
+### Scan Settings
 
 Use:
 
@@ -482,7 +510,7 @@ Save the original file immediately after scanning:
 
 Use `.png` only when the scanner does not provide TIFF.
 
-#### Process a copy of the scanned texture
+### Process a copy of the scanned texture
 
 Do not edit the original source scan.
 
@@ -499,9 +527,7 @@ Open a duplicate in Adobe Photoshop and convert it to grayscale or black and whi
 
 <iframe title="Tutorial: Working on Image Textures in Adobe Photoshop" src="https://www.iorad.com/player/2499003/Working-on-Image-Textures-in-Adobe-Photoshop?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-[Open the “Working on Image Textures in Adobe Photoshop” tutorial directly](https://www.iorad.com/player/2499003/Working-on-Image-Textures-in-Adobe-Photoshop?src=iframe&oembed=1)
-
-#### Import and embed the texture
+### Import and embed the texture
 
 - Import the processed texture into Composition 2.
 - If the texture appears only in the background, place it in the **Background layer**. Otherwise, place the texture in the **Composition layer**.
@@ -515,22 +541,18 @@ Open a duplicate in Adobe Photoshop and convert it to grayscale or black and whi
 
 [Open the “Importing and Masking an Image in Adobe Illustrator” tutorial directly](https://www.iorad.com/player/2499031/Importing-and-Masking-an-Image-in-Adobe-Illustrator?src=iframe&oembed=1)
 
-#### Develop the complete compositions
+---
 
-For each file:
+## Develop the complete compositions
 
 1. **Composition 1 & 2:**
     - Repeat the super-unit at least eight times.
     - Maintain the assigned Interrelationship of Form throughout the repeated system
     - Use the selected repetition grid to organize the complete composition.
-2. Use the assigned Wong principles:
-   - **Composition 1:** Anomaly and Concentration
-   - **Composition 2:** Texture and Contrast
+2. Use the assigned principles and strategies:
+   - **Composition 1:** Integrate a **vector texture** and develop Anomaly and Concentration
+   - **Composition 2:** Integrate the original **photographic texture** and develop Contrast.
    - **Composition 3:** Radiation and Space
-3. Apply the assigned Samara approach:
-   - **Composition 1:** Arranging Form
-   - **Composition 2:** Surface Activity
-   - **Composition 3:** Breaking Space
 4. Consider the relationship between the composition and the square format, including its grid, margins, edges, cropping, placement, and negative space.
 5. Refine visual balance with your eyes rather than relying only on mathematical alignment.
 
@@ -553,47 +575,55 @@ For each file:
 
 <div class="section-content" markdown="1">
 
-#### Before submitting
+## Before submitting
 
-> Your PDF files will be opened in Adobe Illustrator to review the document setup, layers, guides, margins, embedded texture, and construction of the compositions.
+> Your PDF files will be opened in Adobe Illustrator to review the document setup, layers, guides, margins, and construction of the compositions.
 
-##### Check the Illustrator document structure
+### Check the Illustrator document structure
 
-For each composition, confirm that the file contains:
+For each composition, confirm that the file contains the required layers:
 
 1. **Guides**
-   - Contains the selected grid structure
-   - Contains the margin guides created during the document setup
-   - Contains only guides and construction elements
+   - Contains the selected grid structure converted into guides when used only for positioning elements.
+   - Contains the margin guides created during document setup.
+   - Contains only non-printing guides and construction guides.
 
 2. **Composition**
    - Contains the original super-unit
    - Contains all repeated and altered instances
-   - Contains the final black-and-white vector forms
+   - Contains the final black-and-white vector composition
    - (if used here:) Contains an embedded image rather than a missing linked file
 
 3. **Background**
-   - Contains only the black or white background field
-   - Contains the processed scan
+   - Contains the black or white background field.
+   - Contains any grid structure intentionally kept visible in the final composition.
+   - Sits behind the Composition layer.
    - (if used here:) Contains an embedded image rather than a missing linked file
 
-> Do not leave artwork on the wrong layer or create unnecessary unnamed layers. **You may create sub-collections (or groups inside layers)** for better organization.
+### Save the editable PDF
 
-##### Check the guides and margins
+Use **File → Save As → Adobe PDF**.
 
-Before saving each PDF:
+In the Adobe PDF settings, select:
 
-- Convert the grid structure into Illustrator guides unless it is intentionally visible.
-- Keep the grid and margin guides inside the **Guides** layer.
-- Confirm that **View → Guides → Show Guides** is active.
-- Keep the **Guides** layer visible when saving the file.
-- Confirm that the original margin guides remain present.
-- Confirm that the grid and margins align correctly with the artboard.
-- Do not expand, delete, rasterize, or merge the guides with the composition.
+- **Preserve Illustrator Editing Capabilities**
 
-> Guides should be visible when the PDF is opened in Illustrator, but they will not appear as part of the printed or externally viewed artwork.
+> This setting is required so that the layers, guides, editable vector objects, artboard, and document structure remain available when the PDF is reopened in Illustrator.
 
-##### Check the original scan
+<iframe src="https://www.iorad.com/player/2802346/Adobe-Illustrator-8--Exporting-Adobe-Illustrator-as-PDF-with-preserved-layers-?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
+### Final file check
+
+Open each submitted PDF twice:
+
+**Final PDF checklist**
+
+- [ ] **Check the PDF in a PDF viewer.** Confirm that the final composition displays correctly and that no guides or construction elements appear in the exported artwork.
+- [ ] **Check the PDF in Adobe Illustrator.** Confirm that the file opens correctly and remains editable.
+- [ ] **Check the filename.** Confirm that the filename follows the required naming structure exactly.
+- [ ] **Check the texture in Composition 2.** Confirm that the processed scanned texture is embedded, appears in the correct layer, and does not rely on a missing linked file.
+
+## Check the original scan
 
 Confirm that:
 
@@ -604,32 +634,6 @@ Confirm that:
 - Name and extension: `Lastname-Firstname-CompTech1-Part2-Texture.tif`
 
 Use `.png` for the original scan only when TIFF is unavailable from the scanner.
-
-##### Save the editable PDF
-
-Use **File → Save As → Adobe PDF**.
-
-In the Adobe PDF settings, select:
-
-- **Preserve Illustrator Editing Capabilities**
-
-> This setting is required so that the layers, guides, editable vector objects, embedded texture, artboard, and document structure remain available when the PDF is reopened in Illustrator.
-
-##### Final file check
-
-Open each submitted PDF twice:
-
-**Final PDF checklist**
-
-- [ ] **Check the PDF in a PDF viewer.** Confirm that the final composition displays correctly and that no unintended guides or construction elements appear in the artwork.
-- [ ] **Check the PDF in Adobe Illustrator.** Confirm that the file opens correctly and remains editable.
-- [ ] **Check the layers.** Confirm that the required layers remain separate, correctly named, and contain the correct material.
-- [ ] **Check the grid.** Confirm that the grid has been converted into guides unless it is intentionally part of the visible composition.
-- [ ] **Check the guides and margins.** Confirm that the grid guides and original margin guides remain available and visible in Illustrator.
-- [ ] **Check editability.** Confirm that all required vector objects remain editable and have not been flattened or rasterized.
-- [ ] **Check the texture in Composition 2.** Confirm that the processed scanned texture is embedded, appears in the correct layer, and does not rely on a missing linked file.
-- [ ] **Check the document settings.** Confirm that the artboard size and bleed remain correct.
-- [ ] **Check the filename.** Confirm that the filename follows the required naming structure exactly.
 
 </div>
 </details>
@@ -648,7 +652,7 @@ Open each submitted PDF twice:
 
 Use `.png` for the original scan only when TIFF is unavailable from the scanner.
 
-Files that cannot be opened, identified, or accessed may need to be resubmitted and may be considered late. Missing layers or margins, unconverted grids, missing or linked textures, altered original scans, flattened or non-editable files, incomplete repetition, or compositions based on only one isolated super-unit will affect the grade.
+> Files that cannot be opened, identified, or accessed may need to be resubmitted and may be considered late. Missing layers or margins, unembedded images, unconverted grids, flattened or non-editable files, incomplete repetition, or compositions based on only one isolated super-unit will affect the grade.
 
 ---
 
