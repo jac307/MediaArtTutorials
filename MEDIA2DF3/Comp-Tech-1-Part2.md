@@ -402,8 +402,6 @@ Use these working filenames:
 
 <iframe src="https://www.iorad.com/player/2802278/Adobe-Illustrator-1--Document-Setup?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-[Open the “Adobe Illustrator 1 Document Setup” tutorial directly](https://www.iorad.com/player/2588082/Adobe-Illustrator-1--Document-Setup-?src=iframe&oembed=1)
-
 ### Additional Illustrator tools
 
 <iframe title="Tutorial: More tools and behaviours in Adobe Illustrator" src="https://www.iorad.com/player/2498938/More-tools-and-behaviours-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
@@ -420,7 +418,15 @@ A grid may remain visible only when its visible structure is an intentional part
 
 > Although grids begin as drawn lines, **all grids**—unless they are intentionally visible—**must be converted into guides**. This ensures that the grid remains available in Illustrator but does not appear when the document is printed or viewed outside Illustrator.
 
-<iframe title="Tutorial: Creating more complex grids in Adobe Illustrator" src="https://www.iorad.com/player/2498981/Creating-more-complex-grids-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+<iframe
+  src="tutorials/grid-tutorial-viewer-2.html"
+  title="Grid tutorials"
+  width="100%"
+  height="720"
+  style="border: 0;"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
 
 ## Create the original super-units
 
@@ -437,15 +443,7 @@ Before repeating it, confirm that:
 - The assigned Samara approach shapes the construction or spatial use of the super-unit.
 - The super-unit is visually resolved and can support controlled variation.
 
-<iframe
-  src="tutorials/grid-tutorial-viewer-2.html"
-  title="Grid tutorials"
-  width="100%"
-  height="720"
-  style="border: 0;"
-  loading="lazy"
-  allowfullscreen>
-</iframe>
+<iframe src="https://www.iorad.com/player/2802531/Adobe-Illustrator-9--Interrelationships-of-From---Part-2?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 ---
 

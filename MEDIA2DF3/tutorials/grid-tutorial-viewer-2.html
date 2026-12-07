@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grid tutorials</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { height: 100%; background: #fff; color: #25252b; }
+    body {
+      height: 100vh;
+      height: 100dvh;
+      min-height: 440px;
+      margin: 0;
+      padding: 12px;
+      font: 16px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .viewer {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      overflow: hidden;
+      border: 1px solid #d8d8df;
+      border-radius: 12px;
+    }
+    .intro { padding: 18px 22px 14px; border-bottom: 1px solid #e5e5eb; }
+    h1 { margin: 0 0 4px; font-size: 1.3rem; line-height: 1.3; }
+    .intro p { margin: 0; color: #54545f; font-size: .92rem; }
+    .stage { display: flex; flex: 1; min-height: 0; background: #faf9fb; }
+    .placeholder {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+    .placeholder-number {
+      display: inline-flex;
+      width: 68px;
+      height: 68px;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      border: 1px solid #d9c4d1;
+      border-radius: 16px;
+      background: #f3eaf0;
+      color: #84234f;
+      font-size: 1.8rem;
+      font-weight: 650;
+    }
+    h2 { margin: 0 0 8px; font-size: 1.35rem; line-height: 1.3; }
+    .placeholder p { max-width: 32ch; margin: 0 auto; color: #54545f; }
+    .placeholder small { display: block; margin-top: 14px; color: #66616b; }
+    .tutorial-frame { display: block; width: 100%; height: 100%; border: 0; background: #fff; }
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr minmax(0, 2fr) 1fr;
+      align-items: center;
+      gap: 12px;
+      padding: 15px 18px;
+      border-top: 1px solid #e5e5eb;
+      background: #fff;
+    }
+    button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-width: 46px;
+      min-height: 46px;
+      padding: 8px 14px;
+      border: 1px solid #c9c9d3;
+      border-radius: 8px;
+      background: #fff;
+      color: #33313b;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: #f3eaf0; border-color: #84234f; }
+    button:focus-visible, a:focus-visible { outline: 3px solid #235bd7; outline-offset: 3px; }
+    .previous { justify-self: start; }
+    .next { justify-self: end; }
+    .arrow { font-size: 1.45rem; line-height: 1; }
+    .current { min-width: 0; text-align: center; }
+    .current strong { display: block; overflow-wrap: anywhere; font-size: .95rem; }
+    .current span { display: block; color: #5b5863; font-size: .85rem; }
+    .direct { padding: 0 18px 14px; text-align: center; background: #fff; }
+    .direct a { color: #84234f; text-underline-offset: 3px; font-size: .9rem; }
+    [hidden] { display: none !important; }
+    @media (max-width: 480px) {
+      body { padding: 4px; }
+      .intro { padding: 14px; }
+      .controls { grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; padding: 12px; }
+      .button-word { display: none; }
+      .placeholder { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="viewer" aria-label="Grid tutorials" aria-roledescription="carousel">
+    <header class="intro">
+      <h1>Grid tutorials</h1>
+      <p>Use the arrows to switch between the four tutorials.</p>
+    </header>
+
+    <div class="stage" id="tutorial-stage">
+      <section class="placeholder" id="tutorial-placeholder" aria-labelledby="placeholder-title">
+        <div>
+          <span class="placeholder-number" id="placeholder-number" aria-hidden="true">01</span>
+          <h2 id="placeholder-title">Tutorial 1</h2>
+          <p>This tutorial has not been added yet.</p>
+          <small>Placeholder for an iorad tutorial</small>
+        </div>
+      </section>
+      <iframe class="tutorial-frame" id="tutorial-frame" title="Iorad tutorial" allowfullscreen hidden></iframe>
+    </div>
+
+    <nav class="controls" aria-label="Choose a tutorial">
+      <button class="previous" id="previous-tutorial" type="button" aria-label="Previous tutorial" aria-controls="tutorial-stage">
+        <span class="arrow" aria-hidden="true">&#8592;</span><span class="button-word">Previous</span>
+      </button>
+      <div class="current" role="status" aria-live="polite" aria-atomic="true">
+        <strong id="current-title">Tutorial 1</strong>
+        <span id="tutorial-count">Tutorial 1 of 4</span>
+      </div>
+      <button class="next" id="next-tutorial" type="button" aria-label="Next tutorial" aria-controls="tutorial-stage">
+        <span class="button-word">Next</span><span class="arrow" aria-hidden="true">&#8594;</span>
+      </button>
+    </nav>
+    <div class="direct" id="direct-link-area" hidden>
+      <a id="direct-link" target="_blank" rel="noopener noreferrer">Open tutorial in a new tab</a>
+    </div>
+    <noscript>
+      <p style="padding:16px">JavaScript is required to switch tutorials in this viewer. Tutorial links have not been added to this template yet.</p>
+    </noscript>
+  </main>
+
+  <script>
+    /* EDIT THESE FOUR ENTRIES.
+       title:       Replace with a descriptive tutorial title.
+       embedUrl:    Paste the src URL from iorad's iframe embed code, not the entire iframe.
+       tutorialUrl: Optional direct tutorial link. If blank, the embed URL is used.
+       Leave embedUrl empty to show the placeholder without loading an external page.
+       Selecting another tutorial reloads the player; this viewer does not save progress.
+    */
+    const tutorials = [
+      {
+        title: "Basic Grid",
+        embedUrl: "https://www.iorad.com/player/2802283/Adobe-Illustrator-2--Basic-Grid?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1",
+        tutorialUrl: "https://www.iorad.com/player/2802283/Adobe-Illustrator-2--Basic-Grid"
+      },
+      {
+        title: "Proportion Variations",
+        embedUrl: "https://www.iorad.com/player/2802288/Adobe-Illustrator-3--Change-Proportion-on-Basic-Grid?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1",
+        tutorialUrl: "https://www.iorad.com/player/2802288/Adobe-Illustrator-3--Change-Proportion-on-Basic-Grid"
+      },
+      {
+        title: "Direction Variations",
+        embedUrl: "https://www.iorad.com/player/2802298/Adobe-Illustrator-4--Change-Direction-on-Basic-Grid?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1",
+        tutorialUrl: "https://www.iorad.com/player/2802298/Adobe-Illustrator-4--Change-Direction-on-Basic-Grid"
+      },
+      {
+        title: "Sliding Grid",
+        embedUrl: "https://www.iorad.com/player/2802299/Adobe-Illustrator-5--Sliding-Grid?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1",
+        tutorialUrl: "https://www.iorad.com/player/2802299/Adobe-Illustrator-5--Sliding-Grid"
+      },
+      {
+        title: "Curving and Reflecting Grids",
+        embedUrl: "https://www.iorad.com/player/2802301/Adobe-Illustrator-6--Curving-and-Reflecting-Grids?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1",
+        tutorialUrl: "https://www.iorad.com/player/2802301/Adobe-Illustrator-6--Curving-and-Reflecting-Grids"
+      }
+    ];
+
+    (() => {
+      let currentIndex = 0;
+      const frame = document.getElementById("tutorial-frame");
+      const placeholder = document.getElementById("tutorial-placeholder");
+      const title = document.getElementById("current-title");
+      const count = document.getElementById("tutorial-count");
+      const link = document.getElementById("direct-link");
+      const linkArea = document.getElementById("direct-link-area");
+      const previous = document.getElementById("previous-tutorial");
+      const next = document.getElementById("next-tutorial");
+
+      function httpsUrl(value) {
+        try {
+          const url = new URL(value);
+          return url.protocol === "https:" ? url.href : "";
+        } catch { return ""; }
+      }
+
+      function showTutorial(index) {
+        currentIndex = (index + tutorials.length) % tutorials.length;
+        const tutorial = tutorials[currentIndex];
+        const embedUrl = httpsUrl(tutorial.embedUrl);
+        const directUrl = httpsUrl(tutorial.tutorialUrl) || embedUrl;
+        title.textContent = tutorial.title;
+        count.textContent = `Tutorial ${currentIndex + 1} of ${tutorials.length}`;
+        document.getElementById("placeholder-title").textContent = tutorial.title;
+        document.getElementById("placeholder-number").textContent = String(currentIndex + 1).padStart(2, "0");
+        placeholder.hidden = Boolean(embedUrl);
+        frame.hidden = !embedUrl;
+        frame.title = `${tutorial.title}: iorad interactive tutorial`;
+        if (embedUrl) {
+          frame.src = embedUrl;
+        } else {
+          frame.removeAttribute("src");
+        }
+        linkArea.hidden = !directUrl;
+        if (directUrl) {
+          link.href = directUrl;
+          link.textContent = `Open ${tutorial.title} in a new tab`;
+        } else {
+          link.removeAttribute("href");
+        }
+      }
+
+      previous.addEventListener("click", () => showTutorial(currentIndex - 1));
+      next.addEventListener("click", () => showTutorial(currentIndex + 1));
+      // Arrow shortcuts apply only while a navigation button has focus.
+      // They do not override keyboard controls inside the iorad tutorial.
+      document.querySelector(".controls").addEventListener("keydown", event => {
+        if (event.target !== previous && event.target !== next) return;
+        if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+          event.preventDefault();
+          showTutorial(currentIndex + (event.key === "ArrowRight" ? 1 : -1));
+        }
+      });
+      showTutorial(0);
+    })();
+  </script>
+</body>
+</html>
