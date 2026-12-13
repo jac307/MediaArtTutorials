@@ -4,419 +4,351 @@
 
 ![Examples from previous Composition Techniques I activities](imgs/08.jpg)
 
-## Goal
+Create **three black-and-white compositions in Adobe Illustrator**. Explore graphic texture, scanned texture, and repeated lines. Use Adobe Photoshop to process a copy of your original scan.
 
-Design and create **three black-and-white digital compositions** that explore repetition, texture, contrast, and space.
+**Submit five files:** one PDF containing your three planning pages, one editable PDF for each finished composition, and your original unedited scan.
 
-- **Outputs:** Three planning sketches, three digital compositions, and one original unedited scan
-- **Interrelationships:** Union and Subtraction
-- **Wong principles:** Radiation, Anomaly, Concentration, Texture, Contrast, and Space
-- **Grid structures:** Inactive, Active, Visible, and Repetition-based
-- **Shapes:** Geometric, Accidental, Organic shapes
-- **Colour:** Black and white only
-- **Software:** Adobe Illustrator and Adobe Photoshop
-- **Scanning:** Use a flatbed or document scanner, not a phone-scanning app
+## Requirements for each composition
 
-## Complete the activity in four stages
+| Composition | Interrelationship of Form | Shapes or lines | Wong principles | Required process |
+|---|---|---|---|---|
+| **1** | Union | Organic shapes | Anomaly + Concentration + Texture | Follow a benocds Illustrator pattern tutorial to create a graphic texture. |
+| **2** | Subtraction | Accidental shapes | Texture + Contrast | Scan physical materials, process a copy in Photoshop, and embed the texture in Illustrator. |
+| **3** | No assigned relationship or super-unit | Repeated lines only | Radiation + Space | Follow a benocds Illustrator pattern tutorial and apply at least **three controlled variations**. |
 
-Complete the following stages in order.
+Compositions **1 and 2** must each include **at least eight repeated super-units**. Use a different repetition grid and grid structure for each of the three compositions.
 
-<!-- SECTION 1 -->
+For Composition 2, use a **flatbed or document scanner**, not a phone-scanning app.
 
 <details class="tutorial-section" id="review-the-concepts">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 1: Review the concepts</span>
-    <span class="section-description">
-      Review the assigned relationships of form, design principles, surface strategies, and spatial approaches before planning.
-    </span>
+    <span class="section-title" role="heading" aria-level="2">Concepts from the lecture</span>
+    <span class="section-description">Reference definitions and examples.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
-## Principles of Two-Dimensional Design
+Use this section and the lecture slides as references while you work.
 
 ### Interrelationships of Form
 
-![Union, Subtraction, and Intersection](imgs/Interrrelations-Part2.png)
+![Reference diagram comparing Union, Subtraction, Intersection, and Coinciding](imgs/Interrrelations-Part2.png)
 
-Each composition begins with a super-unit that clearly demonstrates one assigned relationship:
+- **Union — Composition 1:** Merge two or more forms into one larger form. The internal boundaries between the original forms disappear.
+- **Subtraction — Composition 2:** Remove part of one form using another. The cut creates a new contour and negative space.
+- **Intersection:** Keep only the area shared by overlapping forms. Included here for reference.
+- **Coinciding:** Place two forms in exactly the same position so that they appear as one. Included here for reference.
 
-- **Union:** Two or more forms merge and become one larger form. The internal boundaries between the original forms disappear.
-- **Subtraction:** One form removes a visible area from another, creating a new contour and an active negative space.
-- **Intersection:** Only the area shared by the overlapping forms remains visible.
-- **Coinciding:** Two forms occupy exactly the same position and overlap completely, appearing as a single form.
+### Super-unit
 
-### Super-unit versus composition
+![Examples of super-units made by combining shapes](imgs/03.png)
 
-![Examples of super-units](imgs/03.png)
+A **super-unit** combines two or more shapes using an Interrelationship of Form. For Compositions 1 and 2, repeat and vary this unit to build your composition. Keep the assigned relationship recognizable as you make changes.
 
-A **super-unit** is a small structure created by combining two or more shapes through an Interrelationship of Form.
+Composition 3 uses repeated lines and does not require a super-unit.
 
-The final composition must develop that starting structure into a larger visual system:
-
-1. Create one clearly resolved super-unit.
-2. Repeat the super-unit at least eight times.
-3. Alter the repeated instances in a controlled way.
-4. Organize the instances through the assigned repetition grid, grid structures, and principles.
-5. Use the complete square format, including its edges, margins, and negative spaces.
-
-The assigned relationship inside the original super-unit must remain identifiable after the instances are repeated and altered.
-
-### Other Principles
+### Wong: Design principles
 
 <div class="gestalt-principles-grid">
-  
-  <!-- Radiation -->
-  <figure class="gestalt-principle-card">
-     <img
+
+<figure class="gestalt-principle-card">
+    <img
       src="imgs/principle-radiation.png"
-      alt="Example showing repeated forms arranged around a common centre and extending outward"
+      alt="Repeated forms arranged around a common centre"
       loading="lazy"
     >
 
     <figcaption>
-      <h3 role="heading" aria-level="5">Radiation</h3>
-      <p>
-        Radiation organizes repeated forms around a common centre. Changes in direction, scale, spacing, or rotation can create movement, emphasis, and a strong focal point.
-      </p>
+      <h4>Radiation</h4>
+      <p>Arrange repeated forms around one centre or several related centres. Changes in direction, spacing, or scale can create movement and emphasis.</p>
     </figcaption>
   </figure>
 
-  <!-- Anomaly -->
-  <figure class="gestalt-principle-card">
+<figure class="gestalt-principle-card">
     <img
       src="imgs/principle-anomaly.png"
-      alt="Example showing one form that differs from an otherwise consistent visual system"
+      alt="One form that differs from an otherwise consistent system"
       loading="lazy"
     >
 
     <figcaption>
-      <h3 role="heading" aria-level="5">Anomaly</h3>
-      <p>
-        An anomaly is an intentional irregularity within an otherwise consistent system. A change in shape, size, position, direction, value, or texture can interrupt the pattern and create emphasis.
-      </p>
+      <h4>Anomaly</h4>
+      <p>Introduce an intentional difference within a consistent system. A change in shape, size, position, direction, or texture can interrupt the pattern and create emphasis.</p>
     </figcaption>
   </figure>
 
-  <!-- Concentration -->
-  <figure class="gestalt-principle-card">
+<figure class="gestalt-principle-card">
     <img
       src="imgs/principle-concentration.png"
-      alt="Example showing repeated forms distributed from sparse areas to densely grouped areas"
+      alt="Repeated forms distributed between dense and sparse areas"
       loading="lazy"
     >
 
     <figcaption>
-      <h3 role="heading" aria-level="5">Concentration</h3>
-      <p>
-        Concentration organizes forms through changes in density and distribution. Elements may gather around a point, line, area, or direction, creating dense and sparse regions within the composition.
-      </p>
+      <h4>Concentration</h4>
+      <p>Vary the density and distribution of repeated forms. Elements may gather around a point, line, or area, creating dense and sparse regions.</p>
     </figcaption>
   </figure>
 
-  <!-- Texture -->
-  <figure class="gestalt-principle-card">
+<figure class="gestalt-principle-card">
     <img
       src="imgs/principle-texture.png"
-      alt="Example showing visible surface variation created through repeated marks and physical material"
+      alt="Surface variation created through repeated marks and physical material"
       loading="lazy"
     >
 
     <figcaption>
-      <h3 role="heading" aria-level="5">Texture</h3>
-      <p>
-        Texture describes the visual or physical qualities of a surface. Changes in marks, grain, density, pattern, material, and value can make a form appear smooth, rough, soft, irregular, flat, or dimensional.
-      </p>
+      <h4>Texture</h4>
+      <p>Use marks, grain, pattern, or physical surface detail to make areas appear smooth, rough, fine, coarse, dense, or irregular.</p>
     </figcaption>
   </figure>
 
-  <!-- Contrast -->
-  <figure class="gestalt-principle-card">
+<figure class="gestalt-principle-card">
     <img
       src="imgs/principle-contrast.png"
-      alt="Example showing strong differences in scale, value, shape, direction, and texture"
+      alt="Differences in scale, value, shape, direction, and texture"
       loading="lazy"
     >
 
     <figcaption>
-      <h3 role="heading" aria-level="5">Contrast</h3>
-      <p>
-        Contrast creates a clear difference between visual elements. It may be developed through size, shape, value, direction, position, density, texture, or positive and negative space.
-      </p>
+      <h4>Contrast</h4>
+      <p>Create clear differences through size, shape, value, direction, density, texture, or positive and negative space.</p>
     </figcaption>
   </figure>
 
-  <!-- Space -->
-  <figure class="gestalt-principle-card">
+<figure class="gestalt-principle-card">
     <img
       src="imgs/principle-space.png"
-      alt="Example showing forms organized to create flat, illusory, or conflicting spatial relationships"
+      alt="Forms creating flat, illusory, or conflicting spatial relationships"
       loading="lazy"
     >
 
     <figcaption>
-      <h3 role="heading" aria-level="5">Space</h3>
-      <p>
-        Space is created through the relationships between forms and the surrounding field. Scale, position, overlap, cropping, direction, and positive–negative relationships can produce flat, illusory, or fluctuating spatial effects.
-      </p>
+      <h4>Space</h4>
+      <p>Use the relationship between forms and the surrounding field to create a flat surface, an illusion of depth, or an unstable spatial reading.</p>
     </figcaption>
   </figure>
 
 </div>
 
-> **Source:** Wong, W. (1972). *Principles of Two-Dimensional Design*. Van Nostrand Reinhold Company.
+### Types of space — Composition 3
+
+Choose one spatial approach for your repeated-line composition.
+
+<div class="gestalt-principles-grid">
+
+<figure class="gestalt-principle-card">
+    <img
+      src="imgs/principle-flat-space.png"
+      alt="Repeated lines arranged without a clear illusion of depth"
+      loading="lazy"
+    >
+
+    <figcaption>
+      <h4>Flat Space</h4>
+      <p>Keep the lines on the same visual plane without a clear impression of foreground, background, or depth.</p>
+    </figcaption>
+  </figure>
+
+<figure class="gestalt-principle-card">
+    <img
+      src="imgs/principle-illusory-space.png"
+      alt="Repeated lines creating an illusion of depth and distance"
+      loading="lazy"
+    >
+
+    <figcaption>
+      <h4>Illusory Space</h4>
+      <p>Use changes in spacing, direction, scale, or density to make lines appear to advance, recede, or extend into space.</p>
+    </figcaption>
+  </figure>
+
+<figure class="gestalt-principle-card">
+    <img
+      src="imgs/principle-fluctuating-conflicting-space.png"
+      alt="Repeated lines producing unstable or contradictory spatial relationships"
+      loading="lazy"
+    >
+
+    <figcaption>
+      <h4>Fluctuating and Conflicting Space</h4>
+      <p>Create an unstable spatial reading. Lines may shift between foreground and background, or suggest contradictory directions and depths.</p>
+    </figcaption>
+  </figure>
+
+</div>
+
+> Source: Wong, W. (1972). *Principles of Two-Dimensional Design*. Van Nostrand Reinhold Company.
 
 ### Two approaches to texture
 
-**Graphic texture — Composition 1:** Create a visible surface quality through repeated vector shapes, points, lines, or marks. Vary their spacing, scale, direction, or density to make areas appear coarse, fine, dense, sparse, or irregular. Apply the process from your selected Illustrator pattern tutorial.
+**Graphic texture — Composition 1:** Build a surface from repeated vector shapes, points, lines, or marks. Vary their spacing, scale, direction, or density using your selected Illustrator tutorial.
 
-![Examples from previous Composition Techniques I activities](imgs/benocds-examples.png)
+![Examples of graphic textures by benocds](imgs/benocds-examples.png)
 
-> **Source:** [@benocds on Instagram](https://www.instagram.com/benocds/){:target="_blank" rel="noopener noreferrer"}.
+> Source: [@benocds on Instagram](https://www.instagram.com/benocds/){:target="_blank" rel="noopener noreferrer"}.
 
-**Photographic texture — Composition 2:** Capture the surface detail of physical materials with a flatbed or document scanner. The resulting image may show grain, fibres, folds, roughness, irregularities, or layered material. Process a copy of the scan in Photoshop and embed it in Illustrator.
+**Photographic texture — Composition 2:** Use a scanner to capture the surface detail of physical materials, such as grain, fibres, folds, or irregularities. Process a copy of the scan in Photoshop and embed it in Illustrator.
 
-![Examples from previous Composition Techniques I activities](imgs/brontepalmer-examples.png)
+![Examples of scanned textures by Bronte Palmer](imgs/brontepalmer-examples.png)
 
-> **Source:** [@brontepalmer on Instagram](https://www.instagram.com/brontepalmer/){:target="_blank" rel="noopener noreferrer"}.
+> Source: [@brontepalmer on Instagram](https://www.instagram.com/brontepalmer/){:target="_blank" rel="noopener noreferrer"}.
 
-In both compositions, texture must contribute to the organization of the work. Consider how it changes visual weight, emphasis, contrast, and the relationship between forms and their surrounding space.
+Use texture to affect visual weight, emphasis, contrast, and the relationship between forms and their surrounding space.
 
 </div>
 </details>
 
-<!-- SECTION 2 -->
+---
+
+**Complete this version in the order presented below.**
 
 <details class="tutorial-section" id="plan-and-sketch-the-three-compositions">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 2: Plan and sketch the three compositions</span>
-    <span class="section-description">
-      Design each super-unit, select a different repetition grid and grid structure, and plan how the unit will be repeated and altered.
-    </span>
+    <span class="section-title" role="heading" aria-level="2">Stage 1: Plan your compositions</span>
+    <span class="section-description">Create three planning pages and ask for feedback.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
 Create **one planning page for each composition**.
 
-## Select the repetition grids
+### <span class="step-label">Choose your grids</span>
 
-Choose **one different repetition grid for each composition**. Do not repeat the same grid.
+Choose separately from the two sets below:
 
-![Examples of repetition arrangements](imgs/11.png)
+- **Repetition grid:** The pattern used to arrange your units or lines.
+- **Grid structure:** How the grid divisions affect the forms and surrounding space.
 
-Select the grid that best supports:
+Use a different option from **each set** for every composition.
 
-- The assigned Interrelationship of Form
-- The assigned Wong principles
-- The assigned Samara approach
-- The organization of the repeated and altered super-units
+#### Repetition grids
 
----
+![Repetition-grid options discussed in the lecture](imgs/04.png)
 
-## <span class="step-label">Composition 1</span>
+#### Grid structures
 
-| Interrelationship of Form | Wong principles | Required process |
-|---|---|---|
-| **Union** | **Anomaly + Concentration + Texture** | **Illustrator pattern tutorial from benocds** |
+![Grid-structure options discussed in the lecture](imgs/05.png)
 
-Create a super-unit by merging **organic shapes** through **Union**. Organic shapes have irregular or flowing contours. The combined forms must read as one larger form without visible internal boundaries.
+Label both choices on each planning page. Show how they affect the forms and **negative space**—the spaces around and between forms.
 
-Use **Concentration** to create areas of increasing and decreasing density. Introduce one clear **Anomaly** that interrupts the visual system and becomes a point of emphasis. Texture may help distinguish the anomaly or reinforce the changes in concentration.
+### <span class="step-label">Composition 1: Union and graphic texture</span>
 
-**Introduce texture:** select one of the Illustrator pattern tutorial below and apply its process to develop a **graphic texture**.
+Create a super-unit by merging **organic shapes** through **Union**. Organic shapes have irregular or flowing contours. The result must read as one larger form without internal boundaries between the original shapes.
 
-- [Illustrator pattern tutorial — Option 1](https://www.instagram.com/p/Dgc042uPldS/){:target="_blank"}
-- [Illustrator pattern tutorial — Option 2](https://www.instagram.com/p/DgaQF2FJuOc/){:target="_blank"}
-- [Illustrator pattern tutorial — Option 3](https://www.instagram.com/p/DgXrTMERKp5/){:target="_blank"}
-- [Illustrator pattern tutorial — Option 4](https://www.instagram.com/p/DgKzUc3xTd0/){:target="_blank"}
-- [Illustrator pattern tutorial — Option 5](https://www.instagram.com/p/DgDE7mECkLi/){:target="_blank"}
+Choose one of these **benocds Illustrator pattern tutorials**:
 
-On the planning page:
+- [Illustrator pattern tutorial — Option 1](https://www.instagram.com/p/Dgc042uPldS/){:target="_blank" rel="noopener noreferrer"}
+- [Illustrator pattern tutorial — Option 2](https://www.instagram.com/p/DgaQF2FJuOc/){:target="_blank" rel="noopener noreferrer"}
+- [Illustrator pattern tutorial — Option 3](https://www.instagram.com/p/DgXrTMERKp5/){:target="_blank" rel="noopener noreferrer"}
+- [Illustrator pattern tutorial — Option 4](https://www.instagram.com/p/DgKzUc3xTd0/){:target="_blank" rel="noopener noreferrer"}
+- [Illustrator pattern tutorial — Option 5](https://www.instagram.com/p/DgDE7mECkLi/){:target="_blank" rel="noopener noreferrer"}
+
+On your planning page:
 
 1. Draw the original super-unit and label how it applies **Union**.
-2. Include the selected tutorial's direct link and identify the process you will apply.
-3. Sketch at least **eight repeated instances** organized through the selected repetition grid.
-4. Show where the **graphic texture** will appear and how it will be constructed.
-5. Show how changes in spacing, grouping, or density create **Concentration**.
-6. Identify the **Anomaly** and explain what makes it different from the surrounding forms.
+2. Include your selected tutorial's direct link and name the process you will use.
+3. Show at least **eight repeated super-units** arranged on your selected grid.
+4. Mark where the **graphic texture** will appear and how you will construct it.
+5. Vary spacing, grouping, or density to create **Concentration**.
+6. Identify one clear **Anomaly** and explain how it differs from the surrounding forms.
 
----
+### <span class="step-label">Composition 2: Subtraction and scanned texture</span>
 
-## <span class="step-label">Composition 2</span>
+Create a super-unit through **Subtraction**, using **accidental shapes**. These irregular shapes emerge from processes such as tearing, crumpling, or other material experiments. The subtraction must create a visible contour and negative space.
 
-| Interrelationship of Form | Wong principles | Required process |
-|---|---|---|
-| **Subtraction** | **Texture + Contrast** | **Original photographic texture created with a scanner** |
+Plan an original texture made with a **flatbed or document scanner**. These examples show possible approaches:
 
-Using **accidental shapes**, create a super-unit by subtracting one form from another. Accidental shapes are irregular forms that emerge from processes such as tearing, crumpling, spilling, or material experiments. The subtraction must create a clearly visible contour and negative space.
+- [Scanner texture example — Option 1](https://www.instagram.com/p/Dfmw9HRN_vA/){:target="_blank" rel="noopener noreferrer"}
+- [Scanner texture example — Option 2](https://www.instagram.com/p/DfAKEOktjp5/){:target="_blank" rel="noopener noreferrer"}
+- [Scanner texture example — Option 3](https://www.instagram.com/p/Df40j2DthyA/){:target="_blank" rel="noopener noreferrer"}
 
-Create an original **photographic texture** by experimenting with a **flatbed or document scanner**. Here, photographic texture means an image of physical surface detail. A digital scan meets this requirement; a phone-scanning app does not. These are some examples:
-
-- [Illustrator pattern tutorial — Example 1](https://www.instagram.com/p/Dfmw9HRN_vA/){:target="_blank"}
-- [Illustrator pattern tutorial — Example 2](https://www.instagram.com/p/DfAKEOktjp5/){:target="_blank"}
-- [Illustrator pattern tutorial — Example 3](https://www.instagram.com/p/Df40j2DthyA/){:target="_blank"}
-
-Repeat and alter the super-unit, then integrate the processed texture into the forms, negative spaces, or background. Use **Contrast** to distinguish textured and untextured areas, rough and smooth surfaces, dense and sparse detail, or light and dark values.
-
-On the planning page:
+On your planning page:
 
 1. Draw the original super-unit and label how it applies **Subtraction**.
-2. Identify the physical materials and scanner experiments you plan to try.
-3. Sketch at least **eight repeated instances** organized through a repetition grid different from Composition 1.
-4. Mark where the **photographic texture** will appear.
-5. Explain how the texture will create **Contrast** and contribute to the composition.
+2. Identify the materials and scanner experiments you plan to try.
+3. Show at least **eight repeated super-units** arranged on your selected grid.
+4. Mark where the **scanned texture** will appear: within the forms, in their negative spaces, or in the background.
+5. Explain how texture will create **Contrast**, such as rough and smooth areas, dense and sparse detail, or light and dark values.
 
----
+### <span class="step-label">Composition 3: Radiation and space</span>
 
-## <span class="step-label">Composition 3</span>
+Choose a tutorial from the **benocds list above** and adapt its process to **repeated lines only**. This composition does not use an Interrelationship of Form or a super-unit.
 
-| Wong principles | Required visual element | Required process |
-|---|---|---|
-| **Radiation + Space** | **Repeated lines** | **Illustrator pattern tutorial from benocds** |
+On your planning page:
 
-Follow your selected Illustrator pattern tutorial and apply its process to create a composition using **repeated lines only**. Vary their thickness, curvature, direction, spacing, or length. This composition does not use an Interrelationship of Form or a super-unit.
+1. Include your selected tutorial's direct link and name the process you will use.
+2. Identify your chosen type of **Space**: flat, illusory, or fluctuating and conflicting.
+3. Mark one centre or several related centres of **Radiation**.
+4. Show how the lines radiate inward, outward, or around those centres.
+5. Introduce at least **three controlled variations** from the table below.
+6. Explain how those variations support your chosen type of space.
 
-Use **Radiation** to organize the lines around a common centre or multiple related centres. Changes in direction, spacing, length, thickness, and rotation should create movement and emphasis.
+| Variation | What you can change |
+|---|---|
+| **Direction / rotation** | Change the angles or orientation of the lines. |
+| **Length** | Make selected lines longer or shorter. |
+| **Thickness** | Vary the weight of the lines. |
+| **Spacing** | Bring lines closer together or spread them apart. |
+| **Curvature** | Change how sharply or gradually the lines curve. |
+| **Interruption** | Break selected lines or introduce gaps. |
+| **Cropping** | Let lines enter or leave the square format. |
 
-Use the repeated lines to explore one type of **Space**:
+Develop the lines across the square. A single line drawing, an isolated group of lines, or a regular pattern without controlled variation does not meet the requirements.
 
-<div class="gestalt-principles-grid">
+Combine the three planning pages into **one PDF**. Use the sketches filename listed under **Submission files**.
 
-  <!-- Flat Space -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/principle-flat-space.png"
-      alt="Example showing repeated lines arranged without a clear illusion of depth"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Flat Space</h3>
-      <p>
-        Flat space keeps forms on the same visual plane. Repeated lines may vary in direction, length, weight, or spacing, but they do not create a clear impression of foreground, background, or depth.
-      </p>
-    </figcaption>
-  </figure>
-
-  <!-- Illusory Space -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/principle-illusory-space.png"
-      alt="Example showing repeated lines creating the illusion of depth and distance"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Illusory Space</h3>
-      <p>
-        Illusory space creates the impression of depth within a flat format. Changes in scale, spacing, direction, overlap, density, or perspective can make lines appear to advance, recede, or extend into space.
-      </p>
-    </figcaption>
-  </figure>
-
-  <!-- Fluctuating and Conflicting Space -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/principle-fluctuating-conflicting-space.png"
-      alt="Example showing repeated lines producing unstable and contradictory spatial relationships"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Fluctuating and Conflicting Space</h3>
-      <p>
-        Fluctuating and conflicting space creates an unstable spatial reading. Lines may appear to shift between foreground and background, while contradictory directions, overlaps, scales, or perspectives prevent one fixed interpretation.
-      </p>
-    </figcaption>
-  </figure>
-
-</div>
-
-Consider how the lines relate to the square format. They may divide areas, cross the grid, touch the margins, or enter and leave the artboard. Use these decisions to support the selected type of Space.
-
-On the planning page:
-
-1. Include the selected tutorial's direct link and identify the process you will apply.
-2. Identify the selected type of **Space**.
-3. Identify the centre or centres of **Radiation**.
-4. Show how the lines radiate inward, outward, or around the selected centre or centres.
-5. Introduce at least **three controlled variations**, such as direction, rotation, length, thickness, spacing, curvature, interruption, or cropping.
-6. Explain how these variations support the selected type of Space.
-
-> The final work must be a developed composition of repeated and altered lines. A single line drawing, isolated group of lines, or regular pattern without controlled variation does not meet the requirements.
-
----
-
-### Export Sketches
-
-Combine the three planning pages into one PDF:
-
-- **Filename:** `Lastname-Firstname-CompTech1-Part2-Sketches.pdf`
-
-Ask the instructor for feedback before creating the final digital compositions.
+> **Ask the instructor for feedback before creating the final digital compositions.**
 
 </div>
 </details>
 
-<!-- SECTION 3 -->
-
 <details class="tutorial-section" id="set-up-and-build-the-three-compositions">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 3: Set up and build the three compositions</span>
-    <span class="section-description">
-      Create the Illustrator files, scan and process the original texture, build each super-unit, and develop the complete compositions.
-    </span>
+    <span class="section-title" role="heading" aria-level="2">Stage 2: Build your compositions</span>
+    <span class="section-description">Set up your files, build the artwork, and scan and process your texture.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
-Create one separate Adobe Illustrator file for each composition.
+Create **one Illustrator file for each composition**. Follow your plans and the requirements in the table above.
 
-## Set up the Illustrator files
+### <span class="step-label">Document setup</span>
 
-Use the following settings:
+| Setting | Required value |
+|---|---|
+| Units | Pixels |
+| Artboard | 1000 × 1000 px; square (1:1) |
+| Bleed | 10 px on all sides |
+| Colour mode | RGB |
+| Raster effects | High, 300 PPI |
+| Margin guides | Follow the required setup tutorial below |
 
-- **Units:** Pixels
-- **Size:** 1000 × 1000 px
-- **Aspect ratio:** 1:1
-- **Bleed:** 10 px on all sides
-- **Colour mode:** RGB
-- **Raster effects:** High, 300 PPI
+Create these layers in this order, from top to bottom:
 
-Create and name these layers:
+| Layer | Contents |
+|---|---|
+| **Guides** | Margin guides and grid lines used only for positioning |
+| **Composition** | Original super-unit and repeated units for Compositions 1 and 2; repeated lines for Composition 3; any texture applied within forms or negative spaces |
+| **Background** | Black or white background, any background texture, and any intentionally visible grid |
 
-1. **Guides** — grid, margins, and construction lines
-2. **Composition** — super-units and final vector forms
-3. **Background** — black or white background field and/or **texture**
+<iframe title="Tutorial: Illustrator document setup" src="https://www.iorad.com/player/2802278/Adobe-Illustrator-1--Document-Setup?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-Use these working filenames:
+> **Required:** Follow the document setup tutorial, including the margin guides and layers.
 
-- `Lastname-Firstname-CompTech1-Part2-1.ai`
-- `Lastname-Firstname-CompTech1-Part2-2.ai`
-- `Lastname-Firstname-CompTech1-Part2-3.ai`
+---
 
-### Illustrator document setup
-
-> **Required tutorial:** Follow this tutorial step by step. It includes the required document settings, **margin guides**, bleed, colour mode, raster-effects resolution, and layer setup. Skipping steps or using different settings may result in lost marks.
-
-<iframe src="https://www.iorad.com/player/2802278/Adobe-Illustrator-1--Document-Setup?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
-
-### Additional Illustrator tools
+### <span class="step-label">Additional Illustrator tools</span>
 
 <iframe title="Tutorial: More tools and behaviours in Adobe Illustrator" src="https://www.iorad.com/player/2498938/More-tools-and-behaviours-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-## Create the grids
+---
 
-![Examples of grid structures](imgs/11.png)
+### <span class="step-label">Build the grids</span>
 
-Recreate the selected grid for each composition in the **Guides** layer.
+Create each selected grid. Convert lines used only for positioning into **guides** and keep them in the **Guides** layer. These must stay out of the exported artwork.
 
-Use a different grid structure for each file. The grid should organize the placement, alignment, spacing, and movement of the repeated super-units.
-
-A grid may remain visible only when its visible structure is an intentional part of the final composition.
-
-> Although grids begin as drawn lines, **all grids**—unless they are intentionally visible—**must be converted into guides**. This ensures that the grid remains available in Illustrator but does not appear when the document is printed or viewed outside Illustrator.
+Place any grid lines that are part of the finished design in the **Background** layer.
 
 <iframe
   src="tutorials/grid-tutorial-viewer-2.html"
@@ -428,225 +360,148 @@ A grid may remain visible only when its visible structure is an intentional part
   allowfullscreen>
 </iframe>
 
-## Create the original super-units
+---
 
-Use geometric, organic, or accidental shapes to create:
+### <span class="step-label">Build the super-units — Compositions 1 and 2</span>
 
-- **Composition 1:** Union + Arranging Form
-- **Composition 2:** Subtraction + Surface Activity
+1. Create the original super-unit in the **Composition** layer: **Union with organic shapes** for Composition 1; **Subtraction with accidental shapes** for Composition 2.
+2. Repeat it to include at least **eight super-units**.
+3. Arrange and vary the units using your selected grid and structure.
+4. Keep the assigned relationship recognizable throughout the composition.
 
-Place the original super-unit in the **Composition** layer.
-
-Before repeating it, confirm that:
-
-- The assigned Interrelationship of Form is clearly visible.
-- The assigned Samara approach shapes the construction or spatial use of the super-unit.
-- The super-unit is visually resolved and can support controlled variation.
-
-<iframe src="https://www.iorad.com/player/2802531/Adobe-Illustrator-9--Interrelationships-of-From---Part-2?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+<iframe title="Tutorial: Interrelationships of Form – Part 2" src="https://www.iorad.com/player/2802531/Adobe-Illustrator-9--Interrelationships-of-From---Part-2?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 ---
 
-## Create Textures
+### <span class="step-label">Create the graphic texture — Composition 1</span>
 
-### Composition 1
+1. Follow the tutorial linked on your planning page to build your own artwork.
+2. Adapt the process to your Union super-units and planned texture.
+3. Vary spacing, scale, direction, or density to develop **Concentration** and one clear **Anomaly**.
+4. Compare the composition with your sketch and refine it across the square.
 
-1. Open the tutorial linked on the corresponding planning page.
-2. Follow the demonstrated Illustrator process to build your own artwork.
-3. Adapt the process to the assigned elements and principles.
-4. Compare the result with your planning sketch. Adjust the spacing, scale, direction, density, or cropping to develop the complete square composition.
-5. Keep the vector artwork editable. Do not replace it with a screenshot or flattened image of the pattern.
+Keep the vector artwork editable. Do not replace it with a screenshot or flattened image of the pattern.
 
-- [Illustrator pattern tutorial — Option 1](https://www.instagram.com/p/Dgc042uPldS/){:target="_blank"}
-- [Illustrator pattern tutorial — Option 2](https://www.instagram.com/p/DgaQF2FJuOc/){:target="_blank"}
-- [Illustrator pattern tutorial — Option 3](https://www.instagram.com/p/DgXrTMERKp5/){:target="_blank"}
-- [Illustrator pattern tutorial — Option 4](https://www.instagram.com/p/DgKzUc3xTd0/){:target="_blank"}
-- [Illustrator pattern tutorial — Option 5](https://www.instagram.com/p/DgDE7mECkLi/){:target="_blank"}
+---
 
-> Compositions must be in black and white.
+### <span class="step-label">Scan the texture — Composition 2</span>
 
-### Composition 2
+Use your own materials and a **flatbed or document scanner**.
 
-The texture used in Composition 2 must be created by you with a **flatbed or document scanner**.
+- [Review the available equipment](Equipment.md){:target="_blank" rel="noopener noreferrer"}
+- [Introduction to Flatbed Scanners](Scanners.md){:target="_blank" rel="noopener noreferrer"}
 
-Check:
-- [Review the available equipment](Equipment.md){:target="_blank"}
-- [Introduction to Flatbed Scanners](Scanners.md){:target="_blank"}
+> **The professor will bring and set up scanners during class.** Use this time to experiment and scan your texture. Students who do not attend must book a scanner and complete the steps independently.
 
-> **The professor will bring and set up scanners during class.** Use this time to experiment and scan your texture. Students who do not attend must book a scanner and complete the required steps independently.
-
-Possible materials to scan:
-
-- Paper
-- Cardboard
-- Fabric
-- Thread or string
-- Leaves or dry plant material
-- Packaging
-- Printed marks or fragments created by you
-- Crumpled, folded, cut, layered, or torn materials
-- Other safe objects with visible surface detail
+Try paper, cardboard, fabric, thread, dry leaves, packaging, marks you created, or crumpled, folded, cut, layered, or torn materials.
 
 Do not place wet, dirty, sharp, abrasive, sticky, or damaging materials on the scanner.
 
-#### Scan Settings
+| Scan setting | Required value |
+|---|---|
+| Resolution | At least **300 PPI**; **600 PPI recommended** for small or detailed materials |
+| Colour mode | Colour or grayscale |
+| File format | TIFF; PNG only if TIFF is unavailable from the scanner |
+| Original scan | Keep it **unedited and uncropped** |
 
-Use:
+Save the original immediately as **`Lastname-Firstname-CompTech1-Part2-Texture.tif`**. Use `.png` only when the scanner cannot save TIFF.
 
-- **Resolution:** Minimum 300 PPI
-- **Recommended resolution:** 600 PPI for small or highly detailed materials
-- **Colour mode:** Colour or grayscale
-- **File format:** TIFF or PNG
-- **Cropping:** Do not crop the original source scan
-- **Editing:** Do not edit the original source scan
+#### Process a copy in Photoshop
 
-Save the original file immediately after scanning:
-
-- `Lastname-Firstname-CompTech1-Part2-Texture.tif`
-
-Use `.png` only when the scanner does not provide TIFF.
-
-#### Process a copy of the scanned texture
-
-Do not edit the original source scan.
-
-Open a duplicate in Adobe Photoshop and convert it to grayscale or black and white You may also:
-
-- Crop or rotate
-- Adjust Levels or Curves
-- Increase or reduce contrast
-- Use Threshold
-- Clean minor scanner dust
-- Repeat or combine sections from your own scan
-
-> Save your image as a TIFF with the Photoshop layers preserved. This allows you to continue editing the file.
+1. Duplicate the scan. Keep the original unchanged for submission.
+2. Open the copy in Photoshop and convert it to grayscale or black and white.
+3. Adjust the texture as needed: crop, rotate, use Levels or Curves, change contrast, apply Threshold, clean minor scanner dust, or combine sections from your own scan.
+4. Save the processed copy as a **separate TIFF with Photoshop layers preserved**. Do not overwrite the original scan.
 
 <iframe title="Tutorial: Working on Image Textures in Adobe Photoshop" src="https://www.iorad.com/player/2499003/Working-on-Image-Textures-in-Adobe-Photoshop?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 #### Import and embed the texture
 
-- Import the processed texture into Composition 2.
-- If the texture appears only in the background, place it in the **Background layer**. Otherwise, place the texture in the **Composition layer**.
-- Apply it within the super-units or their negative spaces.
-- Use it to create Texture and Contrast.
-- Embed the image before saving and exporting the PDF file.
-
-> **Embed image before exporting.** Points will be deducted when linked images are missing or not embedded.
+1. Import the processed copy into Composition 2.
+2. Apply it within the super-units, in their negative spaces, or in the background.
+3. Use the texture to develop **Contrast**.
+4. Keep it in the **Composition** layer when used within forms or negative spaces, or the **Background** layer when used as a background.
+5. **Embed the image** before saving the final PDF.
 
 <iframe title="Tutorial: Importing and Masking an Image in Adobe Illustrator" src="https://www.iorad.com/player/2499031/Importing-and-Masking-an-Image-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
+> **The processed texture must be embedded.** Missing or unembedded images will affect the grade.
+
 ---
 
-## Develop the complete compositions
+### <span class="step-label">Build the repeated lines — Composition 3</span>
 
-1. **Composition 1 & 2:**
-    - Repeat the super-unit at least eight times.
-    - Maintain the assigned Interrelationship of Form throughout the repeated system
-    - Use the selected repetition grid to organize the complete composition.
-2. Use the assigned principles and strategies:
-   - **Composition 1:** Integrate a **vector texture** and develop Anomaly and Concentration
-   - **Composition 2:** Integrate the original **photographic texture** and develop Contrast.
-   - **Composition 3:** Radiation and Space
-4. Consider the relationship between the composition and the square format, including its grid, margins, edges, cropping, placement, and negative space.
-5. Refine visual balance with your eyes rather than relying only on mathematical alignment.
+1. Follow the tutorial linked on your planning page and adapt it to repeated lines.
+2. Arrange the lines around your planned centre or centres of **Radiation**.
+3. Apply at least **three controlled variations** to create your chosen type of **Space**.
+4. Use the grid, margins, edges, and negative space to develop the composition across the square.
 
-> The repeated instances must operate as a complete composition. A single super-unit, a row of identical copies, or copies placed without a clear visual system will not meet the activity requirements.
+Keep the lines editable as vector artwork.
 
-![Example of a developed composition built from repeated units](imgs/06.png)
+### <span class="step-label">Refine all three compositions</span>
+
+Check spacing, visual balance, edges, cropping, margins, and negative space. Refine the work by looking at the whole composition, rather than relying only on mathematical alignment.
+
+Compositions 1 and 2 must develop beyond a single super-unit or a row of identical copies. Composition 3 must develop beyond an isolated group of lines or an unchanged pattern.
+
+![Example of a complete composition developed from repeated units](imgs/06.png)
+
+Save your working files as **.ai**, using the same names as the composition PDFs listed below. Keep your original scan and processed TIFF as separate files.
 
 </div>
 </details>
 
-<!-- SECTION 4 -->
-
 <details class="tutorial-section" id="review-and-export-part-2">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 4: Review and Export Part 2</span>
-    <span class="section-description">
-      Check the compositions, original scan, layers, guides, margins, and editable PDF settings before submitting Part 2.
-    </span>
+    <span class="section-title" role="heading" aria-level="2">Stage 3: Check and save</span>
+    <span class="section-description">Save editable PDFs and check your compositions and original scan.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
-## Before submitting
+Your PDFs will be opened in Illustrator to check the artwork, setup, layers, guides, editable objects, and embedded texture.
 
-> Your PDF files will be opened in Adobe Illustrator to review the document setup, layers, guides, margins, and construction of the compositions.
+### <span class="step-label">Save each composition as an editable PDF</span>
 
-### Check the Illustrator document structure
+1. Choose **File → Save As → Adobe PDF**.
+2. Select **Preserve Illustrator Editing Capabilities**.
+3. Save using the required filename below.
 
-For each composition, confirm that the file contains the required layers:
+<iframe title="Tutorial: Save an editable Illustrator PDF" src="https://www.iorad.com/player/2802346/Adobe-Illustrator-8--Exporting-Adobe-Illustrator-as-PDF-with-preserved-layers-?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-1. **Guides**
-   - Contains the selected grid structure converted into guides when used only for positioning elements.
-   - Contains the margin guides created during document setup.
-   - Contains only non-printing guides and construction guides.
+### Final checklist
 
-2. **Composition**
-   - Contains the original super-unit
-   - Contains all repeated and altered instances
-   - Contains the final black-and-white vector composition
-   - (if used here:) Contains an embedded image rather than a missing linked file
-
-3. **Background**
-   - Contains the black or white background field.
-   - Contains any grid structure intentionally kept visible in the final composition.
-   - Sits behind the Composition layer.
-   - (if used here:) Contains an embedded image rather than a missing linked file
-
-### Save the editable PDF
-
-Use **File → Save As → Adobe PDF**.
-
-In the Adobe PDF settings, select:
-
-- **Preserve Illustrator Editing Capabilities**
-
-> This setting is required so that the layers, guides, editable vector objects, artboard, and document structure remain available when the PDF is reopened in Illustrator.
-
-<iframe src="https://www.iorad.com/player/2802346/Adobe-Illustrator-8--Exporting-Adobe-Illustrator-as-PDF-with-preserved-layers-?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
-
-### Final file check
-
-Open each submitted PDF twice:
-
-**Final PDF checklist**
-
-- [ ] **Check the PDF in a PDF viewer.** Confirm that the final composition displays correctly and that no guides or construction elements appear in the exported artwork.
-- [ ] **Check the PDF in Adobe Illustrator.** Confirm that the file opens correctly and remains editable.
-- [ ] **Check the filename.** Confirm that the filename follows the required naming structure exactly.
-- [ ] **Check the texture in Composition 2.** Confirm that the processed scanned texture is embedded, appears in the correct layer, and does not rely on a missing linked file.
-
-## Check the original scan
-
-Confirm that:
-
-- The original scan is unedited and uncropped.
-- The filename follows the required structure.
-- The scan was created with a flatbed or document scanner, not a phone-scanning app.
-- The original scan is included as a separate submission file.
-- Name and extension: `Lastname-Firstname-CompTech1-Part2-Texture.tif`
-
-Use `.png` for the original scan only when TIFF is unavailable from the scanner.
+- [ ] Each composition follows its assigned relationship, shapes or lines, principles, and process.
+- [ ] Compositions 1 and 2 each contain at least **eight repeated super-units**.
+- [ ] Composition 1 includes a graphic texture, changes in concentration, and one clear anomaly.
+- [ ] Composition 2 includes your own scanned texture, embedded in the correct layer and used to create contrast.
+- [ ] Composition 3 uses repeated lines, radiation, one type of space, and at least **three controlled variations**.
+- [ ] Each composition uses different repetition-grid and grid-structure selections.
+- [ ] All final artwork is black and white.
+- [ ] Document settings, margin guides, and the three named layers are correct.
+- [ ] Each PDF displays correctly in a PDF viewer, without positioning grids or guides.
+- [ ] Each PDF reopens in Illustrator with editable artwork, layers, guides, and any embedded texture intact.
+- [ ] The original scan is **unedited and uncropped**, comes from a flatbed or document scanner, and is included as a separate file.
+- [ ] All **five submission files** are included and correctly named.
 
 </div>
 </details>
 
 ---
 
-## Submission files
+## <span class="step-label">Submission files</span>
 
 | Item | Required filename |
 |---|---|
-| Sketches PDF | `Lastname-Firstname-CompTech1-Part2-Sketches.pdf` |
-| Composition 1 PDF | `Lastname-Firstname-CompTech1-Part2-1.pdf` |
-| Composition 2 PDF | `Lastname-Firstname-CompTech1-Part2-2.pdf` |
-| Composition 3 PDF | `Lastname-Firstname-CompTech1-Part2-3.pdf` |
+| Three planning pages in one PDF | `Lastname-Firstname-CompTech1-Part2-Sketches.pdf` |
+| Composition 1 | `Lastname-Firstname-CompTech1-Part2-1.pdf` |
+| Composition 2 | `Lastname-Firstname-CompTech1-Part2-2.pdf` |
+| Composition 3 | `Lastname-Firstname-CompTech1-Part2-3.pdf` |
 | Original unedited scan | `Lastname-Firstname-CompTech1-Part2-Texture.tif` |
 
-Use `.png` for the original scan only when TIFF is unavailable from the scanner.
+Use `.png` for the original scan only when TIFF is unavailable from the scanner. Keep your `.ai` files and processed TIFF as working files.
 
-> Files that cannot be opened, identified, or accessed may need to be resubmitted and may be considered late. Missing layers or margins, unembedded images, unconverted grids, flattened or non-editable files, incomplete repetition, or compositions based on only one isolated super-unit will affect the grade.
+> Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing composition or document-setup requirements, unembedded textures, or flattened or non-editable PDFs will affect the grade.
 
 ---
 

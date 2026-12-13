@@ -155,6 +155,10 @@ A **super-unit** combines two or more shapes using an Interrelationship of Form.
 </div>
 </details>
 
+---
+
+**Complete this version in the order presented below.**
+
 <details class="tutorial-section" id="plan-and-sketch-the-three-compositions">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Stage 1: Plan your compositions</span>
