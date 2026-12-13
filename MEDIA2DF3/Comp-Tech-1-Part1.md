@@ -153,6 +153,8 @@ Source: Samara, T. (2007). “Seeing Form and Space: Categories of Form.” In *
 </div>
 </details>
 
+---
+
 <details class="tutorial-section" id="plan-and-sketch-the-three-compositions">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Stage 1: Plan your compositions</span>
