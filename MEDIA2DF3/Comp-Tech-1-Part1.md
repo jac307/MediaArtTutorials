@@ -18,7 +18,7 @@ Create **three black-and-white vector compositions in Adobe Illustrator**. Use g
 
 Each composition must include **at least eight units**. Use a different repetition grid and grid structure for each composition.
 
-**Typed of changes:** size, outline, proportion, position, overlap, cropping, or the use of black and white. Composition 3 may also change how closely units are grouped.
+**Typed of changes:** size, outline, proportion, position, overlap, cropping, or the use of positive and negative. Composition 3 may also change how closely units are grouped.
 
 <details class="tutorial-section" id="review-the-concepts">
   <summary>
@@ -165,7 +165,7 @@ A **super-unit** combines two or more shapes using an Interrelationship of Form.
 
 Create **one planning page for each composition**.
 
-### Choose your grids
+### <span class="step-label">Choose your grids</span>
 
 Choose separately from the two sets below:
 
@@ -182,7 +182,7 @@ Use a different option from **each set** for every composition.
 
 ![Grid-structure options discussed in the lecture](imgs/05.png)
 
-### Draw and label each plan
+### <span class="step-label">Draw and label each plan</span>
 
 1. Draw your super-unit using the assigned relationship and form category in the table above.
 2. Add a short note explaining how it uses **Dot**, **Plane and Mass**, or **Line**.
@@ -205,7 +205,7 @@ Choose from the changes below. Follow the number of changes required for your co
 
 Combine the three planning pages into **one PDF**. Use the sketches filename listed under **Submission files**.
 
-**Ask the instructor for feedback before creating the final digital compositions.**
+> **Ask the instructor for feedback before creating the final digital compositions.**
 
 </div>
 </details>
@@ -220,7 +220,7 @@ Combine the three planning pages into **one PDF**. Use the sketches filename lis
 
 Create **one Illustrator file for each composition**. Follow your plans and use the requirements in the table above.
 
-### Document setup
+### <span class="step-label">Document setup</span>
 
 | Setting | Required value |
 |---|---|
@@ -231,12 +231,6 @@ Create **one Illustrator file for each composition**. Follow your plans and use 
 | Raster effects | High, 300 PPI |
 | Margin guides | Follow the required setup tutorial below |
 
-**Required:** Follow the document setup tutorial, including the margin guides and layers.
-
-<iframe title="Tutorial: Illustrator document setup" src="https://www.iorad.com/player/2802278/Adobe-Illustrator-1--Document-Setup?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
-
-### Layers
-
 Create these layers in this order, from top to bottom:
 
 | Layer | Contents |
@@ -245,11 +239,19 @@ Create these layers in this order, from top to bottom:
 | **Composition** | Original super-unit and repeated or altered units |
 | **Background** | Black or white background and any intentionally visible grid |
 
-### Basic tools
+<iframe title="Tutorial: Illustrator document setup" src="https://www.iorad.com/player/2802278/Adobe-Illustrator-1--Document-Setup?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
+> **Required:** Follow the document setup tutorial, including the margin guides and layers.
+
+---
+
+### <span class="step-label">Basic Tools</span>
 
 <iframe title="Tutorial: Basic tools and behaviours in Adobe Illustrator" src="https://www.iorad.com/player/2496027/Basic-tools-and-behaviours-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
-### Build the grids
+---
+
+### <span class="step-label">Build the grids</span>
 
 Create each selected grid. Convert lines used only for positioning into **guides** and keep them in the **Guides** layer. These must stay out of the exported artwork.
 
@@ -265,7 +267,9 @@ Place any grid lines that are part of the finished design in the **Background** 
   allowfullscreen>
 </iframe>
 
-### Build the compositions
+---
+
+### <span class="step-label">Build the compositions</span>
 
 1. Create your original super-unit in the **Composition** layer.
 2. Repeat it to include at least **eight units**.
@@ -296,7 +300,7 @@ Save your working files as **.ai**, using the same names as the composition PDFs
 
 Your PDFs will be opened in Illustrator to check the artwork, setup, layers, guides, and editable objects.
 
-### Save each composition as an editable PDF
+### <span class="step-label">Save each composition as an editable PDF</span>
 
 1. Choose **File → Save As → Adobe PDF**.
 2. Select **Preserve Illustrator Editing Capabilities**.
@@ -319,7 +323,7 @@ Your PDFs will be opened in Illustrator to check the artwork, setup, layers, gui
 
 ---
 
-## Submission files
+## <span class="step-label">Submission files</span>
 
 | Item | Required filename |
 |---|---|
