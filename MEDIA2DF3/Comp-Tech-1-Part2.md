@@ -14,7 +14,7 @@ Create **three black-and-white compositions in Adobe Illustrator**. Explore grap
 |---|---|---|---|---|
 | **1** | Union | Organic shapes | Anomaly + Concentration + Texture | Follow a benocds Illustrator pattern tutorial to create a graphic texture. |
 | **2** | Subtraction | Accidental shapes | Texture + Contrast | Scan physical materials, process a copy in Photoshop, and embed the texture in Illustrator. |
-| **3** | No assigned relationship or super-unit | Repeated lines only | Radiation + Space | Follow a benocds Illustrator pattern tutorial and apply at least **three controlled variations**. |
+| **3** | No assigned relationship or super-unit | Repeated lines only | Radiation + Space | Choose betweeen flat, illusory, or fluctuating/conflicting space |
 
 Compositions **1 and 2** must each include **at least eight repeated super-units**. Use a different repetition grid and grid structure for each of the three compositions.
 
@@ -232,11 +232,13 @@ Use a different option from **each set** for every composition.
 
 Label both choices on each planning page. Show how they affect the forms and **negative space**—the spaces around and between forms.
 
+---
+
 ### <span class="step-label">Composition 1: Union and graphic texture</span>
 
-Create a super-unit by merging **organic shapes** through **Union**. Organic shapes have irregular or flowing contours. The result must read as one larger form without internal boundaries between the original shapes.
+Create a super-unit by merging **organic shapes** through **Union**.
 
-Choose one of these **benocds Illustrator pattern tutorials**:
+Choose one of these **benocds Illustrator pattern tutorials** to introduce vector-texture yo your composition:
 
 - [Illustrator pattern tutorial — Option 1](https://www.instagram.com/p/Dgc042uPldS/){:target="_blank" rel="noopener noreferrer"}
 - [Illustrator pattern tutorial — Option 2](https://www.instagram.com/p/DgaQF2FJuOc/){:target="_blank" rel="noopener noreferrer"}
@@ -249,15 +251,15 @@ On your planning page:
 1. Draw the original super-unit and label how it applies **Union**.
 2. Include your selected tutorial's direct link and name the process you will use.
 3. Show at least **eight repeated super-units** arranged on your selected grid.
-4. Mark where the **graphic texture** will appear and how you will construct it.
+4. Mark where the **vector-texture** will appear.
 5. Vary spacing, grouping, or density to create **Concentration**.
 6. Identify one clear **Anomaly** and explain how it differs from the surrounding forms.
 
 ### <span class="step-label">Composition 2: Subtraction and scanned texture</span>
 
-Create a super-unit through **Subtraction**, using **accidental shapes**. These irregular shapes emerge from processes such as tearing, crumpling, or other material experiments. The subtraction must create a visible contour and negative space.
+Create a super-unit through **Subtraction**, using **accidental shapes**.
 
-Plan an original texture made with a **flatbed or document scanner**. These examples show possible approaches:
+Plan an original image-texture made with a **flatbed or document scanner**. These examples show possible approaches:
 
 - [Scanner texture example — Option 1](https://www.instagram.com/p/Dfmw9HRN_vA/){:target="_blank" rel="noopener noreferrer"}
 - [Scanner texture example — Option 2](https://www.instagram.com/p/DfAKEOktjp5/){:target="_blank" rel="noopener noreferrer"}
@@ -268,21 +270,18 @@ On your planning page:
 1. Draw the original super-unit and label how it applies **Subtraction**.
 2. Identify the materials and scanner experiments you plan to try.
 3. Show at least **eight repeated super-units** arranged on your selected grid.
-4. Mark where the **scanned texture** will appear: within the forms, in their negative spaces, or in the background.
+4. Mark where the **scanned image-texture** will appear: within the forms, in their negative spaces, or in the background.
 5. Explain how texture will create **Contrast**, such as rough and smooth areas, dense and sparse detail, or light and dark values.
 
 ### <span class="step-label">Composition 3: Radiation and space</span>
 
-Choose a tutorial from the **benocds list above** and adapt its process to **repeated lines only**. This composition does not use an Interrelationship of Form or a super-unit.
-
 On your planning page:
 
-1. Include your selected tutorial's direct link and name the process you will use.
-2. Identify your chosen type of **Space**: flat, illusory, or fluctuating and conflicting.
+1. Identify your chosen type of **Space**: flat, illusory, or fluctuating and conflicting.
 3. Mark one centre or several related centres of **Radiation**.
 4. Show how the lines radiate inward, outward, or around those centres.
-5. Introduce at least **three controlled variations** from the table below.
-6. Explain how those variations support your chosen type of space.
+5. Introduce at least **two controlled variation** from the table below.
+6. Explain how these variations support your chosen type of space.
 
 | Variation | What you can change |
 |---|---|
@@ -294,7 +293,7 @@ On your planning page:
 | **Interruption** | Break selected lines or introduce gaps. |
 | **Cropping** | Let lines enter or leave the square format. |
 
-Develop the lines across the square. A single line drawing, an isolated group of lines, or a regular pattern without controlled variation does not meet the requirements.
+---
 
 Combine the three planning pages into **one PDF**. Use the sketches filename listed under **Submission files**.
 
@@ -373,7 +372,7 @@ Place any grid lines that are part of the finished design in the **Background** 
 
 ---
 
-### <span class="step-label">Create the graphic texture — Composition 1</span>
+### <span class="step-label">Create the vector-texture — Composition 1</span>
 
 1. Follow the tutorial linked on your planning page to build your own artwork.
 2. Adapt the process to your Union super-units and planned texture.
@@ -382,9 +381,15 @@ Place any grid lines that are part of the finished design in the **Background** 
 
 Keep the vector artwork editable. Do not replace it with a screenshot or flattened image of the pattern.
 
+- [Illustrator pattern tutorial — Option 1](https://www.instagram.com/p/Dgc042uPldS/){:target="_blank" rel="noopener noreferrer"}
+- [Illustrator pattern tutorial — Option 2](https://www.instagram.com/p/DgaQF2FJuOc/){:target="_blank" rel="noopener noreferrer"}
+- [Illustrator pattern tutorial — Option 3](https://www.instagram.com/p/DgXrTMERKp5/){:target="_blank" rel="noopener noreferrer"}
+- [Illustrator pattern tutorial — Option 4](https://www.instagram.com/p/DgKzUc3xTd0/){:target="_blank" rel="noopener noreferrer"}
+- [Illustrator pattern tutorial — Option 5](https://www.instagram.com/p/DgDE7mECkLi/){:target="_blank" rel="noopener noreferrer"}
+
 ---
 
-### <span class="step-label">Scan the texture — Composition 2</span>
+### <span class="step-label">Scan the image-texture — Composition 2</span>
 
 Use your own materials and a **flatbed or document scanner**.
 
@@ -438,6 +443,8 @@ Save the original immediately as **`Lastname-Firstname-CompTech1-Part2-Texture.t
 
 Keep the lines editable as vector artwork.
 
+---
+
 ### <span class="step-label">Refine all three compositions</span>
 
 Check spacing, visual balance, edges, cropping, margins, and negative space. Refine the work by looking at the whole composition, rather than relying only on mathematical alignment.
@@ -473,9 +480,9 @@ Your PDFs will be opened in Illustrator to check the artwork, setup, layers, gui
 
 - [ ] Each composition follows its assigned relationship, shapes or lines, principles, and process.
 - [ ] Compositions 1 and 2 each contain at least **eight repeated super-units**.
-- [ ] Composition 1 includes a graphic texture, changes in concentration, and one clear anomaly.
-- [ ] Composition 2 includes your own scanned texture, embedded in the correct layer and used to create contrast.
-- [ ] Composition 3 uses repeated lines, radiation, one type of space, and at least **three controlled variations**.
+- [ ] Composition 1 includes a vector-texture, changes in concentration, and one clear anomaly.
+- [ ] Composition 2 includes your own scanned image-texture, embedded in the correct layer and used to create contrast.
+- [ ] Composition 3 uses repeated lines, radiation, one type of space, and at least **two controlled variations**.
 - [ ] Each composition uses different repetition-grid and grid-structure selections.
 - [ ] All final artwork is black and white.
 - [ ] Document settings, margin guides, and the three named layers are correct.
@@ -500,6 +507,8 @@ Your PDFs will be opened in Illustrator to check the artwork, setup, layers, gui
 | Original unedited scan | `Lastname-Firstname-CompTech1-Part2-Texture.tif` |
 
 Use `.png` for the original scan only when TIFF is unavailable from the scanner. Keep your `.ai` files and processed TIFF as working files.
+
+If your files are too large to upload to Avenue to Learn, you may compress them into a ZIP file using the same naming format.
 
 > Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing composition or document-setup requirements, unembedded textures, or flattened or non-editable PDFs will affect the grade.
 
