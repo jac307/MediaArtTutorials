@@ -10,13 +10,15 @@ Create **three black-and-white vector compositions in Adobe Illustrator**. Use g
 
 ## Requirements for each composition
 
-| Composition | Interrelationship of Form | Wong principle | Samara form category | Features to change |
+| Composition | Interrelationship of Form | Wong principle | Samara form category | Changes to the repeated units |
 |---|---|---|---|---|
-| **1** | Touching | Repetition | Dot | **One** |
-| **2** | Overlapped | Similarity | Plane and Mass | **One or two** |
-| **3** | Interpenetration | Gradation | Line | **Two or three**, changed gradually |
+| **1** | Touching | Repetition | Dot | **One type of change**, such as size |
+| **2** | Overlapped | Similarity | Plane and Mass | **One or two types of change**, such as size and position |
+| **3** | Interpenetration | Gradation | Line | **Two or three types of change**, applied gradually |
 
 Each composition must include **at least eight units**. Use a different repetition grid and grid structure for each composition.
+
+**Typed of changes:** size, outline, proportion, position, overlap, cropping, or the use of black and white. Composition 3 may also change how closely units are grouped.
 
 <details class="tutorial-section" id="review-the-concepts">
   <summary>
@@ -101,7 +103,7 @@ A **super-unit** combines two or more shapes using an Interrelationship of Form.
 
 </div>
 
-Source: Wong, W. (1972). *Principles of Two-Dimensional Design*. Van Nostrand Reinhold Company.
+> Source: Wong, W. (1972). *Principles of Two-Dimensional Design*. Van Nostrand Reinhold Company.
 
 ### Samara: Categories of form
 
@@ -148,12 +150,10 @@ Source: Wong, W. (1972). *Principles of Two-Dimensional Design*. Van Nostrand Re
 
 </div>
 
-Source: Samara, T. (2007). “Seeing Form and Space: Categories of Form.” In *Design Elements: A Graphic Style Manual* (pp. 45–53). Rockport Publishers.
+> Source: Samara, T. (2007). “Seeing Form and Space: Categories of Form.” In *Design Elements: A Graphic Style Manual* (pp. 45–53). Rockport Publishers.
 
 </div>
 </details>
-
----
 
 <details class="tutorial-section" id="plan-and-sketch-the-three-compositions">
   <summary>
@@ -190,7 +190,18 @@ Use a different option from **each set** for every composition.
 4. Apply the required changes from the table. For **Gradation**, make the changes gradual.
 5. Label your grid choices and show how the grid divisions affect the forms and **negative space**—the spaces around and between forms.
 
-You may change size, outline, proportion, position, overlap, cropping, or the use of black and white. Composition 3 may also change how closely units are grouped. Keep the assigned relationship recognizable.
+Choose from the changes below. Follow the number of changes required for your composition.
+
+| Change | What you can do |
+|---|---|
+| **Size / scale** | Make the whole unit larger or smaller. |
+| **Proportion** | Make a unit taller, shorter, wider, or narrower. |
+| **Contour / outline** | Modify the outer shape while keeping it geometric and recognizable. |
+| **Position** | Shift units within their grid divisions. |
+| **Overlap** | Increase or decrease how much the shapes overlap while preserving the assigned relationship. |
+| **Cropping** | Let part of a unit extend beyond the composition’s edge. |
+| **Positive–negative reversal** | Reverse black and white in selected units or areas. |
+| **Concentration — Composition 3** | Group units closer together or spread them farther apart. |
 
 Combine the three planning pages into **one PDF**. Use the sketches filename listed under **Submission files**.
 
@@ -317,9 +328,7 @@ Your PDFs will be opened in Illustrator to check the artwork, setup, layers, gui
 | Composition 2 | `Lastname-Firstname-CompTech1-Part1-2.pdf` |
 | Composition 3 | `Lastname-Firstname-CompTech1-Part1-3.pdf` |
 
-Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing composition or document-setup requirements will affect the grade.
-
-If a tutorial or required process creates an access barrier, contact the instructor for an accessible format or equivalent method.
+> Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing composition or document-setup requirements will affect the grade.
 
 ---
 
