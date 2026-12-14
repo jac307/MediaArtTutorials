@@ -224,11 +224,11 @@ Use a different option from **each set** for every composition.
 
 #### Repetition grids
 
-![Repetition-grid options discussed in the lecture](imgs/04.png)
+![Grid-structure options discussed in the lecture](imgs/11.png)
 
 #### Grid structures
 
-![Grid-structure options discussed in the lecture](imgs/11.png)
+![Grid-structure options discussed in the lecture](imgs/05.png)
 
 Label both choices on each planning page. Show how they affect the forms and **negative space**—the spaces around and between forms.
 
@@ -439,7 +439,7 @@ Save the original immediately as **`Lastname-Firstname-CompTech1-Part2-Texture.t
 ### <span class="step-label">Build the repeated lines — Composition 3</span>
 
 1. Check the tutorials bellow and create a composition based on your chosen type of **Space**: flat, illusory, or fluctuating/conflicting space.
-2. Apply at least **two controlled variations** to create variation.
+2. Apply at least **two controlled variations** to play with space.
 3. Use the margins, edges, and negative space to develop the composition across the square.
 
 <iframe src="https://www.iorad.com/player/2804085/Adobe-Illustrator-15--Radiation?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
