@@ -438,12 +438,11 @@ Save the original immediately as **`Lastname-Firstname-CompTech1-Part2-Texture.t
 
 ### <span class="step-label">Build the repeated lines — Composition 3</span>
 
-1. Follow the tutorial linked on your planning page and adapt it to repeated lines.
-2. Arrange the lines around your planned centre or centres of **Radiation**.
-3. Apply at least **three controlled variations** to create your chosen type of **Space**.
-4. Use the grid, margins, edges, and negative space to develop the composition across the square.
+1. Check the tutorials bellow and create a composition based on your chosen type of **Space**: flat, illusory, or fluctuating/conflicting space.
+2. Apply at least **two controlled variations** to create variation.
+3. Use the margins, edges, and negative space to develop the composition across the square.
 
-Keep the lines editable as vector artwork.
+<iframe src="https://www.iorad.com/player/2804085/Adobe-Illustrator-15--Radiation?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 ---
 
