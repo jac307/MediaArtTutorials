@@ -228,7 +228,7 @@ Use a different option from **each set** for every composition.
 
 #### Grid structures
 
-![Grid-structure options discussed in the lecture](imgs/05.png)
+![Grid-structure options discussed in the lecture](imgs/11.png)
 
 Label both choices on each planning page. Show how they affect the forms and **negative space**—the spaces around and between forms.
 
@@ -344,6 +344,8 @@ Create these layers in this order, from top to bottom:
 ---
 
 ### <span class="step-label">Build the grids</span>
+
+![Grid-structure options discussed in the lecture](imgs/11.png)
 
 Create each selected grid. Convert lines used only for positioning into **guides** and keep them in the **Guides** layer. These must stay out of the exported artwork.
 
