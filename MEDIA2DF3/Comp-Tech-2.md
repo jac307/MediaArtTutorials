@@ -300,7 +300,149 @@ Before submitting, open the combined PDF and confirm that **all six palettes are
 </details>
 
 
+<details class="tutorial-section" id="select-plan-and-apply-the-colour-palettes">
+  <summary>
+    <span class="section-title" role="heading" aria-level="2">Stage 2: Choose, plan, and apply colour</span>
+    <span class="section-description">Select three palettes and previous compositions, correct technical problems, and develop the three colour applications.</span>
+  </summary>
 
+<div class="section-content" markdown="1">
+
+### <span class="step-label">Choose three palettes and compositions</span>
+
+1. Choose **three of the six palettes submitted in Stage 1**. Use a different palette for each composition.
+2. Select **three different compositions** from Composition Techniques I – Parts 1 and 2.
+3. Work on **copies of the original Illustrator files**, keeping their main formal structure.
+
+> Choose compositions suited to each task: repeated objects for colour gradation, forms or lines for exploring perception, and a structure that can incorporate scanned texture.
+
+### <span class="step-label">Correct technical problems first</span>
+
+Review any previous feedback and correct technical problems in your working copies.
+
+Check that:
+
+- Each composition is **1000 × 1000 px**, RGB, with the required **10 px margin**, **10 px bleed**, and **High, 300 PPI** raster effects.
+- The layers follow **Guides → Composition → Background**, with objects in the appropriate layers.
+- Positioning grids are converted to guides; intentionally visible grid lines remain in **Background**.
+- Repeated elements align correctly, without unintended gaps, overlaps, double lines, or stray objects.
+- Clipping masks work correctly, vector objects remain editable, and raster images are embedded.
+
+> **Complete these corrections before applying colour.** Technical accuracy and correct Illustrator construction will be assessed in the final submission.
+
+---
+
+### <span class="step-label">Plan the colour application</span>
+
+**All three compositions must apply colour proportioning.**
+
+For each composition, make a quick colour plan showing:
+
+1. Your selected palette and where its **five anchor colours** will appear.
+2. Which colours will be **dominant**, **secondary**, and **accents**.
+3. Their approximate proportions, totalling **100%**.
+
+> Use the proportions as a visual guide. Refine them as the work develops and record the final estimates.
+
+---
+
+### <span class="step-label">Composition 1: Colour Gradation</span>
+
+Apply **colour gradation** to your selected composition using your chosen palette. Gradation is a controlled, gradual change in hue, saturation, or brightness. Use it to guide attention, connect repeated forms, or suggest depth.
+
+Choose **one** of these methods:
+
+1. **Stepped gradation across separate shapes:** Give each shape a flat colour, creating a gradual progression across **five or more objects** with **at least five visible colour stages**.
+
+2. **Continuous gradient within shapes:** Use Illustrator’s **Gradient Tool (G)** to blend colours smoothly within selected shapes or areas. Adjust the colour stops, direction, and length to avoid unintended abrupt transitions.
+
+> Choose your own colours, direction, and placement. Apply **colour proportioning** with either method.
+
+For stepped gradation, select flat colours yourself or use **Edit → Edit Colors → Blend Horizontally** or **Blend Vertically**.
+
+The tutorial below demonstrates **continuous gradients** using the **Gradient Tool (G)**:
+
+<iframe title="Tutorial: Adobe Illustrator Colour Gradients" src="https://www.iorad.com/player/2502356/Adobe-Illustrator--Colour-Gradients?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
+---
+
+### <span class="step-label">Composition 2: Change colour perception</span>
+
+Use colour to change how the composition is perceived. Colour relationships can make forms appear closer or farther away, change how elements group together, or shift attention. Focus on **one intended perceptual effect**.
+
+1. Create **two quick colour arrangements** using the same palette, shapes, and positions.
+2. Change colour placement, contrast, saturation, value, or proportion.
+3. Compare how the arrangements communicate your intended effect.
+4. Select and refine the arrangement that communicates it most clearly.
+
+---
+
+### <span class="step-label">Composition 3: Colour contrast and scanned texture</span>
+
+Create a **new colour scan** and integrate it into your selected composition. Use the texture’s colours and surface variation to create **clear colour contrast**, such as light/dark, warm/cool, or saturated/muted areas.
+
+#### Scan your texture
+
+Use your own materials and a **flatbed or document scanner**.
+
+- [Review the available equipment](Equipment.md){:target="_blank" rel="noopener noreferrer"}
+- [Introduction to Flatbed Scanners](Scanners.md){:target="_blank" rel="noopener noreferrer"}
+
+> **The professor will bring and set up scanners during class.** Use this time to experiment and scan your texture. Students who do not attend must book a scanner and complete the steps independently.
+
+Try coloured paper, cardboard, fabric, thread, dry leaves, packaging, or marks you created.
+
+Make **two or three test scans**, varying folds, layering, placement, or movement. Select one to develop.
+
+Do not place wet, dirty, sharp, abrasive, sticky, or damaging materials on the scanner.
+
+| Scan setting | Required value |
+|---|---|
+| Resolution | At least **300 PPI**; **600 PPI recommended** for small or detailed materials |
+| Colour mode | **Colour** |
+| File format | TIFF; PNG only if TIFF is unavailable from the scanner |
+| Selected original scan | Keep **unedited and uncropped** |
+
+Save the selected original as **`Lastname-Firstname-CompTech2-Texture.tif`**. Use `.png` only when the scanner cannot save TIFF.
+
+#### Process a copy in Photoshop
+
+1. Duplicate the selected scan. Keep the original unchanged for submission.
+2. Refine the copy as needed: crop, rotate, adjust Levels or Curves, change contrast, clean minor scanner dust, or combine sections from your scan.
+3. Use **Hue/Saturation**, **Colour Balance**, or other colour adjustments to relate the texture to your selected palette. Keep its surface detail visible.
+4. Save the processed copy as a **separate TIFF with Photoshop layers preserved**. Do not overwrite the original scan.
+
+<iframe title="Tutorial: Adobe Photoshop Colour Filters" src="https://www.iorad.com/player/2502360/Adobe-Photoshop--Colour-Filters?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
+#### Import the texture and apply colour contrast
+
+1. Use **File → Place** to import the processed texture into your Illustrator composition.
+2. Position and mask it within forms, negative spaces, or the background.
+3. Keep it in **Composition** when used within forms or negative spaces, or in **Background** when used as a background texture.
+4. Develop at least **one clear colour contrast** between the texture and surrounding areas. Use this contrast to separate forms, establish emphasis, or suggest depth.
+5. Refine the colour distribution while maintaining your planned **dominant, secondary, and accent proportions**.
+6. **Embed the image** before saving the final file.
+
+Identify the colour contrast you used and explain its visible effect in the final presentation document.
+
+<iframe title="Tutorial: Importing and Masking Images in Adobe Illustrator" src="https://www.iorad.com/player/2499031/Adobe-Illustrator-6--Importing-and-Masking-Images?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
+---
+
+### <span class="step-label">Refine and export all three compositions</span>
+
+Refine colour relationships, proportions, hierarchy, balance, and negative space so the intended effect is visible.
+
+Save your **Illustrator working files**, then save each composition as an **editable PDF**:
+
+1. Choose **File → Save As → Adobe PDF**.
+2. Select **Preserve Illustrator Editing Capabilities**.
+3. Check that each PDF displays correctly and remains editable when reopened in Illustrator.
+
+<iframe title="Tutorial: Save an editable Illustrator PDF" src="https://www.iorad.com/player/2802346/Adobe-Illustrator-8--Exporting-Adobe-Illustrator-as-PDF-with-preserved-layers-?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
+</div>
+</details>
 
 
 
