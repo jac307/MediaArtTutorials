@@ -6,8 +6,6 @@
 
 Create **three black-and-white vector compositions in Adobe Illustrator**. Use geometric shapes to build a super-unit, then repeat and vary it across a grid.
 
-**Submit four PDFs:** one containing your three planning pages and one editable PDF for each finished composition.
-
 ## Requirements for each composition
 
 | Composition | Interrelationship of Form | Wong principle | Samara form category | Changes to the repeated units |

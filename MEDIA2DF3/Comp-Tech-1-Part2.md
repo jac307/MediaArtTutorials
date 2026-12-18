@@ -6,8 +6,6 @@
 
 Create **three black-and-white compositions in Adobe Illustrator**. Explore graphic texture, scanned texture, and repeated lines. Use Adobe Photoshop to process a copy of your original scan.
 
-**Submit five files:** one PDF containing your three planning pages, one editable PDF for each finished composition, and your original unedited scan.
-
 ## Requirements for each composition
 
 | Composition | Interrelationship of Form | Shapes or lines | Wong principles | Required process |
