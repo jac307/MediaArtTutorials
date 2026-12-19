@@ -470,7 +470,7 @@ Create **one Illustrator file with three landscape artboards**, one for each com
 
 Use the **Guides → Composition → Background** layer order.
 
-Arrange the pages in composition order: **1, 2, and 3**.
+Create a **20 px margin guide** (see tutorial below).
 
 ---
 
@@ -479,8 +479,6 @@ Arrange the pages in composition order: **1, 2, and 3**.
 Use these examples as inspiration for arranging swatches, colour information, and proportions. Develop your **own layout**, using a consistent visual system across all three pages.
 
 ![Examples of different ways to present colour swatches, numerical values, and proportions](imgs/colour-palette-ex.webp)
-
-> Image credits: [add original creators and source links].
 
 Each page must include:
 
@@ -494,15 +492,9 @@ Each page must include:
 4. A **visual proportion diagram with percentages totalling 100%**, identifying dominant, secondary, and accent colours.
 5. A **50–75-word explanation** of the colour application.
 
-Keep the composition square and preserve its **10 px margin**. Keep vector artwork editable and embed any placed files.
+Keep the information inside the **20 px margin**.
 
-Base the proportion diagram on the **colour distribution in the composition**. For gradients and scanned textures, estimate the main colour areas or families.
-
-Include the colour-arrangement tests for Composition 2 and scan experiments for Composition 3 as **small supporting thumbnails**.
-
-### Presentation quality
-
-Make the composition the main visual element. Organize the supporting information so readers can connect each swatch with its values and proportion.
+Include the scan texture for Composition 3 as **small supporting thumbnail**.
 
 Check:
 
@@ -553,40 +545,30 @@ Save the Illustrator working file. Then save **all three artboards as one PDF**,
 
 Open the PDF to check that all three pages display correctly.
 
-Upload these files to **Avenue to Learn**:
-
-| Item | Required filename |
-|---|---|
-| Three-page colour application document | `Lastname-Firstname-CompTech2-ColourApplications.pdf` |
-| Original unedited colour scan | `Lastname-Firstname-CompTech2-Texture.tif` |
-
-Use `.png` for the original scan only if TIFF was unavailable from the scanner.
-
-> **Colour application, technical accuracy, explanations, and presentation design will be assessed.**
-
 </div>
 </details>
-
-
 
 
 ---
 
 ## <span class="step-label">Submission files</span>
 
-| Item | Required filename |
-|---|---|
-| Five palette pages and one process page in one PDF | `Lastname-Firstname-CompTech2-ColourPalettes.pdf` |
-| Composition 1: Colour gradation | `Lastname-Firstname-CompTech2-1.pdf` |
-| Composition 2: Colour and perception | `Lastname-Firstname-CompTech2-2.pdf` |
-| Composition 3: Colour and scanned texture | `Lastname-Firstname-CompTech2-3.pdf` |
-| Original unedited colour scan | `Lastname-Firstname-CompTech2-Texture.tif` |
+Submit the required files at each stage.
+
+| Stage | Item | Required filename |
+|---|---|---|
+| **1** | Six generated palettes combined into one PDF | `Lastname-Firstname-CompTech2-ColourPalettes.pdf` |
+| **2** | Composition 1: Colour gradation | `Lastname-Firstname-CompTech2-1.pdf` |
+| **2** | Composition 2: Colour and perception | `Lastname-Firstname-CompTech2-2.pdf` |
+| **2** | Composition 3: Colour contrast and scanned texture | `Lastname-Firstname-CompTech2-3.pdf` |
+| **3** | Three-page palette and composition presentation document | `Lastname-Firstname-CompTech2-ColourApplications.pdf` |
+| **3** | Original unedited colour scan | `Lastname-Firstname-CompTech2-Texture.tif` |
 
 Use `.png` for the original scan only when TIFF is unavailable from the scanner. Keep your `.ai` files and processed TIFF as working files.
 
-If the files are too large for Avenue to Learn, submit them together as `Lastname-Firstname-CompTech2.zip`, keeping the required filenames inside.
+If files are too large for Avenue to Learn, combine that stage’s files into a ZIP, keeping the required filenames inside. Name it `Lastname-Firstname-CompTech2-Stage1.zip`, `Stage2.zip`, or `Stage3.zip`, using the full naming format for each.
 
-> Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing colour applications, incomplete palette information or process evidence, unembedded textures, or flattened/non-editable PDFs will affect the grade.
+> Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing files, incomplete colour information or explanations, missing process evidence, unembedded textures, or flattened composition and presentation PDFs will affect the grade.
 
 ---
 
