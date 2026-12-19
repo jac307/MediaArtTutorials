@@ -563,8 +563,8 @@ Submit the required files at each stage.
 | **2** | Composition 1: Colour gradation | `Lastname-Firstname-CompTech2-1.pdf` |
 | **2** | Composition 2: Colour and perception | `Lastname-Firstname-CompTech2-2.pdf` |
 | **2** | Composition 3: Colour contrast and scanned texture | `Lastname-Firstname-CompTech2-3.pdf` |
+| **2** | Original unedited colour scan | `Lastname-Firstname-CompTech2-Texture.tif` |
 | **3** | Three-page palette and composition presentation document | `Lastname-Firstname-CompTech2-ColourApplications.pdf` |
-| **3** | Original unedited colour scan | `Lastname-Firstname-CompTech2-Texture.tif` |
 
 Use `.png` for the original scan only when TIFF is unavailable from the scanner. Keep your `.ai` files and processed TIFF as working files.
 
