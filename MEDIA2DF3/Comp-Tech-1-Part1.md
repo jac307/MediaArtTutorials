@@ -247,9 +247,18 @@ Create these layers in this order, from top to bottom:
 
 ---
 
-### <span class="step-label">Basic Tools</span>
+### <span class="step-label">Workspace and Drawing Basics</span>
 
-<iframe title="Tutorial: Basic tools and behaviours in Adobe Illustrator" src="https://www.iorad.com/player/2496027/Basic-tools-and-behaviours-in-Adobe-Illustrator?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+<div style="width: 80%; margin: 0 auto; aspect-ratio: 16 / 9;">
+  <iframe
+    src="https://www.youtube.com/embed/8B9e4NbF7Ss?si=094zvRzCJ_V5Fwc7"
+    title="Adobe Illustrator: Workspace and Drawing Basics"
+    style="width: 100%; height: 100%; border: 0;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
 
 ---
 
