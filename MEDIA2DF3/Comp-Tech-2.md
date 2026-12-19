@@ -10,8 +10,8 @@ Design **five colour palettes** and apply **three of them to three different com
 
 | Composition | Colour focus | Colour palette |
 |---|---|---|
-| **1** | **Colour gradation** | One selected palette |
-| **2** | **Colour and perception** | One selected palette |
+| **1** | **Colour and perception** | One selected palette |
+| **2** | **Colour gradation** | One selected palette |
 | **3** | **Colour contrast and scanned texture** | One selected palette |
 
 Use a **different selected palette for each composition**.
@@ -198,19 +198,6 @@ Record **RGB, CMYK, HEX, and HSB/HSV** for each final swatch. HSL is reference o
 
 <figure class="gestalt-principle-card">
     <img
-      src="imgs/itten-colour-contrast.png"
-      alt="Example showing contrasting colours producing different levels of visual emphasis"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h4>Colour Contrast</h4>
-      <p>Use differences in hue, value, temperature, saturation, or proportion to create contrast and emphasis.</p>
-    </figcaption>
-  </figure>
-
-<figure class="gestalt-principle-card">
-    <img
       src="imgs/itten-colour-perspective.png"
       alt="Example showing colours appearing to advance or recede within a flat composition"
       loading="lazy"
@@ -232,6 +219,19 @@ Record **RGB, CMYK, HEX, and HSB/HSV** for each final swatch. HSL is reference o
     <figcaption>
       <h4>Colour Gradation</h4>
       <p>Change hue, saturation, or brightness gradually. A progression can occur within one shape or across separate objects.</p>
+    </figcaption>
+  </figure>
+
+<figure class="gestalt-principle-card">
+    <img
+      src="imgs/itten-colour-contrast.png"
+      alt="Example showing contrasting colours producing different levels of visual emphasis"
+      loading="lazy"
+    >
+
+    <figcaption>
+      <h4>Colour Contrast</h4>
+      <p>Use differences in hue, value, temperature, saturation, or proportion to create contrast and emphasis.</p>
     </figcaption>
   </figure>
 
@@ -346,7 +346,18 @@ For each composition, make a quick colour plan showing:
 
 ---
 
-### <span class="step-label">Composition 1: Colour Gradation</span>
+### <span class="step-label">Composition 1: Change colour perception</span>
+
+Use colour to change how the composition is perceived. Colour relationships can make forms appear closer or farther away, change how elements group together, or shift attention. Focus on **one intended perceptual effect**.
+
+1. Create **two quick colour arrangements** using the same palette, shapes, and positions.
+2. Change colour placement, contrast, saturation, value, or proportion.
+3. Compare how the arrangements communicate your intended effect.
+4. Select and refine the arrangement that communicates it most clearly.
+
+---
+
+### <span class="step-label">Composition 2: Colour Gradation</span>
 
 Apply **colour gradation** to your selected composition using your chosen palette. Gradation is a controlled, gradual change in hue, saturation, or brightness. Use it to guide attention, connect repeated forms, or suggest depth.
 
@@ -363,17 +374,6 @@ For stepped gradation, select flat colours yourself or use **Edit → Edit Color
 The tutorial below demonstrates **continuous gradients** using the **Gradient Tool (G)**:
 
 <iframe title="Tutorial: Adobe Illustrator Colour Gradients" src="https://www.iorad.com/player/2502356/Adobe-Illustrator--Colour-Gradients?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
-
----
-
-### <span class="step-label">Composition 2: Change colour perception</span>
-
-Use colour to change how the composition is perceived. Colour relationships can make forms appear closer or farther away, change how elements group together, or shift attention. Focus on **one intended perceptual effect**.
-
-1. Create **two quick colour arrangements** using the same palette, shapes, and positions.
-2. Change colour placement, contrast, saturation, value, or proportion.
-3. Compare how the arrangements communicate your intended effect.
-4. Select and refine the arrangement that communicates it most clearly.
 
 ---
 
@@ -445,7 +445,127 @@ Save your **Illustrator working files**, then save each composition as an **edit
 </details>
 
 
+<details class="tutorial-section" id="present-colour-palettes-and-compositions">
+  <summary>
+    <span class="section-title" role="heading" aria-level="2">Stage 3: Present your palettes and compositions</span>
+    <span class="section-description">Create a three-page document presenting each composition with its palette, colour information, proportions, and explanation.</span>
+  </summary>
 
+<div class="section-content" markdown="1">
+
+### <span class="step-label">Set up the presentation document</span>
+
+Create **one Illustrator file with three landscape artboards**, one for each composition.
+
+| Setting | Required value |
+|---|---|
+| Units | Pixels |
+| Artboard size | **2000 × 1200 px**, landscape |
+| Artboards | **3** |
+| Artboard spacing | 30 px |
+| Colour mode | RGB |
+| Bleed | 10 px on all sides |
+| Raster effects | High, 300 PPI |
+| Working filename | `Lastname-Firstname-CompTech2-ColourApplications.ai` |
+
+Use the **Guides → Composition → Background** layer order.
+
+Arrange the pages in composition order: **1, 2, and 3**.
+
+---
+
+### <span class="step-label">Design each page</span>
+
+Use these examples as inspiration for arranging swatches, colour information, and proportions. Develop your **own layout**, using a consistent visual system across all three pages.
+
+![Examples of different ways to present colour swatches, numerical values, and proportions](imgs/colour-palette-ex.webp)
+
+> Image credits: [add original creators and source links].
+
+Each page must include:
+
+1. **Composition number, colour focus, and colour scheme name.**
+2. The **completed composition**, displayed prominently.
+3. **Five labelled colour swatches**, each with:
+   - RGB values
+   - CMYK values
+   - HEX code
+   - HSB/HSV values
+4. A **visual proportion diagram with percentages totalling 100%**, identifying dominant, secondary, and accent colours.
+5. A **50–75-word explanation** of the colour application.
+
+Keep the composition square and preserve its **10 px margin**. Keep vector artwork editable and embed any placed files.
+
+Base the proportion diagram on the **colour distribution in the composition**. For gradients and scanned textures, estimate the main colour areas or families.
+
+Include the colour-arrangement tests for Composition 2 and scan experiments for Composition 3 as **small supporting thumbnails**.
+
+### Presentation quality
+
+Make the composition the main visual element. Organize the supporting information so readers can connect each swatch with its values and proportion.
+
+Check:
+
+- Clear hierarchy between titles, artwork, swatches, and supporting information.
+- Consistent margins, alignment, spacing, and typography.
+- Readable text and sufficient contrast.
+- A consistent visual system across the three pages.
+
+---
+
+### <span class="step-label">Record the colour information</span>
+
+Select each final swatch and double-click **Fill** to open the Colour Picker. Record its **RGB, CMYK, HEX, and HSB/HSV** values.
+
+Use matching labels to connect the swatches, numerical information, and proportion diagram.
+
+![Illustrator Colour Picker showing numerical colour information](imgs/18-2.png)
+
+---
+
+### <span class="step-label">Explain your colour decisions</span>
+
+Write **50–75 words per composition** explaining:
+
+- **Why** you chose the colour placement and proportions.
+- **How** specific colour relationships create the intended effect.
+
+Connect your explanation to visible areas of the composition:
+
+- **Composition 1:** Explain how the gradation guides attention, connects forms, or suggests depth.
+- **Composition 2:** Explain how colour changes the perception of space, grouping, movement, or emphasis.
+- **Composition 3:** Explain how the scanned texture and colour contrast contribute to the composition.
+
+---
+
+### <span class="step-label">Check, export, and submit</span>
+
+Before exporting, confirm that:
+
+- [ ] The document contains **three complete pages**, one per composition.
+- [ ] Each page includes the composition, five swatches with complete values, a proportion diagram, and a **50–75-word explanation**.
+- [ ] Proportions reflect the final artwork and total **100%**.
+- [ ] Required test images appear as small supporting thumbnails.
+- [ ] Technical problems have been corrected, artwork remains editable, and placed files are embedded.
+- [ ] The layout and information are consistent and readable across all three pages.
+
+Save the Illustrator working file. Then save **all three artboards as one PDF**, using the export settings from Stage 2 and selecting **Preserve Illustrator Editing Capabilities**.
+
+Open the PDF to check that all three pages display correctly.
+
+Upload these files to **Avenue to Learn**:
+
+| Item | Required filename |
+|---|---|
+| Three-page colour application document | `Lastname-Firstname-CompTech2-ColourApplications.pdf` |
+| Original unedited colour scan | `Lastname-Firstname-CompTech2-Texture.tif` |
+
+Use `.png` for the original scan only if TIFF was unavailable from the scanner.
+
+> **Colour application, technical accuracy, explanations, and presentation design will be assessed.**
+
+</div>
+</details>
 
 
 
@@ -467,8 +587,6 @@ Use `.png` for the original scan only when TIFF is unavailable from the scanner.
 If the files are too large for Avenue to Learn, submit them together as `Lastname-Firstname-CompTech2.zip`, keeping the required filenames inside.
 
 > Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing colour applications, incomplete palette information or process evidence, unembedded textures, or flattened/non-editable PDFs will affect the grade.
-
-If colour perception, software, tutorials, or scanner access creates an access barrier, contact the instructor for an accessible format or equivalent method. Label swatches and diagrams so meaning does not depend on colour alone.
 
 ---
 
