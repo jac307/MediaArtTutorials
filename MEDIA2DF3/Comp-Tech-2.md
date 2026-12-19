@@ -355,6 +355,8 @@ Use colour to change how the composition is perceived. Colour relationships can 
 3. Compare how the arrangements communicate your intended effect.
 4. Select and refine the arrangement that communicates it most clearly.
 
+<iframe src="https://www.iorad.com/player/2807183/Adobe-Illustrator--Colour-Application-Basics?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
 ---
 
 ### <span class="step-label">Composition 2: Colour Gradation</span>
