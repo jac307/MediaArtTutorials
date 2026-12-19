@@ -472,13 +472,15 @@ Use the **Guides → Composition → Background** layer order.
 
 Create a **20 px margin guide** (see tutorial below).
 
+<iframe src="https://www.iorad.com/player/2807178/Adobe-Illustrator--Colour-Palette-Presentation-Setup?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
 ---
 
 ### <span class="step-label">Design each page</span>
 
 Use these examples as inspiration for arranging swatches, colour information, and proportions. Develop your **own layout**, using a consistent visual system across all three pages.
 
-![Examples of different ways to present colour swatches, numerical values, and proportions](imgs/colour-palette-ex.webp)
+![Examples of different ways to present colour swatches, numerical values, and proportions](imgs/colour-palette-ex.jpeg)
 
 Each page must include:
 
