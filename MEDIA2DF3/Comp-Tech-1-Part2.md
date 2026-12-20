@@ -337,6 +337,16 @@ Create these layers in this order, from top to bottom:
 
 ### <span class="step-label">Additional Illustrator tools</span>
 
+<div style="width: 80%; margin: 0 auto; aspect-ratio: 16 / 9;">
+  <iframe
+    src="https://www.youtube.com/embed/zgk4JPYaLPQ?si=6ZZy_Z5kgj_Fa1yf"
+    title="Adobe Illustrator: Editing Shapes, Paths, and Effects"
+    style="display: block; width: 100%; height: 100%; border: 0;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
 
 ---
 
