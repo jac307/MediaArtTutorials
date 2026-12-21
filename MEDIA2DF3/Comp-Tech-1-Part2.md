@@ -422,12 +422,14 @@ Save the original immediately as **`Lastname-Firstname-CompTech1-Part2-Texture.t
 
 #### Process a copy in Photoshop
 
-1. Duplicate the scan. Keep the original unchanged for submission.
-2. Open the copy in Photoshop and convert it to grayscale or black and white.
-3. Adjust the texture as needed: crop, rotate, use Levels or Curves, change contrast, apply Threshold, clean minor scanner dust, or combine sections from your own scan.
-4. Save the processed copy as a **separate TIFF with Photoshop layers preserved**. Do not overwrite the original scan.
+1. **Duplicate your scan.** Keep the original unchanged for submission.
+2. Open the copy in Photoshop and add a **Black & White adjustment layer**. Adjust the colour sliders to control how the original colours appear as lighter or darker tones.
+3. Experiment with **Light**, **Clarity and Dehaze**, and **Grain** to refine contrast, detail, and texture. If using **Color and Vibrance**, make sure the final texture remains **black and white**.
+4. To combine sections of your scan, duplicate the image layer, resize, rotate, or flip it, and experiment with **blending modes**.
+5. Show or hide layers to compare results. Double-click an **adjustment thumbnail** to revise its settings. Remember that **layer order affects the result**.
+6. Save the processed image as a **separate TIFF with Photoshop layers preserved**. Do not overwrite the original scan. Reopen the saved TIFF to check its appearance and confirm that the layers remain editable.
 
-<iframe title="Tutorial: Working on Image Textures in Adobe Photoshop" src="https://www.iorad.com/player/2499003/Working-on-Image-Textures-in-Adobe-Photoshop?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+<iframe src="https://www.iorad.com/player/2807321/Adobe-Photoshop--Black-and-White-Textures-and-Image-Blending?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 #### Import and embed the texture
 
