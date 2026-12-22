@@ -3,7 +3,7 @@
 # Project 1 — Vector to Volume
 
 <figure style="width: 100%; margin: auto;">
-  <img src="imgs/28.JPG" style="width: 100%; height: auto;" alt="Examples of layered wooden sculptures created by previous Project 1 students">
+  <img src="imgs/P1-Examples.jpg" style="width: 100%; height: auto;" alt="Examples of layered wooden sculptures created by previous Project 1 students">
   <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
     Examples by previous students working with Project 1 — Vector to Volume. Follow the current one-sheet material limit.
   </figcaption>
@@ -129,8 +129,6 @@ Laser production will take place through the **School of the Arts (SOTA)**. Comp
 
 All group members must complete the required training in **Avenue to Learn → Continuing → Fitzhenry Studios**.
 
-The course should already appear in your Avenue to Learn account. **You do not need to enrol separately.** If it is missing, inform the professor.
-
 Under **Content**, complete the materials and associated quizzes for:
 
 - **Health & Safety Manual**, including the **Health & Safety Quiz**.
@@ -138,11 +136,13 @@ Under **Content**, complete the materials and associated quizzes for:
 
 Complete the training **before your laser-cutting appointment**.
 
+> The course should already appear in your Avenue to Learn account. **You do not need to enrol separately.** If it is missing, inform the professor.
+
 ### 2. Have the final files reviewed
 
 Prepare the cutting layout with **the base and all shapes on one 24 × 12 in sheet**, at their intended cutting size. Allow for the spacing and margins required for laser production.
 
-The **professor must review and approve your group's final files** and will forward the approved files for production. Make any requested corrections before proceeding.
+> The **professor must review and approve your group's final files** and will forward the approved files for production. Make any requested corrections before proceeding.
 
 ### 3. Book the laser-cutting appointment
 
