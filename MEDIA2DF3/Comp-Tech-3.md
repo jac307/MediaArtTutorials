@@ -373,80 +373,6 @@ Select principles that you can demonstrate clearly in your finished static desig
 
 Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org/literature/topics/gestalt-principles){:target="_blank" rel="noopener noreferrer"}.
 
-</div>
-</details>
-
-</div>
-</details>
-
-<details class="tutorial-section" id="design-formats-and-references">
-  <summary>
-    <span class="section-title" role="heading" aria-level="2">Design formats and references</span>
-    <span class="section-description">Review the purpose and visual organization of a logo, poster, and website homepage before planning your designs.</span>
-  </summary>
-
-<div class="section-content" markdown="1">
-
-These examples illustrate the three **design formats**. Apply **your selected visual style** when developing your own connected designs.
-
-<div class="format-options-grid">
-
-  <figure class="format-option-card">
-    <h3>Logo</h3>
-    <p>
-      A logo identifies an organization, project, event, product, or service through a clear and recognizable visual mark.
-    </p>
-    <p>
-      It should remain legible at different sizes and communicate through simplified shapes, typography, colour, or symbols. Your logo will also appear on the poster and homepage.
-    </p>
-    <img
-      src="imgs/format-logo-example.webp"
-      alt="Example of a logo designed by Jessica Walsh"
-      loading="lazy"
-    >
-    <figcaption>
-      Example: Logo by <a href="https://andwalsh.com/" target="_blank" rel="noopener noreferrer">Jessica Walsh</a>.
-    </figcaption>
-  </figure>
-
-  <figure class="format-option-card">
-    <h3>Poster</h3>
-    <p>
-      A poster communicates information about an event, campaign, organization, product, or public message within one vertical or horizontal composition.
-    </p>
-    <p>
-      It should establish a clear focal point and guide the viewer through the headline, imagery, supporting information, and practical details. Its message should be easy to identify.
-    </p>
-    <img
-      src="imgs/format-poster-example.jpg"
-      alt="Example of a poster designed by Xu Li"
-      loading="lazy"
-    >
-    <figcaption>
-      Example: Poster by <a href="https://typomania.net/2019/speakers-2019/xu-li/" target="_blank" rel="noopener noreferrer">Xu Li</a>.
-    </figcaption>
-  </figure>
-
-  <figure class="format-option-card">
-    <h3>Website homepage</h3>
-    <p>
-      A website homepage introduces a project and helps visitors understand its purpose, find information, and choose what to do next.
-    </p>
-    <p>
-      It uses navigation, hierarchy, readable text, imagery, and clear grouping to organize content. For this activity, create one static desktop homepage view that shares the visual identity of your logo and poster.
-    </p>
-    <img
-      src="imgs/format-website-example.png"
-      alt="Example of Shantell Martin's website homepage"
-      loading="lazy"
-    >
-    <figcaption>
-      Example: <a href="https://shantellmartin.art/homepage" target="_blank" rel="noopener noreferrer">Shantell Martin’s website homepage</a>.
-    </figcaption>
-  </figure>
-
-</div>
-
 <details class="tutorial-section" id="review-samara-design-rules">
   <summary>
     <span class="section-title" role="heading" aria-level="3">Samara’s design rules — additional reference</span>
@@ -629,6 +555,80 @@ These examples illustrate the three **design formats**. Apply **your selected vi
 
 </div>
 </details>
+
+</div>
+</details>
+
+</div>
+</details>
+
+<details class="tutorial-section" id="design-formats-and-references">
+  <summary>
+    <span class="section-title" role="heading" aria-level="2">Design formats and references</span>
+    <span class="section-description">Review the purpose and visual organization of a logo, poster, and website homepage before planning your designs.</span>
+  </summary>
+
+<div class="section-content" markdown="1">
+
+These examples illustrate the three **design formats**. Apply **your selected visual style** when developing your own connected designs.
+
+<div class="format-options-grid">
+
+  <figure class="format-option-card">
+    <h3>Logo</h3>
+    <p>
+      A logo identifies an organization, project, event, product, or service through a clear and recognizable visual mark.
+    </p>
+    <p>
+      It should remain legible at different sizes and communicate through simplified shapes, typography, colour, or symbols. Your logo will also appear on the poster and homepage.
+    </p>
+    <img
+      src="imgs/format-logo-example.webp"
+      alt="Example of a logo designed by Jessica Walsh"
+      loading="lazy"
+    >
+    <figcaption>
+      Example: Logo by <a href="https://andwalsh.com/" target="_blank" rel="noopener noreferrer">Jessica Walsh</a>.
+    </figcaption>
+  </figure>
+
+  <figure class="format-option-card">
+    <h3>Poster</h3>
+    <p>
+      A poster communicates information about an event, campaign, organization, product, or public message within one vertical or horizontal composition.
+    </p>
+    <p>
+      It should establish a clear focal point and guide the viewer through the headline, imagery, supporting information, and practical details. Its message should be easy to identify.
+    </p>
+    <img
+      src="imgs/format-poster-example.jpg"
+      alt="Example of a poster designed by Xu Li"
+      loading="lazy"
+    >
+    <figcaption>
+      Example: Poster by <a href="https://typomania.net/2019/speakers-2019/xu-li/" target="_blank" rel="noopener noreferrer">Xu Li</a>.
+    </figcaption>
+  </figure>
+
+  <figure class="format-option-card">
+    <h3>Website homepage</h3>
+    <p>
+      A website homepage introduces a project and helps visitors understand its purpose, find information, and choose what to do next.
+    </p>
+    <p>
+      It uses navigation, hierarchy, readable text, imagery, and clear grouping to organize content. For this activity, create one static desktop homepage view that shares the visual identity of your logo and poster.
+    </p>
+    <img
+      src="imgs/format-website-example.png"
+      alt="Example of Shantell Martin's website homepage"
+      loading="lazy"
+    >
+    <figcaption>
+      Example: <a href="https://shantellmartin.art/homepage" target="_blank" rel="noopener noreferrer">Shantell Martin’s website homepage</a>.
+    </figcaption>
+  </figure>
+
+</div>
 
 </div>
 </details>
