@@ -9,6 +9,8 @@
   </figcaption>
 </figure>
 
+> Complete the **required SOTA training**. See below.
+
 ## Overview
 
 Work in **groups of three students** to design and construct a **three-dimensional composition from two-dimensional vector shapes**.
