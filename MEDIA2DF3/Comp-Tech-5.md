@@ -94,9 +94,7 @@ Complete the expressive typography tutorial **step by step and as demonstrated**
   <iframe src="https://www.youtube.com/embed/3wk9KfgIj7I" title="Expressive typography tutorial" width="560" height="315" style="width: 100%; height: 100%; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-[Open the expressive typography tutorial](https://www.youtube.com/watch?v=3wk9KfgIj7I){:target="_blank" rel="noopener noreferrer"}
-
-The Learning Test is a **recreation exercise**. Follow the demonstrated word, arrangement, and treatments. You may use your own images if the tutorial calls for them; embed any imported images in Illustrator before saving.
+> The Learning Test is a **recreation exercise**. Follow the demonstrated word, arrangement, and treatments. You may use your own images if the tutorial calls for them; embed any imported images in Illustrator before saving.
 
 ### <span class="step-label">Submit the Learning Test</span>
 
@@ -169,17 +167,15 @@ Ask the instructor for feedback before developing the final artwork. Submit the 
 
 ### <span class="step-label">Set up the Illustrator document</span>
 
-Create **one Illustrator file with two artboards**:
+Create **two separate Illustrator files, each with one artboard**:
 
-- **Artboard 1:** Composition 1 — Positive form.
-- **Artboard 2:** Composition 2 — Negative form.
-
-![Illustrator poster document setup reference](imgs/poster.png)
+- **Composition 1 — Positive form:** `Lastname-Firstname-CompTech5-1.ai`
+- **Composition 2 — Negative form:** `Lastname-Firstname-CompTech5-2.ai`
 
 | Setting | Required value |
 |---|---|
 | Units | Inches |
-| Artboard size | **11 × 17 in**, portrait, or **17 × 11 in**, landscape |
+| Artboard size | **11 × 17 in**, portrait; **17 × 11 in**, landscape; or **17 × 17 in**, square |
 | Artboards | **2** |
 | Bleed | **0.3 in** on all sides |
 | Colour mode | **RGB** |
@@ -195,7 +191,11 @@ Create these layers from top to bottom:
 | **Composition** | Vector letterforms, typographic fragments, and foreground forms |
 | **Background** | Background colour and vector shapes that interact with the typography |
 
-Convert construction lines into guides. Keep the layers separate and clearly organized.
+> Convert construction lines into guides. Keep the layers separate and clearly organized.
+
+![Setup Screenshots for all three artboard sizes](imgs/5-Setup.png)
+
+---
 
 ### <span class="step-label">Review previous tutorials</span>
 
@@ -208,6 +208,8 @@ Review the tutorials from **Composition Techniques I–III** before constructing
 
 Revisit **anchor-point editing, curves, Pathfinder, shape construction, transformations, repetition, and masking**. You may also draw on previously studied **composition principles and colour relationships** to support meaning, contrast, hierarchy, and the interaction between foreground and background.
 
+---
+
 ### <span class="step-label">Construct original vector typography</span>
 
 Choose a typeface suited to each interpretation, then develop the letters into original visual material.
@@ -217,7 +219,9 @@ Choose a typeface suited to each interpretation, then develop the letters into o
 3. Modify paths, anchor points, contours, counters, proportions, spacing, or individual letter parts. Use tools such as **Direct Selection, the Pen Tool, Pathfinder, and Shape Builder** as needed.
 4. Adjust the surrounding vector shapes and spaces alongside the letters. Refine their relationship as one complete composition.
 
-**Build both final compositions from vector letterforms, shapes, and paths.** Photographs and raster textures are not part of the two original artworks. The tutorial exercise is separate and may include images used in the demonstration.
+**Build both final compositions from vector letterforms, shapes, and paths only.** No images or photographs can be used on this part of the submission.
+
+---
 
 ### <span class="step-label">Composition 1: Explore positive form</span>
 
@@ -233,6 +237,8 @@ Make the surrounding shapes actively define the word. Explore where the word eme
 
 **Develop a new layout and typographic structure for this work.** A colour inversion of Composition 1 does not fulfil the negative-form requirement.
 
+---
+
 ### <span class="step-label">Review both compositions</span>
 
 - [ ] **Two distinct interpretations:** Each work proposes a different visual application of the selected word.
@@ -241,20 +247,22 @@ Make the surrounding shapes actively define the word. Explore where the word eme
 - [ ] **Positive and negative form:** Composition 1 uses positive letterforms; Composition 2 reveals the word through negative space.
 - [ ] **Editable vector construction:** Paths, layers, guides, and document settings are complete and organized.
 
-Make corrections before saving the final PDFs.
+> Make corrections before saving the final PDFs.
 
 ### <span class="step-label">Save one editable PDF per composition</span>
 
-Save your Illustrator working file, then use **File → Save As → Adobe PDF** to create **two separate PDFs**. Choose the relevant artboard using **Range**:
+Save both Illustrator working files, then use **File → Save As → Adobe PDF** to create **one PDF from each file**.
 
-| Artboard | Required filename |
+| Composition | Required filename |
 |---|---|
 | **1 — Positive form** | `Lastname-Firstname-CompTech5-1.pdf` |
 | **2 — Negative form** | `Lastname-Firstname-CompTech5-2.pdf` |
 
-Enable **Preserve Illustrator Editing Capabilities** for both PDFs. Outlined letterforms must remain editable as vector paths.
+Enable **Preserve Illustrator Editing Capabilities** for both PDFs.
 
 Open each saved PDF in a **PDF viewer** to check its appearance and page selection. Then reopen it in **Illustrator** to confirm that the vector objects, layers, and guides are preserved. Check that construction guides do not appear as visible artwork.
+
+<iframe title="Tutorial: Save an editable Illustrator PDF" src="https://www.iorad.com/player/2802346/Adobe-Illustrator-8--Exporting-Adobe-Illustrator-as-PDF-with-preserved-layers-?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 </div>
 </details>
@@ -262,8 +270,6 @@ Open each saved PDF in a **PDF viewer** to check its appearance and page selecti
 ---
 
 ## <span class="step-label">Submission files</span>
-
-Submit the **Learning Test PDF before the end of class** for the participation and engagement point. Submit the **planning PDF and both original compositions by the assignment deadline**.
 
 | Item | Required filename |
 |---|---|
