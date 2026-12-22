@@ -4,7 +4,9 @@
 
 ![Examples from previous Composition Techniques III activities](imgs/19.jpg)
 
-Create a **visual identity for one imaginary company, band, event, project, or personal brand**. Develop a **logo, poster, and website homepage** that communicate the same project through **one researched visual style** and **two Gestalt principles**.
+Create a **visual identity for one imaginary company, band, event, project, or personal brand**. Develop a **logo, poster, and website homepage** that communicate the same project through **one researched visual style**.
+
+Apply **at least two Gestalt principles in each design**. You may reuse the same principles across all three designs, adapting their application to each format.
 
 **Submit five PDFs:** one research and sketches document, one design analysis document, and one editable PDF for each finished design.
 
@@ -13,21 +15,12 @@ Create a **visual identity for one imaginary company, band, event, project, or p
 | Component | Requirement |
 |---|---|
 | Project | One imaginary company, band, event, project, or personal brand with a defined purpose and audience |
-| Visual style | Choose **one** of the ten styles in the reference section |
-| Style application | Apply **three researched characteristics** consistently across the three designs; at least one must influence form or layout |
-| Gestalt | Select **two principles** and apply them across the set; **each design must clearly demonstrate at least one** |
 | Final designs | **One logo, one poster, and one static desktop website homepage** |
+| Visual style | Choose **one** of the ten styles in the reference section |
+| Design principles | Apply **at least two Gestalt principles in each design**. You may reuse the same principles across all three designs, adapting their application to each format. |
 | Software | Adobe Illustrator; Photoshop may be used to prepare images and textures |
 
-The designs must work together as one visual identity. Adapt the style, typography, colours, and imagery to the purpose of each format.
-
-## Accessibility and learning support
-
-- The written instructions contain the requirements. Videos provide additional demonstrations.
-- You may use keyboard navigation, screen magnification, adapted input devices, or other assistive technology.
-- If sketching, using the software, or another required process creates an access barrier, contact the instructor to arrange an equivalent method.
-- Use readable text, clear hierarchy, and sufficient contrast. Do not rely on colour alone to communicate information.
-- Keep text selectable in the planning and analysis PDFs wherever possible. Hand-drawn sketches may be photographed or scanned.
+> The designs must work together as one visual identity. Adapt the style, typography, colours, and imagery to the purpose of each format.
 
 <details class="tutorial-section" id="review-the-concepts">
   <summary>
@@ -353,63 +346,91 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
 <details class="tutorial-section" id="research-and-plan-the-visual-identity">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Stage 1: Research and plan</span>
-    <span class="section-description">Define one project, research one style during class, and prepare three annotated sketches.</span>
+    <span class="section-description">Complete the project brief, style research, Gestalt planning, and three sketches during class.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
-### <span class="step-label">Define the imaginary project</span>
+Create **one planning document containing the four sections below**.
 
-Choose a company, band, event, project, or personal brand that you would like to imagine and design.
+> **Complete this stage during class and upload your PDF before the end of class to earn the participation and engagement point.** Use class time for research, sketching, discussion, and feedback.
 
-Record:
+### <span class="step-label">1. Define the project</span>
+
+Create an **imaginary company, band, event, or project**, or develop your **own real personal brand**.
+
+Include:
 
 1. Its **name and purpose**.
 2. Its **intended audience**.
-3. In one or two sentences, the **central idea or character** you want the identity to communicate.
+3. One or two sentences describing the **central idea or character** you want the identity to communicate.
+4. The **message or action** the poster and website will communicate, such as attending an event, exploring a service, or discovering a product.
 
-Use the same project and audience for the logo, poster, and homepage. Choose the message or action that the poster and website will communicate, such as attending an event, exploring a service, or discovering a product.
+Use the same project and audience for the logo, poster, and homepage.
 
-### <span class="step-label">Research one visual style during class</span>
+### <span class="step-label">2. Research one visual style</span>
 
-Choose **one style** from the reference section. Use class time to examine its visual language and relate it to your project.
+Choose **one style** from the reference section. Include:
 
-Your brief research must include:
+1. **Two reference images** showing different examples of the style. Add a creator or source credit and a link for each.
+2. **Three specific visual characteristics** visible in the references. These may concern form, line, typography, imagery, texture, colour, or layout.
+3. **One colour palette** that supports the style and project. Include swatches with their **HEX codes**.
+4. Brief notes explaining **how you will adapt the characteristics** to your designs. At least one must influence form or layout.
 
-1. **Two reference images** showing different examples of the selected style. Add a creator or source credit and a link for each image.
-2. **Three specific visual characteristics** visible in those references. These may concern form, line, typography, imagery, texture, colour, or layout.
-3. Short notes explaining **how you will adapt those characteristics** to your project. At least one must influence the form or layout of your designs.
+> Connect your observations to specific details in the references. For example, explain how flowing contours organize a border or how repeated geometric forms create rhythm.
 
-Be precise. For example, identify how flowing contours organize a border or how repeated geometric forms create rhythm. Connect your observations to visible parts of the reference images.
+### <span class="step-label">3. Plan the Gestalt principles</span>
 
-Include this research beside your sketches in the planning PDF. Develop original artwork from your observations.
+Identify **at least two Gestalt principles for each design**:
 
-### <span class="step-label">Choose two Gestalt principles</span>
+- Logo
+- Poster
+- Website homepage
 
-Select **two Gestalt principles** from the reference section and identify how they will guide your designs.
+You may reuse the same principles or choose different combinations suited to each format.
 
-Use both principles across the three-design set. **Each design must demonstrate at least one selected principle.** The principles may work differently in the logo, poster, and homepage.
+Briefly explain **where and how** each principle will guide grouping, hierarchy, recognition, or relationships between elements. Show these planned applications in your sketch annotations.
 
-Annotate your sketches to identify the specific elements and relationships that will demonstrate each principle.
+### <span class="step-label">4. Create three annotated sketches</span>
 
-### <span class="step-label">Prepare three planning pages</span>
+Include one sketch for each design, in this order:
 
-Create **one three-page PDF**, in this order:
-
-| Page | Required contents |
+| Design | Show in the sketch |
 |---|---|
-| **1 — Logo** | Project name, purpose, audience, selected style, two credited reference images, three style characteristics, selected Gestalt principles, and an annotated logo sketch |
-| **2 — Poster** | An annotated sketch showing the message, focal point, imagery, text hierarchy, supporting information, and planned style and Gestalt applications |
-| **3 — Website** | An annotated homepage sketch showing the logo, navigation, main content, call to action, and planned style and Gestalt applications |
+| **Logo** | Main symbol or lettering, arrangement of forms, and planned style characteristics |
+| **Poster** | Logo or project name, headline, focal point, imagery, supporting information, and call to action |
+| **Website homepage** | Logo, navigation, headline, main content, imagery, and call to action |
 
-Sketch by hand or digitally. Use simple shapes, text labels, and arrows to communicate your decisions. Keep the sketches and notes clear; polished drawings are not required.
+On **each sketch**, label:
 
-Save the document as **`Lastname-Firstname-CompTech3-Sketches.pdf`**.
+- The application of your selected **style characteristics**.
+- **At least two Gestalt principles** and the elements demonstrating them.
+- Important choices in colour, typography, hierarchy, spacing, or imagery.
 
-Use class feedback to refine the relationship between your references and sketches before developing the final designs.
+Sketch by hand or digitally. Use simple shapes, labels, and arrows. The sketches must communicate your decisions clearly; polished drawings are not required.
+
+> Use class feedback to refine your plans before developing the final designs.
+
+---
+
+### <span class="step-label">Submit the planning document</span>
+
+Check that your document includes **all four sections and all three annotated sketches**:
+
+- [ ] **Project brief:** Name, purpose, audience, and central idea.
+- [ ] **Style research:** Two credited references, three visual characteristics, adaptation notes, and a colour palette with HEX codes.
+- [ ] **Gestalt plan:** At least two principles per design, with their planned applications.
+- [ ] **Annotated sketches:** Logo, poster, and website homepage.
+
+Combine everything into **one PDF** and save it as:
+
+**`Lastname-Firstname-CompTech3-Sketches.pdf`**
+
+Upload the PDF to **Avenue to Learn before the end of class**.
 
 </div>
 </details>
+
 
 <details class="tutorial-section" id="create-and-refine-the-three-designs">
   <summary>
@@ -445,6 +466,8 @@ Create these layers **from top to bottom**:
 Lock the Guides layer once it is set up. Keep important text and content within the margin guides.
 
 > **Technical construction will be graded.** Check document setup, editable objects, alignment, paths, masks, layers, and embedded images throughout the activity.
+
+---
 
 ### <span class="step-label">Create the logo</span>
 
@@ -484,6 +507,8 @@ Include:
 Use readable text and clear grouping. Adapt the shared visual identity to an interface that makes the project’s purpose and the viewer’s next action easy to understand.
 
 This is a **visual mockup**; coding and functional links are not required.
+
+---
 
 ### <span class="step-label">Develop a consistent visual identity</span>
 
