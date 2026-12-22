@@ -447,6 +447,189 @@ These examples illustrate the three **design formats**. Apply **your selected vi
 
 </div>
 
+<details class="tutorial-section" id="review-samara-design-rules">
+  <summary>
+    <span class="section-title" role="heading" aria-level="3">Samara’s design rules — additional reference</span>
+    <span class="section-description">Use these rules to review clarity, hierarchy, typography, spacing, and consistency.</span>
+  </summary>
+
+<div class="section-content" markdown="1">
+
+> These rules provide **additional guidance**. You do not need to select or analyze specific Samara rules for this activity.
+
+<div class="samara-rules-grid">
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-01.png" alt="Timothy Samara rule 1: Have a concept" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">1. Have a concept</h3>
+      <p>Begin with a clear idea. The composition, style, imagery, colour, and typography should support the same central concept.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-02.png" alt="Timothy Samara rule 2: Communicate, do not decorate" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">2. Communicate—don’t decorate</h3>
+      <p>Every visual element should contribute to the message. Avoid adding shapes, patterns, images, or effects without a clear purpose.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-03.png" alt="Timothy Samara rule 3: Speak with one visual voice" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">3. Speak with one visual voice</h3>
+      <p>Create consistency across the composition. Image, type, colour, texture, and spacing should feel connected to the same visual system.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-04.png" alt="Timothy Samara rule 4: Use two typefaces maximum" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">4. Use two typefaces—maximum</h3>
+      <p>Limit the composition to one or two type families. Create hierarchy through size, weight, spacing, and placement.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-05.png" alt="Timothy Samara rule 5: Show one thing first" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">5. Show one thing first</h3>
+      <p>Establish a clear focal point. Use scale, colour, contrast, placement, or isolation to show the viewer where to begin.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-06.png" alt="Timothy Samara rule 6: Pick colours for a purpose" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">6. Pick colours for a purpose</h3>
+      <p>Choose colours that support the concept, audience, hierarchy, and intended emotional effect.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-07.png" alt="Timothy Samara rule 7: If you can do it with less, then do it" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">7. If you can do it with less, then do it</h3>
+      <p>Remove unnecessary elements. A reduced composition can make the main idea, hierarchy, and relationships easier to understand.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-08.png" alt="Timothy Samara rule 8: Negative space is magical" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">8. Negative space is magical—create it, don’t just fill it up</h3>
+      <p>Treat empty space as an active part of the design. Use it to separate groups, establish emphasis, and clarify figure-and-ground relationships.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-09.png" alt="Timothy Samara rule 9: Treat type like image" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">9. Treat type like image</h3>
+      <p>Consider letters and words as visual forms. Integrate typography with the shapes, rhythms, textures, and spatial structure of the composition.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-10.png" alt="Timothy Samara rule 10: Keep type friendly" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">10. Keep type friendly</h3>
+      <p>Typography may be expressive, but it must remain readable or clearly meaningful for the intended audience and design function.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-11.png" alt="Timothy Samara rule 11: Be universal, remember that it is not about you" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">11. Be universal; remember that it’s not about you</h3>
+      <p>Consider the intended audience. Test whether the visual organization and message can be understood by someone who did not create the work.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-12.png" alt="Timothy Samara rule 12: Squish and separate" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">12. Squish and separate</h3>
+      <p>Use spacing to establish relationships. Place connected elements close together and create greater distance between unrelated groups.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-13.png" alt="Timothy Samara rule 13: Distribute light and dark" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">13. Distribute light and dark</h3>
+      <p>Use light, middle, and dark values to establish contrast, depth, emphasis, and visual rhythm.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-14.png" alt="Timothy Samara rule 14: Be decisive" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">14. Be decisive. Do it on purpose—or don’t do it at all</h3>
+      <p>Make visual decisions clearly. Scale, alignment, contrast, cropping, spacing, and repetition should appear intentional rather than accidental.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-15.png" alt="Timothy Samara rule 15: Measure with your eyes" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">15. Measure with your eyes: design is visual</h3>
+      <p>Mathematical alignment does not always appear visually balanced. Adjust scale, spacing, and placement according to how the composition is perceived.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-16.png" alt="Timothy Samara rule 16: Create images, do not scavenge" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">16. Create images—don’t scavenge</h3>
+      <p>Create original visual material or substantially transform your sources. Avoid relying on unedited images collected from the internet.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-17.png" alt="Timothy Samara rule 17: Try to ignore fashion. Really" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">17. Try to ignore fashion. Really!</h3>
+      <p>Use your selected style purposefully, guided by the concept, audience, and design function.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-18.png" alt="Timothy Samara rule 18: Move it! Static equals dull" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">18. Move it! Static equals dull</h3>
+      <p>Create visual energy through direction, scale, diagonals, perspective, repetition, and spacing.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-19.png" alt="Timothy Samara rule 19: Look to history, do not repeat it" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">19. Look to history—do not repeat it</h3>
+      <p>Study historical references and transform what you learn into an original design response.</p>
+    </figcaption>
+  </figure>
+
+  <figure class="samara-rule-card">
+    <img src="imgs/samara-rule-20.png" alt="Timothy Samara rule 20: Symmetry is the ultimate evil" loading="lazy">
+    <figcaption>
+      <h3 role="heading" aria-level="4">20. Symmetry is the ultimate evil</h3>
+      <p>Examine whether symmetry supports the composition. Introduce an intentional disruption when greater contrast, movement, or emphasis is needed.</p>
+    </figcaption>
+  </figure>
+
+</div>
+
+**Note on Rule 11:** Consider a defined audience. Do not assume that every viewer interprets images, symbols, or styles in the same way.
+
+**Note on Rule 20:** Symmetry is not prohibited. It can support order and stability, including the application of Gestalt principles.
+
+> **Source:** Samara, T. (2007). *Design Elements: A Graphic Style Manual*. Rockport Publishers. Images (pp. 10–29) are included for educational review.
+
+</div>
+</details>
+
 </div>
 </details>
 
@@ -578,6 +761,12 @@ Create these layers **from top to bottom**:
 
 Lock the Guides layer once it is set up. Keep important text and content within the margin guides.
 
+> **Technical construction will be graded.** Check document setup, editable objects, alignment, paths, masks, layers, and embedded images throughout the activity.
+
+---
+
+### Tutorials
+
 <iframe
   src="tutorials/techIII-tutorial-viewer.html"
   title="Grid tutorials"
@@ -588,7 +777,9 @@ Lock the Guides layer once it is set up. Keep important text and content within 
   allowfullscreen>
 </iframe>
 
-> **Technical construction will be graded.** Check document setup, editable objects, alignment, paths, masks, layers, and embedded images throughout the activity.
+![Examples from previous Composition Techniques III activities](imgs/Tamaken.png)
+
+Check the image-tutorials by [Tamaken Design: Illustrator techniques and examples](https://www.instagram.com/tamaken_design/){:target="_blank" rel="noopener noreferrer"}
 
 ---
 
@@ -652,58 +843,6 @@ Use the vector drawing tools introduced in class, including **shapes, paths, the
 **Image Trace may only be used for your own original hand-drawn elements.** Include the source drawing in your planning document if you use this method. Using Image Trace to convert an existing illustration, complete composition, or AI-generated image is not permitted.
 
 Photoshop may be used to prepare images and textures. **Embed all linked images in Illustrator before saving the final PDFs.** Keep the Illustrator files editable and available upon request.
-
-### <span class="step-label">Use tutorials as needed</span>
-
-Use the demonstrations below to support your construction process. Adapt individual techniques to your project.
-
-<details class="tutorial-section" id="logo-and-vector-tutorials">
-  <summary>
-    <span class="section-title" role="heading" aria-level="3">Logo and vector construction</span>
-    <span class="section-description">Develop your own drawing with Illustrator’s vector tools.</span>
-  </summary>
-
-<div class="section-content" markdown="1">
-
-<div class="video-wrapper">
-  <iframe src="https://www.youtube.com/embed/8kz0bZQDm60?si=H4R5TaLiks80geV6" title="Adobe Illustrator: Create a vector logo from a sketch" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
-
-[Open the vector logo from a sketch tutorial](https://www.youtube.com/watch?v=8kz0bZQDm60){:target="_blank" rel="noopener noreferrer"}
-
-Use the following Image Trace demonstration **only for your own original hand-drawn elements**.
-
-<div class="video-wrapper">
-  <iframe src="https://www.youtube.com/embed/AUxtDCyaPFg?si=u9MD48P1sKyNpx8K" title="How to use Image Trace in Adobe Illustrator" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
-
-[Open the Image Trace tutorial](https://www.youtube.com/watch?v=AUxtDCyaPFg){:target="_blank" rel="noopener noreferrer"}
-
-</div>
-</details>
-
-<details class="tutorial-section" id="illustrator-effects-tutorial">
-  <summary>
-    <span class="section-title" role="heading" aria-level="3">Illustrator effects and additional references</span>
-    <span class="section-description">Explore techniques that support the selected style and design purpose.</span>
-  </summary>
-
-<div class="section-content" markdown="1">
-
-<div class="video-wrapper">
-  <iframe src="https://www.youtube.com/embed/XeQo6fT0n_o?si=0UiNLZHDC1gbWn6f" title="All 20+ Effects in Adobe Illustrator Explained" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
-
-[Open the Illustrator effects tutorial](https://www.youtube.com/watch?v=XeQo6fT0n_o){:target="_blank" rel="noopener noreferrer"}
-
-Additional references:
-
-- [Adobe Illustrator: Workspace and Drawing Basics](https://www.youtube.com/watch?v=8B9e4NbF7Ss){:target="_blank" rel="noopener noreferrer"}
-- [Adobe Illustrator: Editing Shapes, Paths, and Effects](https://www.youtube.com/watch?v=zgk4JPYaLPQ){:target="_blank" rel="noopener noreferrer"}
-- [Tamaken Design: Illustrator techniques and examples](https://www.instagram.com/tamaken_design/){:target="_blank" rel="noopener noreferrer"}
-
-</div>
-</details>
 
 </div>
 </details>
