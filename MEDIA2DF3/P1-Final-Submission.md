@@ -4,6 +4,13 @@
 
 # P1 — Production, Assembly, and Final Submission
 
+<figure style="width: 100%; margin: auto;">
+  <img src="imgs/P1-Final-Documentation-Example.jpg" style="width: 100%; height: auto;" alt="Examples of three-dimensional compositions made from repeated layered planes">
+  <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
+    Example of final Project 1 documentation from a previous student group, showing title-page design and exhibition documentation.
+  </figcaption>
+</figure>
+
 The final submission has **two components**:
 
 1. **The completed sculpture**, presented in the Class Exhibition.
@@ -32,8 +39,6 @@ Your grade will consider the connection between form and concept, the applicatio
 
 ### <span class="step-label">1. Obtain approval and arrange laser cutting</span>
 
-![Laser-cutting process from a previous project](imgs/LaserCut.JPG)
-
 1. **Complete the required SOTA training** in **Avenue to Learn → Continuing → Fitzhenry Studios**. See the [Project 1 Overview](P1-README.md) for details.
 2. **Obtain the professor's approval of the final SVG.** Make any requested corrections and re-upload the revised file. The professor will forward the approved file for production.
 3. **Book your group's appointment** through the [SOTA studio booking system](https://bookings.cloud.microsoft/book/StudioArtIAs@mcmaster.ca/?ismsaljsauthenabled){:target="_blank" rel="noopener noreferrer"}. Select **TSH 110 — Laser Cutter / Engraver**.
@@ -49,6 +54,8 @@ After laser cutting:
 2. Remove splinters, rough edges, and excessive burn residue where appropriate.
 3. Clean dust from the surfaces.
 4. Keep the engraved areas clearly visible.
+
+---
 
 ### <span class="step-label">3. Confirm palette approval</span>
 
@@ -81,6 +88,8 @@ Paint the selected sequence of planes using the **approved mixtures in their pla
 - Compare the painted pieces with the approved physical palette throughout the process.
 
 Discuss changes to the approved colour plan with the professor before applying them. Uneven coverage, unfinished surfaces, and unintended colour changes will affect the assessment of craftsmanship and colour execution.
+
+---
 
 ### <span class="step-label">6. Assemble the sculpture</span>
 
@@ -158,6 +167,8 @@ Reopen the **Adobe InDesign document** developed throughout Parts 1 and 2. Creat
 
 Maintain the established visual system: typography, hierarchy, margins, alignment, spacing, and image placement should remain consistent across pages.
 
+---
+
 ### <span class="step-label">1. Create a title page</span>
 
 Add a title page at the beginning containing:
@@ -190,6 +201,8 @@ Create a separate Exhibition Documentation page containing:
 
 These photographs should show how the work was installed and its relationship to the display environment. Use a mix of wider views, different perspectives, and relevant details.
 
+---
+
 ### <span class="step-label">Refine image size and layout</span>
 
 - Use large, clear photographs, approximately **one-quarter to one-third of the usable page area** where appropriate.
@@ -219,25 +232,17 @@ Keep the **InDesign working file and original photographs** available upon reque
 
 ## Final submission
 
-### In person — Photo Documentation Session
+### <span class="step-label">In-person</span> — Photo Documentation Session
 
 Bring the **fully painted, assembled, dry, and stable sculpture**, ready for exhibition. Follow the dates and arrangements posted on **Avenue to Learn**.
 
-### Online — Avenue to Learn
+### <span class="step-label">Online</span> — Avenue to Learn
 
 Submit **one final documentation PDF per group**:
 
 | Item | Required filename |
 |---|---|
 | Complete Project 1 documentation, including professional photography, the final palette, and exhibition documentation | `Group-#-Project1-Final.pdf` |
-
-The PDF must include:
-
-1. A **title page with two professional-quality white-background photographs**.
-2. The **concept and design-development pages**.
-3. **Material and structural planning**, including the one-sheet layout.
-4. **Colour planning and the final approved photographed palette**.
-5. **Exhibition documentation**, including its name, date, location, and 3–4 photographs in context.
 
 > Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing or incomplete sculptures, missing colour gradation, weak craftsmanship, incomplete documentation, or photographs that do not meet the requirements will affect the grade.
 

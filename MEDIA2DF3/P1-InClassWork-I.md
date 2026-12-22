@@ -4,8 +4,6 @@
 
 # P1 – In-Class Work I: Concept, Sketching & Laser-Cut Preparation
 
-*Group project — 3 students per group*
-
 <figure style="width: 100%; margin: auto;">
   <img src="imgs/32.png" style="width: 100%; height: auto;" alt="Examples of three-dimensional compositions made from repeated layered planes">
   <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
@@ -99,7 +97,7 @@ SECTION 1
 
 <div class="section-content" markdown="1">
 
-### <span class="step-label">1.</span>Develop the group concept
+### <span class="step-label">Develop the group concept</span>
 
 Work together to create a three-dimensional composition built from approximately **20–30 two-dimensional planes** organized on a defined base. Size the planes and base together so the entire project fits within **one shared wood sheet**.
 
@@ -120,7 +118,7 @@ The composition should explore:
 
 ---
 
-### <span class="step-label">2.</span>Design the base
+### <span class="step-label">Design the base</span>
 
 The composition must include a physical **base**.
 
@@ -149,7 +147,7 @@ Consider:
 
 ---
 
-### <span class="step-label">3.</span>Work within the material limit
+### <span class="step-label">Work within the material limit</span>
 
 Each group of **three students** receives:
 
@@ -178,7 +176,7 @@ The outlines may be rough, but the **measurements must be accurate and clearly l
 
 ---
 
-### <span class="step-label">4.</span>Plan engraved texture
+### <span class="step-label">Plan engraved texture</span>
 
 Texture must be incorporated into the project through **laser engraving**.
 
@@ -208,7 +206,7 @@ Clearly identify in your sketches:
 
 ---
 
-### <span class="step-label">5.</span>Create the Brainstorming and Design Document
+### <span class="step-label">Create the Brainstorming and Design Document</span>
 
 Each group must create **one shared Project 1 planning document in Adobe InDesign**.
 

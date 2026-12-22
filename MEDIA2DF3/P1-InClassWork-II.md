@@ -4,8 +4,6 @@
 
 # P1 – In-Class Work II: Colour Planning, Palette Testing & Production
 
-*Group project — three students per group*
-
 <figure style="width: 80%; margin: auto;">
   <img src="imgs/33.png" style="width: 100%; height: auto;" alt="Examples related to colour planning and production for layered wooden sculptures">
   <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
@@ -101,7 +99,7 @@ Before mixing paint, your group must decide how colour will operate across the c
 
 ---
 
-### <span class="step-label">1.</span>Develop the colour approach
+### <span class="step-label">Develop the colour approach</span>
 
 Consider:
 
@@ -123,7 +121,7 @@ Consider:
 
 ---
 
-### <span class="step-label">2.</span>Plan the required colour gradation
+### <span class="step-label">Plan the required colour gradation</span>
 
 Identify:
 
@@ -138,7 +136,7 @@ Make the progression clear in your coloured sketch or mockup, and label the orde
 
 ---
 
-### <span class="step-label">3.</span>Add colour planning to the InDesign document
+### <span class="step-label">Add colour planning to the InDesign document</span>
 
 ![Student colour-planning document showing palette, colour distribution, and proportion estimates](imgs/P1-Colour-Planning-Example.jpg)
 
@@ -281,23 +279,11 @@ Files that cannot be opened, identified, or accessed may need to be resubmitted 
 
 ### <span class="step-label">What's next?</span>
 
-#### Arrange laser cutting
+1. **Complete laser cutting.** Complete the **SOTA training** and obtain the **professor’s approval of your final SVG** before booking through the [SOTA studio booking system](https://bookings.cloud.microsoft/book/StudioArtIAs@mcmaster.ca/?ismsaljsauthenabled){:target="_blank" rel="noopener noreferrer"}. Select **TSH 110 — Laser Cutter / Engraver**.
+2. **Wait for palette approval.** Mix only **small test quantities** until the professor approves your palette. If changes are requested, revise the mixtures, photograph the updated worksheet, and resubmit it as instructed.
+3. **Read the production and final submission instructions**. Read [Production, Assembly, and Final Submission](P1-Final-Submission.md) **now** for surface preparation, painting, assembly, exhibition, and documentation requirements.
 
-Complete the **SOTA training** and obtain the **professor’s approval of your final SVG** before booking through the [SOTA studio booking system](https://bookings.cloud.microsoft/book/StudioArtIAs@mcmaster.ca/?ismsaljsauthenabled){:target="_blank" rel="noopener noreferrer"}. Select **TSH 110 — Laser Cutter / Engraver**.
-
-Your group must arrange and complete laser cutting **outside scheduled class time**.
-
-#### Wait for palette approval
-
-Mix only **small test quantities** until the professor approves your palette. If changes are requested, revise the mixtures, photograph the updated worksheet, and resubmit it as instructed.
-
-**Do not mix the full paint quantities or apply the final colours until the palette is approved.**
-
-#### Read the production and final submission instructions
-
-Read [Production, Assembly, and Final Submission](P1-Final-Submission.md) **now** for surface preparation, painting, assembly, exhibition, and documentation requirements.
-
-Allow enough time for cutting, sanding, painting, drying, and assembly before the deadlines.
+> Allow enough time for cutting, sanding, painting, drying, and assembly before the deadlines.
 
 ---
 
