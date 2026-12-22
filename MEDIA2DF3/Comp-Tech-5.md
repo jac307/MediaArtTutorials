@@ -1,498 +1,282 @@
 [MEDIAART 2DF3](README.md)
 
-# Composition Techniques IV – Typographic Expression
+# Composition Techniques V — Typographic Expression
 
-<figure style="width: 100%; margin: auto;">
-  <img src="imgs/23.jpg" style="width: 100%; height: auto;" alt="Examples from previous Composition Techniques IV activities">
-  <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
-    Examples by previous students.
-  </figcaption>
-</figure>
+![Examples from previous Composition Techniques V activities](imgs/23.jpg)
 
-## Goal
+Create **two different vector-based typographic compositions using one selected word**. Develop one through **positive form** and the other through **negative form**, with a different visual interpretation of the word in each.
 
-Design and create **two expressive typographic compositions** based on a selected word. Create one **positive** and one **negative** version that visually communicates its meaning through the manipulation of letterforms.
+Explore how **letterforms, foreground, background, and the spaces between them** can communicate meaning. Build on **Bruno Munari's *The Shape of Words*** and the Illustrator techniques introduced in previous activities.
 
-The activity builds on **Bruno Munari’s** ideas in *The Shape of Words* and concepts developed throughout Composition Techniques I–III.
+## Requirements
 
-Your composition must combine:
+| Component | Requirement |
+|---|---|
+| In-class exercise | Complete the expressive typography tutorial and submit the Learning Test PDF before the end of class |
+| Word | Choose **one word** to explore in both original compositions |
+| Composition 1 | Develop a distinct interpretation through **positive letterforms interacting with the background** |
+| Composition 2 | Develop a different interpretation by **revealing the word through negative space and surrounding forms** |
+| Construction | Use **editable vector letterforms, shapes, and paths** in Adobe Illustrator |
+| Meaning | Make the relationship between typography and space communicate the word's meaning |
 
-- **One selected word** + **One clear concept** that guides the manipulation of the letterforms
-- **One Wong principle:** repetition, similarity, gradation, anomaly, concentration, and contrast
-- **One Gestalt principle:** closure, common region, continuity, proximity, multistability, and similarity
-- **One colour approach** that supports the concept, mood, hierarchy, and positive–negative relationship
+**The two compositions must have different structures and typographic treatments.** You may use different typefaces, layouts, and colours to develop each interpretation.
 
-## Activity overview
-
-- **Learning Test:** One tutorial recreation
-- **Words:** One
-- **Final compositions:** Two
-- **Versions per word:** One positive + one negative
-- **Software:** Adobe Illustrator
-- **Optional image processing:** Adobe Photoshop
-
-## Complete the activity in four stages
-
-Complete the following stages in order.
-
-<!-- 
-/////////////////
-SECTION 1
-/////////////////
--->
-
-<details class="tutorial-section" id="review-the-concepts">
+<!-- CONCEPTS FROM THE LECTURE: MUNARI AND POSITIVE–NEGATIVE FORM -->
+<details class="tutorial-section" id="typographic-expression-concepts">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 1: Review the concepts</span>
-    <span class="section-description">
-      Review expressive typography, positive and negative form, and previous composition principles before beginning the activity.
-    </span>
+    <span class="section-title" role="heading" aria-level="2">Concepts from the lecture</span>
+    <span class="section-description">Review expressive letterforms and the interaction between positive form, negative space, foreground, and background.</span>
   </summary>
 
-  <div class="section-content" markdown="1">
+<div class="section-content" markdown="1">
 
+<!-- REFERENCE: BRUNO MUNARI -->
 #### Bruno Munari — The Shape of Words
 
-Bruno Munari explored how the **visual form of language** can communicate beyond the literal meaning of a word.
+Munari explored how the **visual form of language** can communicate beyond the literal reading of a word. Use the shape and arrangement of the letters to express what the word means.
 
 ![Expressive typography examples](imgs/24.png)
 
-Consider how you can manipulate:
+Consider manipulating:
 
-- **Scale:** Enlarge or reduce individual letters or parts of letters.
-- **Weight:** Create differences between heavy, light, dense, and open forms.
-- **Spacing:** Compress, separate, overlap, or interrupt letters.
-- **Direction:** Rotate, tilt, curve, ascend, descend, or redirect the word.
-- **Proportion:** Stretch, compress, widen, narrow, or distort letterforms.
-- **Repetition:** Repeat letters, fragments, shapes, or typographic structures.
-- **Cropping:** Allow parts of letters to move outside the format.
-- **Fragmentation:** Cut, divide, remove, or reorganize parts of letterforms.
-- **Negative space:** Use empty areas as an active part of the word.
-- **Composition:** Use placement and hierarchy to reinforce the meaning of the word.
+- **Scale, weight, and proportion:** Enlarge, lighten, thicken, stretch, or compress letterforms.
+- **Spacing and direction:** Separate, overlap, rotate, curve, or redirect letters.
+- **Repetition and fragmentation:** Repeat, divide, remove, or reorganize letters and their parts.
+- **Contours and counters:** Reshape outlines and the enclosed spaces within letters.
+- **Placement and cropping:** Use the word's relationship to the format to create emphasis, movement, or tension.
+- **Foreground and background:** Make surrounding shapes and empty spaces participate in the word's construction and meaning.
 
-> The visual treatment should communicate the meaning of the word. Do not apply effects only for decoration.
+**The typographic treatment must communicate the word's meaning.** Choose modifications for their visible effect on the idea.
 
----
-
+<!-- CONCEPT: POSITIVE AND NEGATIVE FORM -->
 #### Positive and Negative Form
 
-![Maurits Cornelis Escher (1898-1972) examples](imgs/escher.png)
+![Positive and negative form examples by M. C. Escher](imgs/escher.png)
 
-For this activity, the word must be developed into both a **positive** and a **negative** typographic composition.
+Positive and negative form concern **how we perceive figures and the space around and within them**. Explore that relationship throughout both compositions.
 
-| Version | Approach |
+| Composition | Approach |
 |---|---|
-| **Positive** | The letterforms operate primarily as the visible **figure** against the surrounding space. |
-| **Negative** | The word is constructed, revealed, or emphasized through **negative space**, cut-outs, surrounding forms, or reversed figure–ground relationships. |
+| **1 — Positive form** | The letterforms act as visible figures. Make their contours, placement, and overlap interact with the background and surrounding spaces. |
+| **2 — Negative form** | The word emerges through gaps, cut-outs, counters, or spaces defined by surrounding vector forms. The surrounding forms actively construct the letters. |
 
-> **Do not simply invert the colours of the positive composition.** The negative version must be redesigned so that the relationship between the word, surrounding forms, and empty space changes.
+Consider how foreground and background can **interlock, interrupt one another, share contours, or shift in visual importance**. The background should contribute to the composition's structure and meaning.
 
-The positive and negative versions should clearly belong to the **same conceptual system**, but each must solve the figure–ground relationship differently.
+> **Positive and negative form are not determined by black and white.** A white word placed on a dark background can still function as a positive figure. In a negative-form composition, the surrounding forms and spaces must construct or reveal the word.
 
----
-
-#### Wong principles
-
-Select **one Wong principle**.
-
-<div class="single-column-principles">
-
-  <!-- Repetition -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/principle-repetition-2.png"
-      alt="Example showing repeated typographic forms"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Repetition</h3>
-      <p>
-        Repeat letters, fragments, forms, intervals, or structures to create consistency, rhythm, and visual order across the typographic composition.
-      </p>
-    </figcaption>
-  </figure>
-
-  <!-- Similarity -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/principle-similarity-2.png"
-      alt="Example showing similar letterforms with controlled variation"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Similarity</h3>
-      <p>
-        Create related letterforms that remain visually connected while varying selected characteristics such as scale, proportion, direction, or weight.
-      </p>
-    </figcaption>
-  </figure>
-
-  <!-- Gradation -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/principle-gradation-2.png"
-      alt="Example showing typographic elements changing progressively"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Gradation</h3>
-      <p>
-        Develop a progressive change in scale, direction, spacing, weight, shape, or position to create movement and visual transition.
-      </p>
-    </figcaption>
-  </figure>
-
-  <!-- Anomaly -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/principle-anomaly-2.png"
-      alt="Example showing one typographic element interrupting a regular system"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Anomaly</h3>
-      <p>
-        Interrupt an established typographic system with an intentional irregularity to create emphasis, tension, or a shift in attention.
-      </p>
-    </figcaption>
-  </figure>
-
-  <!-- Concentration -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/principle-concentration-2.png"
-      alt="Example showing dense and dispersed typographic groupings"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Concentration</h3>
-      <p>
-        Control density by clustering or dispersing letters and typographic elements to create focal areas, rhythm, or directional emphasis.
-      </p>
-    </figcaption>
-  </figure>
-
-  <!-- Contrast -->
-  <figure class="gestalt-principle-card">
-    <img
-      src="imgs/principle-contrast-2.png"
-      alt="Example showing strong differences in typographic size and weight"
-      loading="lazy"
-    >
-
-    <figcaption>
-      <h3 role="heading" aria-level="5">Contrast</h3>
-      <p>
-        Use strong differences in size, weight, direction, density, shape, or value to create emphasis and clarify visual relationships.
-      </p>
-    </figcaption>
-  </figure>
+Use **one word to develop two different visual ideas**. Each composition needs its own structure, letterform treatment, and foreground–background relationship. **Simply inverting the colours or reusing the same layout does not meet the requirement.**
 
 </div>
+</details>
 
 ---
 
-#### Gestalt principles
+## Complete the activity in three stages
 
-Select **one Gestalt principle**.
+<!-- ////////////// -->
+<!-- STAGE 1 -->
+<!-- ////////////// -->
 
-![Gestalt Principles](imgs/gestalt-principles.png)
+<!-- STAGE 1: IN-CLASS TUTORIAL AND PARTICIPATION SUBMISSION -->
+<details class="tutorial-section" id="complete-the-typography-learning-test">
+  <summary>
+    <span class="section-title" role="heading" aria-level="2">Stage 1: Complete the tutorial during class</span>
+    <span class="section-description">Recreate the demonstrated typography techniques and submit the Learning Test PDF before the end of class.</span>
+  </summary>
 
-| Principle | Consider in typography |
+<div class="section-content" markdown="1">
+
+### <span class="step-label">Follow the tutorial</span>
+
+Complete the expressive typography tutorial **step by step and as demonstrated**. This exercise introduces techniques you will later adapt to your own compositions.
+
+<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
+  <iframe src="https://www.youtube.com/embed/3wk9KfgIj7I" title="Expressive typography tutorial" width="560" height="315" style="width: 100%; height: 100%; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+[Open the expressive typography tutorial](https://www.youtube.com/watch?v=3wk9KfgIj7I){:target="_blank" rel="noopener noreferrer"}
+
+The Learning Test is a **recreation exercise**. Follow the demonstrated word, arrangement, and treatments. You may use your own images if the tutorial calls for them; embed any imported images in Illustrator before saving.
+
+### <span class="step-label">Submit the Learning Test</span>
+
+Save the completed exercise as an **editable PDF**, with **Preserve Illustrator Editing Capabilities** enabled:
+
+**`Lastname-Firstname-CompTech5-LearningTest.pdf`**
+
+Before uploading, check that:
+
+- [ ] The complete tutorial and demonstrated treatments are present.
+- [ ] The PDF displays correctly, with no missing images or unintended cropping.
+- [ ] The artwork remains editable in Illustrator and the filename is correct.
+
+> **Upload the Learning Test PDF to Avenue to Learn before the end of class to earn the participation and engagement point.**
+
+</div>
+</details>
+
+<!-- STAGE 2: ONE WORD, TWO INTERPRETATIONS, AND ANNOTATED PLANNING -->
+<details class="tutorial-section" id="plan-the-two-typographic-compositions">
+  <summary>
+    <span class="section-title" role="heading" aria-level="2">Stage 2: Select the word and plan</span>
+    <span class="section-description">Develop two different interpretations of one word and sketch how typography and space will communicate each idea.</span>
+  </summary>
+
+<div class="section-content" markdown="1">
+
+### <span class="step-label">Choose one word</span>
+
+Choose a word with possibilities for visual exploration, such as an **action, emotion, movement, physical quality, spatial relationship, or transformation**.
+
+Record its meaning and identify **two different ways to express it through typography**. Each interpretation should guide decisions about the letters and their relationship with the surrounding space.
+
+**Develop the letters themselves as expressive forms.** Look for an original approach to the word's meaning, beyond placing an unchanged word beside an illustration.
+
+### <span class="step-label">Create two annotated sketches</span>
+
+Create **one planning page per composition**:
+
+| Page | Required contents |
 |---|---|
-| **Closure** | Remove parts of letters while retaining enough information for the viewer to complete them. |
-| **Common Region** | Group typographic elements through enclosed or shared areas. |
-| **Continuity** | Create visual paths that guide the viewer through letters or across the word. |
-| **Proximity** | Use spacing to create or separate relationships between typographic elements. |
-| **Multistability** | Create more than one possible visual interpretation. |
-| **Similarity** | Group elements through shared visual characteristics. |
+| **1 — Positive form** | The selected word, a brief explanation of the first interpretation, and an annotated sketch showing how positive letterforms interact with the background |
+| **2 — Negative form** | The same word, a brief explanation of a different interpretation, and an annotated sketch showing how surrounding forms and gaps construct or reveal the word |
 
----
+On each sketch, identify:
 
-#### Colour Theory
+1. **Which parts function as foreground and background**, and where they interact.
+2. **How you will modify the letterforms or construct them through space**.
+3. **How those decisions communicate the intended interpretation**.
 
-Colour theory examines how colours relate to one another and how they influence visual perception. Consider how **hue, saturation, value, contrast, harmony, and proportion** can support hierarchy, emphasis, mood, and meaning within the composition.
+Sketch by hand or digitally. Use simple shapes, labels, and arrows; polished drawings are not required.
 
-![Colour Theory](imgs/colour-theory.png)
+Combine the pages into **one two-page PDF**:
 
-  </div>
-</details>
+**`Lastname-Firstname-CompTech5-Planning.pdf`**
 
-<!-- 
-/////////////////
-SECTION 2
-/////////////////
--->
-
-<details class="tutorial-section" id="complete-the-learning-test">
-  <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 2: Complete the Learning Test</span>
-    <span class="section-description">
-      Follow the expressive typography tutorial exactly and submit the completed recreation before beginning the original compositions.
-    </span>
-  </summary>
-
-<div class="section-content" markdown="1">
-
-#### Follow the tutorial
-
-<div class="video-wrapper">
-  <iframe
-    src="https://www.youtube.com/embed/3wk9KfgIj7I?si=6lZyZLtmrfT6CMzE"
-    title="Expressive typography tutorial"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-
-[Open the “Expressive typography tutorial” tutorial directly](https://www.youtube.com/embed/3wk9KfgIj7I?si=6lZyZLtmrfT6CMzE)
-</div>
-
-> **Required Learning Test:** Follow the tutorial **step by step and as demonstrated**. This activity tests your ability to reproduce the demonstrated techniques before applying them independently.
-
-The Learning Test is a recreation exercise. Do not redesign the tutorial outcome or substitute your own word at this stage. You may, however, use your own images for the exercise. 
-
-> Make sure all images are embedded in the Illustrator file before exporting.
-
-#### Submit the Learning Test
-
-Export the completed tutorial exercise as:
-
-- **Format:** PDF
-- **Filename:** `Lastname-Firstname-CompTech4-LearningTest.pdf`
-
-**Learning Test check**
-
-- [ ] **The complete tutorial was followed.** All required steps and demonstrated typographic treatments are present.
-- [ ] **The letterforms were manipulated as demonstrated.** The exercise shows the techniques introduced in the tutorial rather than an unrelated redesign.
-- [ ] **The PDF displays correctly.** Open the exported PDF and confirm that no elements are missing (such as images not embedded) or incorrectly cropped.
-- [ ] **The filename is correct.** The file is saved as Lastname-Firstname-CompTech4-LearningTest.pdf .
+Ask the instructor for feedback before developing the final artwork. Submit the planning PDF with your finished compositions by the assignment deadline.
 
 </div>
 </details>
 
-<!-- 
-/////////////////
-SECTION 3
-/////////////////
--->
-
-<details class="tutorial-section" id="select-the-words-and-sketch-the-four-compositions">
+<!-- STAGE 3: VECTOR CONSTRUCTION, FOREGROUND–BACKGROUND EXPLORATION, AND EXPORT -->
+<details class="tutorial-section" id="create-and-refine-the-typographic-compositions">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 3: Select the word and sketch your compositions.</span>
-    <span class="section-description">
-      Choose a word, assign previous composition principles, and plan one positive and one negative version of each word.
-    </span>
+    <span class="section-title" role="heading" aria-level="2">Stage 3: Create, refine, and save</span>
+    <span class="section-description">Build two distinct vector compositions, refine their foreground–background relationships, and save editable PDFs.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
-#### Select one word
+### <span class="step-label">Set up the Illustrator document</span>
 
-Choose **a word** that can be explored visually through typography. Select something with enough conceptual possibilities to support substantial manipulation of their letterforms. Consider:
+Create **one Illustrator file with two artboards**:
 
-- Action
-- Movement
-- Emotion
-- Physical qualities
-- Spatial relationships
-- Transformation
-- Rhythm
-- Weight
-- Tension
-- Expansion or compression
-- Sound
-- Speed
-- Direction
+- **Artboard 1:** Composition 1 — Positive form.
+- **Artboard 2:** Composition 2 — Negative form.
 
-> Avoid choosing a word only because it is easy to illustrate literally. Select a word that allows for creative experimentation, conceptual development, and original typographic solutions. Creativity and originality will be part of the grade.
+![Illustrator poster document setup reference](imgs/poster.png)
 
-Identify:
-
-1. Its meaning.
-2. The visual characteristics associated with that meaning.
-3. One **Wong principle**.
-4. One **Gestalt principle**.
-5. The **colour approach**, including the intended palette, contrast, mood, and relationship between positive and negative space.
-
-#### Create two planning sketches
-
-Create:
-
-1. **Word 1 — Positive**
-2. **Word 1 — Negative**
-
-> The sketches may be created by hand or digitally. They do not need to be polished, but the typographic structure and written annotations must be clear.
-
-Save the completed sketch document as:
-
-- **Format:** PDF
-- **Filename:** `Lastname-Firstname-CompTech4-Sketches.pdf`
-
-Ask the instructor for feedback before beginning the final digital compositions.
-
-</div>
-</details>
-
-<!-- 
-/////////////////
-SECTION 4
-/////////////////
--->
-
-<details class="tutorial-section" id="create-the-four-typographic-compositions">
-  <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 4: Create the two typographic compositions</span>
-    <span class="section-description">
-      Create one positive and one negative composition while applying the assigned Wong principle, Gestalt principle, and colour approach.
-    </span>
-  </summary>
-
-<div class="section-content" markdown="1">
-
-##### Document setup
-  
-Create **one Illustrator file** that contains both versions using **two artboards**:
-
-- Artboard 1 — Positive version
-- Artboard 2 — Negative version
-
-![Poster document setup reference](imgs/poster.png)
-
-> Alternatively, **you may create the document in a horizontal / landscape format** instead of vertical, depending on the structure and direction established in your sketches.
-
-| Setting | Requirement |
+| Setting | Required value |
 |---|---|
 | Units | Inches |
-| Artboard size | 11 × 17 in (vertical) or 17 × 11 in (horizontal) |
-| Artboards | 2 per word |
-| Bleed | 0.3 in on all sides |
-| Colour mode | RGB |
-| Raster effects | High, 300 PPI |
-| Guides | Inner rectangular border 0.5 in from the edges |
-| Layers | Guides, Composition, Background |
+| Artboard size | **11 × 17 in**, portrait, or **17 × 11 in**, landscape |
+| Artboards | **2** |
+| Bleed | **0.3 in** on all sides |
+| Colour mode | **RGB** |
+| Raster effects | **High, 300 PPI** |
+| Guides | Inner rectangular guides **0.5 in from the artboard edges** |
+| Working filename | `Lastname-Firstname-CompTech5.ai` |
 
-**File Name**
-- `Lastname-Firstname-CompTech4-1.ai`
+Create these layers from top to bottom:
 
-##### Required layers
+| Layer | Contents |
+|---|---|
+| **Guides** | Margin, alignment, and construction guides |
+| **Composition** | Vector letterforms, typographic fragments, and foreground forms |
+| **Background** | Background colour and vector shapes that interact with the typography |
 
-**1. Guides**
+Convert construction lines into guides. Keep the layers separate and clearly organized.
 
-- 0.5 in inner margin guides
-- Any additional alignment or construction guides
+### <span class="step-label">Review previous tutorials</span>
 
-> All construction grids or lines that are not intentionally part of the design must be converted into guides.
+Review the tutorials from **Composition Techniques I–III** before constructing your artwork:
 
-**2. Composition**
+- [Composition Techniques I — Part 1](Comp-Tech-1-Part1.md){:target="_blank" rel="noopener noreferrer"}
+- [Composition Techniques I — Part 2](Comp-Tech-1-Part2.md){:target="_blank" rel="noopener noreferrer"}
+- [Composition Techniques II](Comp-Tech-2.md){:target="_blank" rel="noopener noreferrer"}
+- [Composition Techniques III](Comp-Tech-3.md){:target="_blank" rel="noopener noreferrer"}
 
-- Letterforms
-- Vector shapes
-- Typographic fragments
-- Graphic elements that form part of the composition
+Revisit **anchor-point editing, curves, Pathfinder, shape construction, transformations, repetition, and masking**. You may also draw on previously studied **composition principles and colour relationships** to support meaning, contrast, hierarchy, and the interaction between foreground and background.
 
-**3. Background**
+### <span class="step-label">Construct original vector typography</span>
 
-- Background colour
-- Background shapes
-- Background images or textures, when applicable
+Choose a typeface suited to each interpretation, then develop the letters into original visual material.
 
-> If raster images or textures are used, **embed them in Illustrator before exporting**.
+1. Keep a hidden copy of the original editable text in your working file.
+2. Select the text and use **Type → Create Outlines** to convert it into editable vector shapes.
+3. Modify paths, anchor points, contours, counters, proportions, spacing, or individual letter parts. Use tools such as **Direct Selection, the Pen Tool, Pathfinder, and Shape Builder** as needed.
+4. Adjust the surrounding vector shapes and spaces alongside the letters. Refine their relationship as one complete composition.
 
-##### Manually modify the letterforms
+**Build both final compositions from vector letterforms, shapes, and paths.** Photographs and raster textures are not part of the two original artworks. The tutorial exercise is separate and may include images used in the demonstration.
 
-Begin with a typeface appropriate to your concept, then transform the typography into original visual material.
+### <span class="step-label">Composition 1: Explore positive form</span>
 
-The final design should not depend only on an unchanged font. Use Illustrator tools to **manipulate**:
+Use the word's letterforms as **active foreground figures**. Develop your first interpretation through their shape, weight, position, direction, or arrangement.
 
-|               |                  |                    |
-| ------------- | ---------------- | ------------------ |
-| Anchor points | Paths            | Individual letters |
-| Counters      | Strokes          | Shapes             |
-| Scale         | Width and height | Rotation           |
-| Position      | Spacing          | Cropping           |
-| Fragmentation | Repetition       |                    |
+Make the background participate: it may create tension around the letters, interrupt them, share their contours, or change how they appear grouped or separated. Refine both the letters and the spaces around and within them.
 
-> The modifications should reinforce the **meaning of the word**.
+### <span class="step-label">Composition 2: Explore negative form</span>
 
-###### Word 1
+Develop a **different interpretation of the same word** by constructing its letterforms through **gaps, cut-outs, counters, or spaces between surrounding vector forms**.
 
-Create one **positive** and one **negative** version using the same:
+Make the surrounding shapes actively define the word. Explore where the word emerges, where foreground and background meet, and how their relationship affects the reading of the composition.
 
-- **Wong principle**
-- **Gestalt principle**
-- **Colour approach**
-- Concept and typographic system
+**Develop a new layout and typographic structure for this work.** A colour inversion of Composition 1 does not fulfil the negative-form requirement.
 
-**Positive version**
+### <span class="step-label">Review both compositions</span>
 
-Use the word primarily as the visible **figure**. Apply manual letterform manipulation, intentional hierarchy, composition, and colour to support the word’s meaning and visual emphasis.
+- [ ] **Two distinct interpretations:** Each work proposes a different visual application of the selected word.
+- [ ] **Expressive typography:** Letterform modifications or constructions communicate the word's meaning, and the word remains recognizable.
+- [ ] **Active foreground and background:** Both works use the relationship between letters, surrounding forms, and space as part of the idea.
+- [ ] **Positive and negative form:** Composition 1 uses positive letterforms; Composition 2 reveals the word through negative space.
+- [ ] **Editable vector construction:** Paths, layers, guides, and document settings are complete and organized.
 
-**Negative version**
+Make corrections before saving the final PDFs.
 
-Redesign the same word through **negative space** and figure–ground relationships using cut-outs, counters, surrounding shapes, incomplete forms, or removed areas.
+### <span class="step-label">Save one editable PDF per composition</span>
 
-> The negative version must be **redesigned**, not created by simply reversing or inverting the positive version.
+Save your Illustrator working file, then use **File → Save As → Adobe PDF** to create **two separate PDFs**. Choose the relevant artboard using **Range**:
 
-##### Across both compositions
+| Artboard | Required filename |
+|---|---|
+| **1 — Positive form** | `Lastname-Firstname-CompTech5-1.pdf` |
+| **2 — Negative form** | `Lastname-Firstname-CompTech5-2.pdf` |
 
-Consider:
+Enable **Preserve Illustrator Editing Capabilities** for both PDFs. Outlined letterforms must remain editable as vector paths.
 
-- **Meaning:** Does the visual treatment reinforce the word?
-- **Creativity:** Does the composition present an original and imaginative typographic solution rather than a literal or predictable treatment?
-- **Legibility vs. expression:** Can the viewer still recognize the word?
-- **Wong principle:** Is the selected principle clearly visible?
-- **Gestalt principle:** Does the principle influence how the word is perceived?
-- **Colour:** Does the colour approach support meaning, mood, hierarchy, emphasis, and the positive–negative relationship?
-- **Visual direction:** Does the composition guide the viewer's eye?
-- **Consistency:** Do the positive and negative versions clearly belong to the same word system?
+Open each saved PDF in a **PDF viewer** to check its appearance and page selection. Then reopen it in **Illustrator** to confirm that the vector objects, layers, and guides are preserved. Check that construction guides do not appear as visible artwork.
 
-##### Export
-
-Export **one PDF**.
-
-Save as:
-
-- `Lastname-Firstname-CompTech4-1.pdf`
-- `Lastname-Firstname-CompTech4-2.pdf`
-
-When saving the PDFs, enable **Preserve Illustrator Editing Capabilities**. If you used/imported images, don't forget to embed them. 
-
-##### Final file check
-
-Open each submitted PDF twice:
-
-**Final PDF checklist**
-
-- [ ] **Check the concept and meaning.** Confirm that the typographic treatment clearly supports the meaning of the selected word and demonstrates an original visual approach.
-- [ ] **Check the positive and negative versions.** Confirm that both versions belong to the same conceptual system but use clearly different figure–ground solutions.
-- [ ] **Check the design principles.** Confirm that the selected Wong principle, Gestalt principle, colour approach, and manual letterform manipulation are clearly visible in both versions.
-- [ ] **Check the PDF in a PDF viewer.** Confirm that both pages display correctly and no unintended guides or construction elements appear.
-- [ ] **Check the PDF in Adobe Illustrator.** Confirm that the file opens correctly and remains editable.
-- [ ] **Check editability.** Confirm that the vector objects remain editable and that the PDF has not been flattened.
-- [ ] **Check the layers, guides, and margins.** Confirm that the Guides, Composition, and Background layers remain separate and contain the correct material, and that the required margin guides remain available in Illustrator.
-- [ ] **Check embedded images.** Confirm that any raster images or textures used in the compositions are embedded and do not rely on linked files.
-- [ ] **Check the filenames.** Confirm that both PDFs follow the required naming structure exactly.
-
-  </div>
+</div>
 </details>
-
 
 ---
 
-## Submission files
+## <span class="step-label">Submission files</span>
+
+Submit the **Learning Test PDF before the end of class** for the participation and engagement point. Submit the **planning PDF and both original compositions by the assignment deadline**.
 
 | Item | Required filename |
 |---|---|
-| Learning Test PDF | `Lastname-Firstname-CompTech4-LearningTest.pdf` |
-| Two planning sketches | `Lastname-Firstname-CompTech4-Sketches.pdf` |
-| Word 1 — Positive + Negative | `Lastname-Firstname-CompTech4-1.pdf` |
+| Completed in-class tutorial exercise, saved as an editable PDF | `Lastname-Firstname-CompTech5-LearningTest.pdf` |
+| Two annotated planning pages in one PDF | `Lastname-Firstname-CompTech5-Planning.pdf` |
+| Composition 1 — Positive form, saved as an editable PDF | `Lastname-Firstname-CompTech5-1.pdf` |
+| Composition 2 — Negative form, saved as an editable PDF | `Lastname-Firstname-CompTech5-2.pdf` |
 
-Files that cannot be opened, identified, or accessed may need to be resubmitted and may be considered late. Missing files, unchanged letterforms, simple colour inversion instead of a redesigned negative composition, missing principles, unembedded images, flattened PDFs, or incomplete document setup will affect the grade.
+Keep your **Illustrator working file** available upon request.
+
+If the files are too large for Avenue to Learn, submit them together as **`Lastname-Firstname-CompTech5.zip`**, keeping the required filenames inside.
+
+> Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing files, unchanged letterforms, weak connections between form and meaning, limited foreground–background exploration, simple colour inversion, raster-based final artwork, flattened PDFs, or incomplete document setup will affect the grade.
 
 ---
 
