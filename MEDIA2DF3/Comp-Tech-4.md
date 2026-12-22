@@ -228,9 +228,9 @@ Keep images on **separate, clearly named layers**. Preserve your source images w
   allowfullscreen>
 </iframe>
 
-![Illustrator technique examples from Tamaken Design](imgs/Tamaken.png)
+![Illustrator technique examples from Tamaken Design](imgs/Tamaken2.png)
 
-For optional graphic elements, explore the image and video tutorials by [Tamaken Design](https://www.instagram.com/tamaken_design/){:target="_blank" rel="noopener noreferrer"}. These **Illustrator examples** can help you develop shapes, patterns, gradients, and transformations to incorporate into your Photoshop compositions.
+For additional Photoshop techniques, explore the image and video tutorials by [Tamaken Design](https://www.instagram.com/tamaken_design/){:target="_blank" rel="noopener noreferrer"}. These examples demonstrate **halftone patterns, grain, Gradient Maps, colour adjustments, and combinations of image effects**. Experiment with treatments that support your **concept**, develop texture and contrast, and connect the images within your photomontages.
 
 ---
 
@@ -257,10 +257,6 @@ Create a photomontage in which images merge into a hybrid subject or scene. Resp
 4. Control which areas merge and which remain distinct. Use the transitions, image content, and contrast to express your concept while keeping the original photograph identifiable.
 
 Experiment with the layer order and blending settings, then refine the combination that communicates your idea most clearly.
-
-
-</div>
-</details>
 
 ---
 
