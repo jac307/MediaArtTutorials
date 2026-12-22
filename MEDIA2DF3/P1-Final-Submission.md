@@ -4,10 +4,6 @@
 
 # P1 — Production, Assembly, and Final Submission
 
-*Group project — three students per group*
-
-**Read these instructions now** so your group can plan the production schedule. Allow time for laser cutting, sanding, painting, drying, assembly, and photography, and obtain the required approvals before proceeding.
-
 The final submission has **two components**:
 
 1. **The completed sculpture**, presented in the Class Exhibition.
@@ -15,19 +11,17 @@ The final submission has **two components**:
 
 Your grade will consider the connection between form and concept, the application of Composition Techniques I and II, **visible colour gradation**, colour proportioning, craftsmanship, assembly, exhibition presentation, and documentation quality.
 
-Check **Avenue to Learn** for production deadlines, the photo-documentation activity, and Class Exhibition instructions.
+> Check **Avenue to Learn** for production deadlines, the photo-documentation activity, and Class Exhibition instructions.
 
-## Accessibility and participation
+## Participation
 
 - Divide production, painting, assembly, photography, documentation, installation, and exhibition responsibilities across the group. Record each student's contributions.
 - You may use prepared notes, written or digital supporting material, assistive technology, or another agreed communication method when discussing the work.
-- If a required process creates an access barrier, contact the instructor early to arrange an equivalent role or method.
-- Keep exhibition travel paths clear and make sure the sculpture and display are stable and safe.
-- Use readable type, clear headings, strong contrast, and selectable text in the final PDF wherever possible.
 
 ---
 
 <!-- PART 1: PRODUCTION, PAINTING, ASSEMBLY, PHOTOGRAPHY, AND EXHIBITION -->
+
 <details class="tutorial-section" id="produce-and-present-the-sculpture">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Part 1: Produce and present the sculpture</span>
@@ -36,7 +30,7 @@ Check **Avenue to Learn** for production deadlines, the photo-documentation acti
 
 <div class="section-content" markdown="1">
 
-### <span class="step-label">Obtain approval and arrange laser cutting</span>
+### <span class="step-label">1. Obtain approval and arrange laser cutting</span>
 
 ![Laser-cutting process from a previous project](imgs/LaserCut.JPG)
 
@@ -47,7 +41,7 @@ Check **Avenue to Learn** for production deadlines, the photo-documentation acti
 
 The base and all components must come from **one shared 24 × 12 in birchwood sheet**. Keep the cut pieces organized so they can be identified and assembled in the planned order.
 
-### <span class="step-label">Prepare the wooden surfaces</span>
+### <span class="step-label">2. Prepare the wooden surfaces</span>
 
 After laser cutting:
 
@@ -56,20 +50,20 @@ After laser cutting:
 3. Clean dust from the surfaces.
 4. Keep the engraved areas clearly visible.
 
-### <span class="step-label">Confirm palette approval</span>
+### <span class="step-label">3. Confirm palette approval</span>
 
 **Wait for approval of the tested colour palette before mixing the full paint quantities or applying the final colours.**
 
 If changes are requested, adjust the mixtures, revise the physical worksheet, and photograph it again under even, neutral lighting. Submit the updated version as instructed and wait for confirmation.
 
-### <span class="step-label">Prepare the paint and white base coat</span>
+### <span class="step-label">4. Prepare the paint and white base coat</span>
 
 - Recreate the approved colours using your **physical palette and mixing notes**.
 - Mix enough paint for **2–3 thin coats**, plus details and touch-ups.
 - Store mixtures in resealable containers, labelled with their colour or gradation-stage number.
 - Apply a consistent **white base coat** to the areas that will be painted, then let it dry completely.
 
-### <span class="step-label">Apply the required colour gradation</span>
+### <span class="step-label">5. Apply the required colour gradation</span>
 
 Paint the selected sequence of planes using the **approved mixtures in their planned order**. Lay the pieces out in sequence to check that the colour changes gradually and remains clearly visible.
 
@@ -77,7 +71,7 @@ Paint the selected sequence of planes using the **approved mixtures in their pla
 
 > **The finished sculpture must include a visible colour gradation.** Changes in the size or height of the planes do not replace the required progression in colour.
 
-### <span class="step-label">Refine the paint application</span>
+### <span class="step-label">5. Refine the paint application</span>
 
 - Apply **2–3 thin, even coats**, allowing each coat to dry fully.
 - Keep brush strokes smooth and coverage consistent.
@@ -88,7 +82,7 @@ Paint the selected sequence of planes using the **approved mixtures in their pla
 
 Discuss changes to the approved colour plan with the professor before applying them. Uneven coverage, unfinished surfaces, and unintended colour changes will affect the assessment of craftsmanship and colour execution.
 
-### <span class="step-label">Assemble the sculpture</span>
+### <span class="step-label">6. Assemble the sculpture</span>
 
 **Complete the painting and let all components dry before final assembly.**
 
@@ -99,7 +93,9 @@ Discuss changes to the approved colour plan with the professor before applying t
 
 The completed work should communicate the structural and compositional decisions developed during Parts 1 and 2.
 
-### <span class="step-label">Professionally document the completed sculpture</span>
+---
+
+### <span class="step-label">7. Professionally document the completed sculpture</span>
 
 The professor will organize a **photo-documentation session for the completed sculptures**. **Check Avenue to Learn for the date, time, location, equipment arrangements, preparation requirements, and specific instructions for this activity.**
 
@@ -125,7 +121,9 @@ Resources:
 - [Available photography equipment](Equipment.md){:target="_blank" rel="noopener noreferrer"}
 - [Introduction to DSLR camera parts and settings](DSLR-Camera.md){:target="_blank" rel="noopener noreferrer"}
 
-### <span class="step-label">Present the work in the Class Exhibition</span>
+---
+
+### <span class="step-label">8. Present the work in the Class Exhibition</span>
 
 Bring the **fully completed sculpture** to the Class Exhibition, following the arrangements posted on **Avenue to Learn**.
 
@@ -145,6 +143,7 @@ Take **3–4 photographs in the exhibition context** for the final document. Inc
 
 </div>
 </details>
+
 
 <!-- PART 2: FINAL INDESIGN DOCUMENT AND ONLINE SUBMISSION -->
 <details class="tutorial-section" id="complete-and-submit-the-final-project-documentation">
@@ -220,7 +219,7 @@ Keep the **InDesign working file and original photographs** available upon reque
 
 ## Final submission
 
-### In person — Class Exhibition
+### In person — Photo Documentation Session
 
 Bring the **fully painted, assembled, dry, and stable sculpture**, ready for exhibition. Follow the dates and arrangements posted on **Avenue to Learn**.
 
