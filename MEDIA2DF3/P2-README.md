@@ -2,9 +2,9 @@
 
 ---
 
-# Project 2 – Morphologies
+# Project 2 — Morphologies
 
-*In Pairs with Individual Work*
+*Collaborative planning in pairs, with individual artwork*
 
 <figure style="width: 100%; margin: auto;">
   <img src="imgs/25.jpg" style="width: 100%; height: auto;" alt="Examples of animal morphology compositions created by previous Project 2 students">
@@ -17,60 +17,80 @@
 
 ## Overview
 
-In this project, students will work in **pairs** to develop a series of **four digital compositions exploring different visual interpretations of an assigned animal**.
+Work in **pairs** to develop **four original digital compositions** exploring different visual interpretations of **one assigned animal**.
 
-> **The assigned animal will be announced in class. Animal selection will take place through a randomized draw.**
+> **Your pair will receive its assigned animal through a randomized draw in class.**
 
-Each student will create **two individual compositions**:
+Each student creates **two compositions**. Agree on the following division of work:
 
-1. **One abstract interpretation**
-2. **One realistic or figurative interpretation**
+| Student | Individual compositions |
+|---|---|
+| **One student** | **One realistic interpretation + one abstract interpretation** |
+| **The other student** | **One figurative interpretation + one abstract interpretation** |
 
-Working from research and sketching through digital production and final print preparation, students will explore how the same subject can be transformed through different approaches to **form, composition, colour, image-making, visual hierarchy, and representation**.
+Together, select **one photographic reference of the animal**, with a source credit and link. The **four original compositions plus this reference photograph form the five-image series**.
 
-> This project combines **collaborative planning with individual execution**. Both students are responsible for ensuring that the four compositions function together as a visually cohesive series. Follow all document setup, production, submission, and exhibition requirements outlined in each section.
+The two abstract compositions must develop **different visual approaches** to the animal. Coordinate form, colour relationships, composition, and presentation so the artworks function as a cohesive series while each interpretation remains distinct.
+
+> This project combines **collaborative planning with individual execution**. Both students are responsible for the shared series, and each is responsible for their own two compositions.
 
 ## Goal
 
-Create a cohesive five-image series that combines four individual interpretations of an assigned animal with one photographic reference. Develop the work through research, sketching, digital production, revision, printing, exhibition, and documentation.
+Explore how the same animal can be transformed through different approaches to **form, composition, colour, image-making, visual hierarchy, and representation**. Develop the work through research, sketching, digital production, revision, printing, exhibition, and documentation.
 
 ---
 
 ## Software
 
-- **Adobe InDesign** — planning and project documentation
-- **Adobe Illustrator** — vector-based composition and illustration
-- **Adobe Photoshop** — raster-based composition, image manipulation, collage, texture, and digital painting
+- **Adobe InDesign** — planning and project documentation.
+- **Adobe Illustrator** — vector-based composition and illustration.
+- **Adobe Photoshop** — raster-based composition, image manipulation, collage, texture, and digital painting.
 
-> You may use **Illustrator, Photoshop, or a combination of both** to create the final compositions. Choose the software according to the visual approach and techniques required by your design.
+Use **Illustrator, Photoshop, or a combination of both**, according to the visual approach and techniques required by your designs.
 
-#### Vector Construction and Image Trace
+### Original construction and editable files
 
-Students must construct their compositions using the vector drawing tools introduced in class, including shapes, paths, the Pen Tool, and Pathfinder operations.
+- **For Illustrator work**, construct the artwork using the drawing tools introduced in class, including shapes, paths, the Pen Tool, and Pathfinder.
+- **For Photoshop work**, keep image layers, masks, adjustments, and painting layers organized and editable.
 
-**Image Trace or automated tracing techniques to generate compositions is strictly prohibited for this project.** 
+**Image Trace and other automated tracing methods are prohibited for this project.**
 
-All students must maintain their editable Illustrator files and sketches and provide them upon request to demonstrate their construction process.
+Keep your **original sketches and editable working files**, including Illustrator objects and/or Photoshop layers, and provide them upon request to demonstrate your construction process. Credit any externally sourced visual materials.
 
 ---
 
-## Index
+## Required SOTA printing workflow
 
-- [Part 1 – In-Class Work I: Research, sketching, and first composition](P2-InClassWork-I.md)
-- [Part 2 – In-Class Work II: Second composition and print-layout planning](P2-InClassWork-II.md)
+Project 2 will be printed through the **School of the Arts (SOTA)**. Follow these steps:
+
+1. **Book a pre-printing meeting with SOTA staff** through the [SOTA studio booking system](https://bookings.cloud.microsoft/book/StudioArtIAs@mcmaster.ca/?ismsaljsauthenabled){:target="_blank" rel="noopener noreferrer"}. Indicate that the meeting is for **Project 2 print-file preparation**. Use this meeting to discuss the printing file and preparation requirements.
+2. **Prepare the print files** according to the project instructions and the guidance from SOTA staff.
+3. **Obtain the professor's approval of the final files.** Make any requested corrections before submitting them for printing.
+4. **Send the professor-approved files to SOTA by the deadline posted on Avenue to Learn**, following the submission instructions provided there. Allow time for the meeting, revisions, approval, and printing.
+
+> **Only work printed through this required SOTA workflow will be accepted for the Class Exhibition.** Complete the pre-printing meeting, obtain the professor's approval, and submit the approved files by the deadline.
+
+Check **Avenue to Learn** for specific booking, print-file submission, and deadline information.
+
+---
+
+## Project stages
+
+- [Part 1 — In-Class Work I: Research, sketching, and first composition](P2-InClassWork-I.md)
+- [Part 2 — In-Class Work II: Second composition and print-layout planning](P2-InClassWork-II.md)
 - [Final submission: Exhibition and documentation](P2-Final-Submission.md)
 
 ---
 
 ## Course materials charged through McMaster
 
-Estimated cost per student: **$10 CAD — charged through McMaster accounts**. This course materials charge supports both projects and includes:
+Estimated cost: **$10 CAD per student**, charged through McMaster accounts. This course materials charge supports **both projects** and includes:
 
-- High-quality paper and printing (Project 2)
-- Fine-grit sandpaper (Project 1)
-- Two Birchwood sheets (0.3 in thick, 24 × 12 in) per group (Project 1)
+- **High-quality paper and printing** for Project 2.
+- **Fine-grit sandpaper** for Project 1.
+- **One birchwood sheet per Project 1 group of three students**, **24 × 12 in and 0.3 in thick**.
 
-> Costs are estimates and may change. Check Avenue to Learn for the confirmed course materials charge.
+> Costs are estimates and may change. Check **Avenue to Learn** for the confirmed course materials charge.
 
 ---
 

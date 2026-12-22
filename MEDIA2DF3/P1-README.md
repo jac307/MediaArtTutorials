@@ -35,9 +35,9 @@ Group members may divide research, sketching, digital production, documentation,
 
 ## Project stages
 
-- [Part 1 — In-Class Work I: Brainstorm, sketch, and prepare laser-cut files](P1-InClassWork-I.md)
+<!-- - [Part 1 — In-Class Work I: Brainstorm, sketch, and prepare laser-cut files](P1-InClassWork-I.md)
 - [Part 2 — In-Class Work II: Plan colour and begin production](P1-InClassWork-II.md)
-- [Production, Assembly, and Final Submission](P1-Final-Submission.md)
+- [Production, Assembly, and Final Submission](P1-Final-Submission.md) -->
 
 ---
 

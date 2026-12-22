@@ -59,7 +59,9 @@ To access the booking system:
 
 ## Projects
 
-<!-- - [Project 1: Vector to Volume](P1-README.md)
+- [Project 1: Vector to Volume](P1-README.md)
+
+<!-- 
 - [Project 2: Morphologies](P2-README.md) -->
 
 ---
