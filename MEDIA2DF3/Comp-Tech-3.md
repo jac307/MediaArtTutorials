@@ -22,15 +22,23 @@ Apply **at least two Gestalt principles in each design**. You may reuse the same
 
 > The designs must work together as one visual identity. Adapt the style, typography, colours, and imagery to the purpose of each format.
 
+<!-- /////////// -->
+<!-- CONCEPTS FROM THE LECTURE -->
+<!-- /////////// -->
+
 <details class="tutorial-section" id="review-the-concepts">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Concepts from the lecture</span>
-    <span class="section-description">Reference examples of the ten visual styles and twelve Gestalt principles.</span>
+    <span class="section-description">Reference examples of the ten visual styles, twelve Gestalt principles, and Samara’s design rules as additional guidance.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
 Use these references and the lecture slides while planning and reviewing your work.
+
+<!-- /////////// -->
+<!-- VISUAL STYLES -->
+<!-- /////////// -->
 
 <details class="tutorial-section" id="review-the-visual-styles">
   <summary>
@@ -42,6 +50,7 @@ Use these references and the lecture slides while planning and reviewing your wo
 
 The options include historical movements and contemporary visual aesthetics. Use the descriptions as starting points, then identify characteristics supported by your chosen reference images.
 
+<!-- VISUAL STYLE LAYOUT: two columns on wider screens; one column on smaller screens -->
 <style>
 #review-the-visual-styles .style-review-grid {
   display: grid;
@@ -84,6 +93,7 @@ The options include historical movements and contemporary visual aesthetics. Use
 
 <div class="style-review-list style-review-grid">
 
+<!-- STYLE 01: Art Nouveau -->
 <article class="style-review-row">
   <div class="style-review-video">
     <video controls preload="metadata" aria-label="Art Nouveau visual style examples">
@@ -101,6 +111,7 @@ The options include historical movements and contemporary visual aesthetics. Use
   </div>
 </article>
 
+<!-- STYLE 02: DORFic -->
 <article class="style-review-row">
   <div class="style-review-video">
     <video controls preload="metadata" aria-label="DORFic visual style examples">
@@ -118,6 +129,7 @@ The options include historical movements and contemporary visual aesthetics. Use
   </div>
 </article>
 
+<!-- STYLE 03: Utopian Scholastic -->
 <article class="style-review-row">
   <div class="style-review-video">
     <video controls preload="metadata" aria-label="Utopian Scholastic visual style examples">
@@ -135,6 +147,7 @@ The options include historical movements and contemporary visual aesthetics. Use
   </div>
 </article>
 
+<!-- STYLE 04: Memphis Design -->
 <article class="style-review-row">
   <div class="style-review-video">
     <video controls preload="metadata" aria-label="Memphis Design visual style examples">
@@ -152,6 +165,7 @@ The options include historical movements and contemporary visual aesthetics. Use
   </div>
 </article>
 
+<!-- STYLE 05: Olderbrothercore -->
 <article class="style-review-row">
   <div class="style-review-video">
     <video controls preload="metadata" aria-label="Olderbrothercore visual style examples">
@@ -169,6 +183,7 @@ The options include historical movements and contemporary visual aesthetics. Use
   </div>
 </article>
 
+<!-- STYLE 06: Atomic Age -->
 <article class="style-review-row">
   <div class="style-review-video">
     <video controls preload="metadata" aria-label="Atomic Age visual style examples">
@@ -186,6 +201,7 @@ The options include historical movements and contemporary visual aesthetics. Use
   </div>
 </article>
 
+<!-- STYLE 07: Wacky PoMo -->
 <article class="style-review-row">
   <div class="style-review-video">
     <video controls preload="metadata" aria-label="Wacky PoMo visual style examples">
@@ -203,6 +219,7 @@ The options include historical movements and contemporary visual aesthetics. Use
   </div>
 </article>
 
+<!-- STYLE 08: Whimsigothic -->
 <article class="style-review-row">
   <div class="style-review-video">
     <video controls preload="metadata" aria-label="Whimsigothic visual style examples">
@@ -220,6 +237,7 @@ The options include historical movements and contemporary visual aesthetics. Use
   </div>
 </article>
 
+<!-- STYLE 09: Synthwave -->
 <article class="style-review-row">
   <div class="style-review-video">
     <video controls preload="metadata" aria-label="Synthwave visual style examples">
@@ -237,6 +255,7 @@ The options include historical movements and contemporary visual aesthetics. Use
   </div>
 </article>
 
+<!-- STYLE 10: Solarpunk -->
 <article class="style-review-row">
   <div class="style-review-video">
     <video controls preload="metadata" aria-label="Solarpunk visual style examples">
@@ -261,6 +280,10 @@ The options include historical movements and contemporary visual aesthetics. Use
 </div>
 </details>
 
+<!-- /////////// -->
+<!-- GESTALT PRINCIPLES -->
+<!-- /////////// -->
+
 <details class="tutorial-section" id="review-the-gestalt-principles">
   <summary>
     <span class="section-title" role="heading" aria-level="3">Gestalt principles</span>
@@ -273,6 +296,7 @@ Select principles that you can demonstrate clearly in your finished static desig
 
 <div class="gestalt-principles-grid">
 
+<!-- GESTALT PRINCIPLE 01: Emergence -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w7-emergence.jpg" alt="Separate black shapes forming the recognizable image of a Dalmatian to demonstrate emergence" loading="lazy">
   <figcaption>
@@ -281,6 +305,7 @@ Select principles that you can demonstrate clearly in your finished static desig
   </figcaption>
 </figure>
 
+<!-- GESTALT PRINCIPLE 02: Closure -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w7-closure.jpg" alt="Incomplete outlines of a square, circle, and triangle demonstrating closure" loading="lazy">
   <figcaption>
@@ -289,6 +314,7 @@ Select principles that you can demonstrate clearly in your finished static desig
   </figcaption>
 </figure>
 
+<!-- GESTALT PRINCIPLE 03: Common Region -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w8-common-region.jpg" alt="A group of grey squares enclosed within a light rectangular area to demonstrate common region" loading="lazy">
   <figcaption>
@@ -297,6 +323,7 @@ Select principles that you can demonstrate clearly in your finished static desig
   </figcaption>
 </figure>
 
+<!-- GESTALT PRINCIPLE 04: Continuity -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w7-continuity.jpg" alt="Crossing curved lines and a directional path demonstrating continuity" loading="lazy">
   <figcaption>
@@ -305,6 +332,7 @@ Select principles that you can demonstrate clearly in your finished static desig
   </figcaption>
 </figure>
 
+<!-- GESTALT PRINCIPLE 05: Proximity -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w7-proximity.jpg" alt="Grey squares arranged at different distances to demonstrate proximity" loading="lazy">
   <figcaption>
@@ -313,6 +341,7 @@ Select principles that you can demonstrate clearly in your finished static desig
   </figcaption>
 </figure>
 
+<!-- GESTALT PRINCIPLE 06: Multistability -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w8-multistability.jpg" alt="Necker cube that can be perceived from more than one spatial orientation to demonstrate multistability" loading="lazy">
   <figcaption>
@@ -321,6 +350,7 @@ Select principles that you can demonstrate clearly in your finished static desig
   </figcaption>
 </figure>
 
+<!-- GESTALT PRINCIPLE 07: Figure/Ground -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w7-figure-ground.jpg" alt="Rubin vase that can be perceived as either a vase or two facing profiles to demonstrate figure and ground" loading="lazy">
   <figcaption>
@@ -329,6 +359,7 @@ Select principles that you can demonstrate clearly in your finished static desig
   </figcaption>
 </figure>
 
+<!-- GESTALT PRINCIPLE 08: Invariance -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w8-invariance.jpg" alt="The same object shown from different angles, sizes, and visual treatments to demonstrate invariance" loading="lazy">
   <figcaption>
@@ -337,6 +368,7 @@ Select principles that you can demonstrate clearly in your finished static desig
   </figcaption>
 </figure>
 
+<!-- GESTALT PRINCIPLE 09: Prägnanz -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w8-pragnanz.jpg" alt="Overlapping circles perceived as a simple and organized arrangement to demonstrate Prägnanz" loading="lazy">
   <figcaption>
@@ -345,6 +377,7 @@ Select principles that you can demonstrate clearly in your finished static desig
   </figcaption>
 </figure>
 
+<!-- GESTALT PRINCIPLE 10: Similarity -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w7-similarity.jpg" alt="Rows of grey and blue squares demonstrating grouping through colour similarity" loading="lazy">
   <figcaption>
@@ -353,6 +386,7 @@ Select principles that you can demonstrate clearly in your finished static desig
   </figcaption>
 </figure>
 
+<!-- GESTALT PRINCIPLE 11: Symmetry and Order -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w8-symmetry-order.jpg" alt="Mirrored brackets and braces demonstrating symmetry and visual order" loading="lazy">
   <figcaption>
@@ -361,6 +395,7 @@ Select principles that you can demonstrate clearly in your finished static desig
   </figcaption>
 </figure>
 
+<!-- GESTALT PRINCIPLE 12: Common Fate -->
 <figure class="gestalt-principle-card">
   <img src="imgs/gestalt-w8-common-fate.jpg" alt="Groups of arrows pointing in the same and different directions to demonstrate common fate" loading="lazy">
   <figcaption>
@@ -372,6 +407,13 @@ Select principles that you can demonstrate clearly in your finished static desig
 </div>
 
 Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org/literature/topics/gestalt-principles){:target="_blank" rel="noopener noreferrer"}.
+
+</div>
+</details>
+
+<!-- /////////// -->
+<!-- SAMARA DESIGN RULES -->
+<!-- /////////// -->
 
 <details class="tutorial-section" id="review-samara-design-rules">
   <summary>
@@ -385,7 +427,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
 
 <div class="samara-rules-grid">
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 01: Have a concept -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-01.png" alt="Timothy Samara rule 1: Have a concept" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">1. Have a concept</h3>
@@ -393,7 +436,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 02: Communicate—don’t decorate -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-02.png" alt="Timothy Samara rule 2: Communicate, do not decorate" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">2. Communicate—don’t decorate</h3>
@@ -401,7 +445,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 03: Speak with one visual voice -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-03.png" alt="Timothy Samara rule 3: Speak with one visual voice" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">3. Speak with one visual voice</h3>
@@ -409,7 +454,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 04: Use two typefaces—maximum -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-04.png" alt="Timothy Samara rule 4: Use two typefaces maximum" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">4. Use two typefaces—maximum</h3>
@@ -417,7 +463,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 05: Show one thing first -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-05.png" alt="Timothy Samara rule 5: Show one thing first" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">5. Show one thing first</h3>
@@ -425,7 +472,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 06: Pick colours for a purpose -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-06.png" alt="Timothy Samara rule 6: Pick colours for a purpose" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">6. Pick colours for a purpose</h3>
@@ -433,7 +481,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 07: If you can do it with less, then do it -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-07.png" alt="Timothy Samara rule 7: If you can do it with less, then do it" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">7. If you can do it with less, then do it</h3>
@@ -441,7 +490,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 08: Negative space is magical—create it, don’t just fill it up -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-08.png" alt="Timothy Samara rule 8: Negative space is magical" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">8. Negative space is magical—create it, don’t just fill it up</h3>
@@ -449,7 +499,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 09: Treat type like image -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-09.png" alt="Timothy Samara rule 9: Treat type like image" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">9. Treat type like image</h3>
@@ -457,7 +508,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 10: Keep type friendly -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-10.png" alt="Timothy Samara rule 10: Keep type friendly" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">10. Keep type friendly</h3>
@@ -465,7 +517,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 11: Be universal; remember that it’s not about you -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-11.png" alt="Timothy Samara rule 11: Be universal, remember that it is not about you" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">11. Be universal; remember that it’s not about you</h3>
@@ -473,7 +526,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 12: Squish and separate -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-12.png" alt="Timothy Samara rule 12: Squish and separate" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">12. Squish and separate</h3>
@@ -481,7 +535,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 13: Distribute light and dark -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-13.png" alt="Timothy Samara rule 13: Distribute light and dark" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">13. Distribute light and dark</h3>
@@ -489,7 +544,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 14: Be decisive. Do it on purpose—or don’t do it at all -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-14.png" alt="Timothy Samara rule 14: Be decisive" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">14. Be decisive. Do it on purpose—or don’t do it at all</h3>
@@ -497,7 +553,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 15: Measure with your eyes: design is visual -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-15.png" alt="Timothy Samara rule 15: Measure with your eyes" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">15. Measure with your eyes: design is visual</h3>
@@ -505,7 +562,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 16: Create images—don’t scavenge -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-16.png" alt="Timothy Samara rule 16: Create images, do not scavenge" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">16. Create images—don’t scavenge</h3>
@@ -513,7 +571,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 17: Try to ignore fashion. Really! -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-17.png" alt="Timothy Samara rule 17: Try to ignore fashion. Really" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">17. Try to ignore fashion. Really!</h3>
@@ -521,7 +580,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 18: Move it! Static equals dull -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-18.png" alt="Timothy Samara rule 18: Move it! Static equals dull" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">18. Move it! Static equals dull</h3>
@@ -529,7 +589,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 19: Look to history—do not repeat it -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-19.png" alt="Timothy Samara rule 19: Look to history, do not repeat it" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">19. Look to history—do not repeat it</h3>
@@ -537,7 +598,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
     </figcaption>
   </figure>
 
-  <figure class="samara-rule-card">
+  <!-- SAMARA RULE 20: Symmetry is the ultimate evil -->
+<figure class="samara-rule-card">
     <img src="imgs/samara-rule-20.png" alt="Timothy Samara rule 20: Symmetry is the ultimate evil" loading="lazy">
     <figcaption>
       <h3 role="heading" aria-level="4">20. Symmetry is the ultimate evil</h3>
@@ -555,12 +617,14 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
 
 </div>
 </details>
+<!-- END SECTION C: SAMARA DESIGN RULES (ADDITIONAL REFERENCE) -->
 
 </div>
 </details>
 
-</div>
-</details>
+<!-- ////////////// -->
+<!-- DESIGN FORMATS -->
+<!-- ////////////// -->
 
 <details class="tutorial-section" id="design-formats-and-references">
   <summary>
@@ -572,63 +636,39 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
 
 These examples illustrate the three **design formats**. Apply **your selected visual style** when developing your own connected designs.
 
-<div class="format-options-grid">
+### Logo
 
-  <figure class="format-option-card">
-    <h3>Logo</h3>
-    <p>
-      A logo identifies an organization, project, event, product, or service through a clear and recognizable visual mark.
-    </p>
-    <p>
-      It should remain legible at different sizes and communicate through simplified shapes, typography, colour, or symbols. Your logo will also appear on the poster and homepage.
-    </p>
-    <img
-      src="imgs/format-logo-example.webp"
-      alt="Example of a logo designed by Jessica Walsh"
-      loading="lazy"
-    >
-    <figcaption>
-      Example: Logo by <a href="https://andwalsh.com/" target="_blank" rel="noopener noreferrer">Jessica Walsh</a>.
-    </figcaption>
-  </figure>
+A logo identifies an organization, project, event, product, or service through a clear and recognizable visual mark.
 
-  <figure class="format-option-card">
-    <h3>Poster</h3>
-    <p>
-      A poster communicates information about an event, campaign, organization, product, or public message within one vertical or horizontal composition.
-    </p>
-    <p>
-      It should establish a clear focal point and guide the viewer through the headline, imagery, supporting information, and practical details. Its message should be easy to identify.
-    </p>
-    <img
-      src="imgs/format-poster-example.jpg"
-      alt="Example of a poster designed by Xu Li"
-      loading="lazy"
-    >
-    <figcaption>
-      Example: Poster by <a href="https://typomania.net/2019/speakers-2019/xu-li/" target="_blank" rel="noopener noreferrer">Xu Li</a>.
-    </figcaption>
-  </figure>
+It should remain legible at different sizes and communicate through simplified shapes, typography, colour, or symbols. Your logo will also appear on the poster and homepage.
 
-  <figure class="format-option-card">
-    <h3>Website homepage</h3>
-    <p>
-      A website homepage introduces a project and helps visitors understand its purpose, find information, and choose what to do next.
-    </p>
-    <p>
-      It uses navigation, hierarchy, readable text, imagery, and clear grouping to organize content. For this activity, create one static desktop homepage view that shares the visual identity of your logo and poster.
-    </p>
-    <img
-      src="imgs/format-website-example.png"
-      alt="Example of Shantell Martin's website homepage"
-      loading="lazy"
-    >
-    <figcaption>
-      Example: <a href="https://shantellmartin.art/homepage" target="_blank" rel="noopener noreferrer">Shantell Martin’s website homepage</a>.
-    </figcaption>
-  </figure>
+![Example of a logo designed by Jessica Walsh](imgs/format-logo-example.webp)
 
-</div>
+Example: Logo by [Jessica Walsh](https://andwalsh.com/){:target="_blank" rel="noopener noreferrer"}.
+
+---
+
+### Poster
+
+A poster communicates information about an event, campaign, organization, product, or public message within one vertical or horizontal composition.
+
+It should establish a clear focal point and guide the viewer through the headline, imagery, supporting information, and practical details. Its message should be easy to identify.
+
+![Example of a poster designed by Xu Li](imgs/format-poster-example.jpg)
+
+Example: Poster by [Xu Li](https://typomania.net/2019/speakers-2019/xu-li/){:target="_blank" rel="noopener noreferrer"}.
+
+---
+
+### Website homepage
+
+A website homepage introduces a project and helps visitors understand its purpose, find information, and choose what to do next.
+
+It uses navigation, hierarchy, readable text, imagery, and clear grouping to organize content. For this activity, create one static desktop homepage view that shares the visual identity of your logo and poster.
+
+![Example of Shantell Martin’s website homepage](imgs/format-website-example.png)
+
+Example: [Shantell Martin’s website homepage](https://shantellmartin.art/homepage){:target="_blank" rel="noopener noreferrer"}.
 
 </div>
 </details>
@@ -636,6 +676,10 @@ These examples illustrate the three **design formats**. Apply **your selected vi
 ---
 
 ## Complete the activity in three stages
+
+<!-- ////////////// -->
+<!-- STAGE 1 -->
+<!-- ////////////// -->
 
 <details class="tutorial-section" id="research-and-plan-the-visual-identity">
   <summary>
@@ -720,13 +764,16 @@ Check that your document includes **all four sections and all three annotated sk
 
 Combine everything into **one PDF** and save it as:
 
-**`Lastname-Firstname-CompTech3-Sketches.pdf`**
+**`Lastname-Firstname-CompTech3-Planning.pdf`**
 
 Upload the PDF to **Avenue to Learn before the end of class**.
 
 </div>
 </details>
 
+<!-- ////////////// -->
+<!-- STAGE 2 -->
+<!-- ////////////// -->
 
 <details class="tutorial-section" id="create-and-refine-the-three-designs">
   <summary>
@@ -765,11 +812,23 @@ Lock the Guides layer once it is set up. Keep important text and content within 
 
 ---
 
-### Tutorials
+### <span class="step-label">Construct original, editable artwork</span>
+
+Review the **tutorials in the viewer below** for techniques you can apply to your designs, including:
+
+- **Logo construction:** Develop an original sketch into editable vector artwork.
+- **Shape and path editing:** Move anchor points, create curves, combine forms, and refine outlines.
+- **Colour and visual relationships:** Experiment with fills, strokes, gradients, opacity, and blending modes.
+- **Effects and depth:** Use transformations, Illustrator effects, and 3D tools to develop your graphic elements.
+- Use the vector drawing tools introduced in previous tutorials, including **shapes, paths, the Pen Tool, and Pathfinder**.
+
+Choose techniques that support your **selected style, project, and design purpose**. Adapt them to your own artwork.
+
+Photoshop may be used to prepare images and textures. **Embed all linked images in Illustrator before saving the final PDFs.** Keep the Illustrator files editable and available upon request.
 
 <iframe
   src="tutorials/techIII-tutorial-viewer.html"
-  title="Grid tutorials"
+  title="Composition Techniques III: Illustrator tutorials"
   width="100%"
   height="720"
   style="border: 0;"
@@ -777,9 +836,11 @@ Lock the Guides layer once it is set up. Keep important text and content within 
   allowfullscreen>
 </iframe>
 
-![Examples from previous Composition Techniques III activities](imgs/Tamaken.png)
+> **Image Trace may only be used for your own original hand-drawn elements.** Include the source drawing in your planning document if you use this method. Using Image Trace to convert an existing illustration, complete composition, or AI-generated image is not permitted.
 
-Check the image-tutorials by [Tamaken Design: Illustrator techniques and examples](https://www.instagram.com/tamaken_design/){:target="_blank" rel="noopener noreferrer"}
+![Illustrator technique examples from Tamaken Design](imgs/Tamaken.png)
+
+Explore the image and video tutorials by [Tamaken Design](https://www.instagram.com/tamaken_design/){:target="_blank" rel="noopener noreferrer"} for additional approaches to **shapes, patterns, gradients, and transformations**.
 
 ---
 
@@ -804,7 +865,7 @@ Include:
 - Supporting information appropriate to the project, such as a date, location, description, or contact information.
 - A clear **action for the audience**, such as attending, visiting, exploring, or contacting.
 
-Establish a focal point and readable hierarchy. Use the selected style to organize the composition and connect imagery, typography, colour, and spacing.
+> Establish a focal point and readable hierarchy. Use the selected style to organize the composition and connect imagery, typography, colour, and spacing.
 
 ### <span class="step-label">3. Create the website homepage</span>
 
@@ -820,7 +881,7 @@ Include:
 
 Use readable text and clear grouping. Adapt the shared visual identity to an interface that makes the project’s purpose and the viewer’s next action easy to understand.
 
-This is a **visual mockup**; coding and functional links are not required.
+> This is a **visual mockup**; coding and functional links are not required.
 
 ---
 
@@ -836,16 +897,12 @@ Compare the three designs together as you work.
 
 > **The selected style must be recognizable in all three designs.** A colour palette or a single decorative motif alone provides insufficient evidence. Style application will be assessed alongside technical execution.
 
-### <span class="step-label">Construct original, editable artwork</span>
-
-Use the vector drawing tools introduced in class, including **shapes, paths, the Pen Tool, and Pathfinder**.
-
-**Image Trace may only be used for your own original hand-drawn elements.** Include the source drawing in your planning document if you use this method. Using Image Trace to convert an existing illustration, complete composition, or AI-generated image is not permitted.
-
-Photoshop may be used to prepare images and textures. **Embed all linked images in Illustrator before saving the final PDFs.** Keep the Illustrator files editable and available upon request.
-
 </div>
 </details>
+
+<!-- ////////////// -->
+<!-- STAGE 3 -->
+<!-- ////////////// -->
 
 <details class="tutorial-section" id="review-present-and-save-the-designs">
   <summary>
@@ -857,50 +914,29 @@ Photoshop may be used to prepare images and textures. **Embed all linked images 
 
 ### <span class="step-label">Review the three designs</span>
 
-- [ ] **One project and audience connect all three designs.** The logo, poster, and homepage have clear, related purposes.
-- [ ] **The selected style is recognizable throughout the set.** The three researched characteristics influence the artwork, including form or layout.
-- [ ] **Both selected Gestalt principles are applied.** Each design demonstrates at least one, and their effects can be identified in specific areas.
-- [ ] **The identity is consistent.** Logo, typography, colour, imagery, and other visual choices remain related across formats.
-- [ ] **Each format works for its purpose.** The logo remains clear at a reduced size; the poster has a readable message; the homepage has clear navigation and a call to action.
-- [ ] **The technical requirements are complete.** Settings, margins, guides, layers, vector construction, embedded images, and filenames are correct.
+- [ ] All three designs share one **project and audience**, with consistent colours, typography, and imagery.
+- [ ] The **three researched style characteristics** are recognizable, including their influence on form or layout.
+- [ ] Each design clearly applies **at least two Gestalt principles**.
+- [ ] The **logo** works at a small size, the **poster** communicates clearly, and the **homepage** has clear navigation and a call to action.
+- [ ] Document settings, margins, guides, layers, editable artwork, embedded images, and filenames follow the requirements.
 
-Make corrections before preparing your final submission files.
-
-### <span class="step-label">Create the design analysis document</span>
-
-Create **one three-page landscape PDF**, with one final design on each page:
-
-| Page | Design | Written commentary |
-|---|---|---|
-| **1** | Logo | **100–150 words**, including a brief introduction to the project and audience |
-| **2** | Poster | **100–150 words** explaining its specific visual decisions |
-| **3** | Website homepage | **100–150 words** explaining its specific visual decisions |
-
-Use the **same two-column structure** on each page: final design on the left and commentary on the right. Make the design large enough to inspect, and use readable, selectable text, consistent spacing, and clear headings.
-
-For each design, explain:
-
-1. How its visual choices support the **project’s purpose and audience**.
-2. Where one or more of your **researched style characteristics** appear and how they have been adapted to this format.
-3. How at least one selected **Gestalt principle** affects the organization or reading of specific elements.
-
-Across the document, account for **all three style characteristics and both Gestalt principles**. Point to visible examples in your designs. Keep the shared project introduction on the first page and use the remaining commentary for specific design decisions.
-
-Add brief source credits and links for any externally sourced images or other visual materials used in the final designs.
-
-Save as **`Lastname-Firstname-CompTech3-Analysis.pdf`**.
+> Make corrections before preparing your final submission files.
 
 ### <span class="step-label">Save the three designs as editable PDFs</span>
 
-Save the Illustrator working files, then save **one editable PDF for each final design**:
+Save each design as a **separate editable PDF**:
+
+- **Logo:** `Lastname-Firstname-CompTech3-Logo.pdf`
+- **Poster:** `Lastname-Firstname-CompTech3-Poster.pdf`
+- **Website homepage:** `Lastname-Firstname-CompTech3-Website.pdf`
 
 1. Choose **File → Save As → Adobe PDF**.
 2. Select **Preserve Illustrator Editing Capabilities**.
 3. Use the required filename listed below.
 
-Your artwork PDFs will be opened in Illustrator to check the document setup, layers, guides, and editable objects.
-
 <iframe title="Tutorial: Save an editable Illustrator PDF" src="https://www.iorad.com/player/2802346/Adobe-Illustrator-8--Exporting-Adobe-Illustrator-as-PDF-with-preserved-layers-?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
+> Your artwork PDFs will be opened in Illustrator to check the document setup, layers, guides, and editable objects.
 
 ### <span class="step-label">Check the saved files</span>
 
@@ -909,8 +945,34 @@ Open each PDF before uploading it.
 - Confirm that all designs and text display correctly in a PDF viewer.
 - Check that guides do not appear as visible artwork.
 - Reopen the three artwork PDFs in Illustrator to confirm that objects and layers remain editable and images are present.
-- Check the page order and readability of the planning and analysis PDFs.
-- Confirm that all **five submission files** are included and correctly named.
+
+---
+
+### <span class="step-label">Create the design analysis document</span>
+
+Create **one three-page landscape PDF** (any software), with one final design on each page:
+
+| Page | Design | Written commentary |
+|---|---|---|
+| **1** | Logo | **100–150 words**, including a brief introduction to the project and audience |
+| **2** | Poster | **100–150 words** explaining its specific visual decisions |
+| **3** | Website homepage | **100–150 words** explaining its specific visual decisions |
+
+Use the **same two-column structure** on each page: final design on the left and commentary on the right.
+
+For each design, explain:
+
+1. How its visual choices support the **project’s purpose and audience**.
+2. Where your **researched style characteristics** appear and how they have been adapted to the format.
+3. How **at least two Gestalt principles** influence the organization or reading of specific elements.
+
+Point to **visible examples** in each design. Across the document, discuss **all three researched style characteristics**.
+
+Introduce the shared project on the first page. Use each page’s commentary to explain specific design decisions.
+
+Add brief **source credits and links** for externally sourced images or other visual materials used in the final designs.
+
+Save as **`Lastname-Firstname-CompTech3-Analysis.pdf`**.
 
 </div>
 </details>
@@ -921,11 +983,10 @@ Open each PDF before uploading it.
 
 | Item | Required filename |
 |---|---|
-| Research and three planning sketches in one three-page PDF | `Lastname-Firstname-CompTech3-Sketches.pdf` |
-| Three-page design analysis PDF | `Lastname-Firstname-CompTech3-Analysis.pdf` |
-| Editable logo PDF | `Lastname-Firstname-CompTech3-Logo.pdf` |
-| Editable poster PDF | `Lastname-Firstname-CompTech3-Poster.pdf` |
-| Editable website homepage PDF | `Lastname-Firstname-CompTech3-Website.pdf` |
+| Research and planning document, including three annotated sketches | `Lastname-Firstname-CompTech3-Planning.pdf` |
+| Editable logo PDF, including its analysis | `Lastname-Firstname-CompTech3-Logo.pdf` |
+| Editable poster PDF, including its analysis | `Lastname-Firstname-CompTech3-Poster.pdf` |
+| Editable website homepage PDF, including its analysis | `Lastname-Firstname-CompTech3-Website.pdf` |
 
 Keep your **`.ai` files** and any Photoshop source files as working files, available upon request.
 
