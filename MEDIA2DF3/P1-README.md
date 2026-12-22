@@ -5,11 +5,11 @@
 <figure style="width: 100%; margin: auto;">
   <img src="imgs/P1-Examples.jpg" style="width: 100%; height: auto;" alt="Examples of layered wooden sculptures created by previous Project 1 students">
   <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
-    Examples by previous students working with Project 1 — Vector to Volume. Follow the current one-sheet material limit.
+    Examples by previous students working with Project 1 — Vector to Volume.
   </figcaption>
 </figure>
 
-> Complete the **required SOTA training**. See below.
+> **Note:** The first two examples demonstrate **structural gradation through changes in size**, but do not demonstrate **colour gradation**. Use them as references for structure; your sculpture must also include the required colour gradation.
 
 ## Overview
 
@@ -30,6 +30,8 @@ The project is inspired by the paper-engineered sculptural work of [Matt Shlian]
 | **Adobe InDesign** | Assemble the project planning and final documentation PDFs |
 
 Group members may divide research, sketching, digital production, documentation, painting, assembly, and presentation responsibilities according to their strengths and access needs. **Record each member's contributions.**
+
+> Complete the **required SOTA training before your laser-cutting appointment**. See the instructions below.
 
 ---
 
