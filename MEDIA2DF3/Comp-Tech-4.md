@@ -338,14 +338,14 @@ Save as **`Lastname-Firstname-CompTech4-Presentation.pdf`**.
 
 ## <span class="step-label">Submission files</span>
 
-| Item | Required filename |
-|---|---|
-| Research, concepts, two annotated sketches, photography plans, and source links in one two-page PDF | `Lastname-Firstname-CompTech4-Planning.pdf` |
-| Finished compositions, commentary, and full image credits in one PDF | `Lastname-Firstname-CompTech4-Presentation.pdf` |
-| Composition 1: Cut-and-layer photomontage, with editable layers | `Lastname-Firstname-CompTech4-1.tif` |
-| Composition 2: Blended photomontage, with editable layers | `Lastname-Firstname-CompTech4-2.tif` |
-| Original, unedited main photograph for Composition 1 | `Lastname-Firstname-CompTech4-Photo-1.jpg` |
-| Original, unedited main photograph for Composition 2 | `Lastname-Firstname-CompTech4-Photo-2.jpg` |
+| Stage | Item | Required filename |
+|---|---|---|
+| **1** | Research, concepts, two annotated sketches, photography plans, and source links in one two-page PDF | `Lastname-Firstname-CompTech4-Planning.pdf` |
+| **1** | Original, unedited main photograph for Composition 1 | `Lastname-Firstname-CompTech4-Photo-1.jpg` |
+| **1** | Original, unedited main photograph for Composition 2 | `Lastname-Firstname-CompTech4-Photo-2.jpg` |
+| **2** | Composition 1: Cut-and-layer photomontage, with editable layers | `Lastname-Firstname-CompTech4-1.tif` |
+| **2** | Composition 2: Blended photomontage, with editable layers | `Lastname-Firstname-CompTech4-2.tif` |
+| **3** | Finished compositions, commentary, and full image credits in one PDF | `Lastname-Firstname-CompTech4-Presentation.pdf` |
 
 If the files are too large for Avenue to Learn, submit them together as **`Lastname-Firstname-CompTech4.zip`**, keeping the required filenames inside.
 

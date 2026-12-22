@@ -983,12 +983,13 @@ Save as **`Lastname-Firstname-CompTech3-Analysis.pdf`**.
 
 ## <span class="step-label">Submission files</span>
 
-| Item | Required filename |
-|---|---|
-| Research and planning document, including three annotated sketches | `Lastname-Firstname-CompTech3-Planning.pdf` |
-| Editable logo PDF, including its analysis | `Lastname-Firstname-CompTech3-Logo.pdf` |
-| Editable poster PDF, including its analysis | `Lastname-Firstname-CompTech3-Poster.pdf` |
-| Editable website homepage PDF, including its analysis | `Lastname-Firstname-CompTech3-Website.pdf` |
+| Stage | Item | Required filename |
+|---|---|---|
+| **1** | Research and planning document, including three annotated sketches | `Lastname-Firstname-CompTech3-Planning.pdf` |
+| **2** | Editable logo PDF | `Lastname-Firstname-CompTech3-Logo.pdf` |
+| **2** | Editable poster PDF | `Lastname-Firstname-CompTech3-Poster.pdf` |
+| **2** | Editable website homepage PDF | `Lastname-Firstname-CompTech3-Website.pdf` |
+| **3** | Finished compositions and analysis in one PDF | `Lastname-Firstname-CompTech3-Analysis.pdf` |
 
 Keep your **`.ai` files** and any Photoshop source files as working files, available upon request.
 

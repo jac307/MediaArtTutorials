@@ -575,7 +575,7 @@ Submit the required files at each stage.
 
 Use `.png` for the original scan only when TIFF is unavailable from the scanner. Keep your `.ai` files and processed TIFF as working files.
 
-If files are too large for Avenue to Learn, combine that stage’s files into a ZIP, keeping the required filenames inside. Name it `Lastname-Firstname-CompTech2-Stage1.zip`, `Stage2.zip`, or `Stage3.zip`, using the full naming format for each.
+If the files are too large for Avenue to Learn, submit them together as **`Lastname-Firstname-CompTech2.zip`**, keeping the required filenames inside.
 
 > Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing files, incomplete colour information or explanations, missing process evidence, unembedded textures, or flattened composition and presentation PDFs will affect the grade.
 
