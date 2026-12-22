@@ -409,12 +409,16 @@ Save the selected original as **`Lastname-Firstname-CompTech2-Texture.tif`**. Us
 
 #### Process a copy in Photoshop
 
-1. Duplicate the selected scan. Keep the original unchanged for submission.
-2. Refine the copy as needed: crop, rotate, adjust Levels or Curves, change contrast, clean minor scanner dust, or combine sections from your scan.
-3. Use **Hue/Saturation**, **Colour Balance**, or other colour adjustments to relate the texture to your selected palette. Keep its surface detail visible.
-4. Save the processed copy as a **separate TIFF with Photoshop layers preserved**. Do not overwrite the original scan.
+1. **Duplicate the selected scan.** Keep the original unchanged for submission.
+2. Open the copy in Photoshop. Use **adjustment layers**, such as **Light**, **Exposure**, or **Grain**, to refine brightness, contrast, and texture.
+3. Use **Hue/Saturation**, **Color Balance**, **Channel Mixer**, or other adjustments to relate the texture to your **selected colour palette**. Keep its surface detail visible.
+4. Experiment with **Solid Color** or **Gradient fill layers**, using your palette’s **HEX codes** to choose colours. Explore **blending modes and opacity**. You can also duplicate, transform, and blend image layers to combine sections of your scan.
+5. Show or hide layers to compare results. Experiment with **layer order**, and double-click adjustment or fill thumbnails to revise their settings.
+6. Save the processed copy as a **separate TIFF with Photoshop layers preserved**. Do not overwrite the original scan. Reopen the saved TIFF to check its appearance and confirm that the layers remain editable.
 
-<iframe title="Tutorial: Adobe Photoshop Colour Filters" src="https://www.iorad.com/player/2502360/Adobe-Photoshop--Colour-Filters?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+<iframe src="https://www.iorad.com/player/2807727/Adobe-Photoshop--Colour-Adjustments-and-Image-Blending?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
+Save the modified version as **`Lastname-Firstname-CompTech2-Texture-Modified.tif`**.
 
 #### Import the texture and apply colour contrast
 
@@ -425,9 +429,9 @@ Save the selected original as **`Lastname-Firstname-CompTech2-Texture.tif`**. Us
 5. Refine the colour distribution while maintaining your planned **dominant, secondary, and accent proportions**.
 6. **Embed the image** before saving the final file.
 
-Identify the colour contrast you used and explain its visible effect in the final presentation document.
-
 <iframe title="Tutorial: Importing and Masking Images in Adobe Illustrator" src="https://www.iorad.com/player/2499031/Adobe-Illustrator-6--Importing-and-Masking-Images?src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
+> **The processed texture must be embedded.** Missing or unembedded images will affect the grade.
 
 ---
 
@@ -566,6 +570,7 @@ Submit the required files at each stage.
 | **2** | Composition 2: Colour and perception | `Lastname-Firstname-CompTech2-2.pdf` |
 | **2** | Composition 3: Colour contrast and scanned texture | `Lastname-Firstname-CompTech2-3.pdf` |
 | **2** | Original unedited colour scan | `Lastname-Firstname-CompTech2-Texture.tif` |
+| **2** | Modified color texture with Photoshop layers preserved | `Lastname-Firstname-CompTech2-Texture-Modified.tif` |
 | **3** | Three-page palette and composition presentation document | `Lastname-Firstname-CompTech2-ColourApplications.pdf` |
 
 Use `.png` for the original scan only when TIFF is unavailable from the scanner. Keep your `.ai` files and processed TIFF as working files.

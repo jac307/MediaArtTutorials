@@ -431,6 +431,8 @@ Save the original immediately as **`Lastname-Firstname-CompTech1-Part2-Texture.t
 
 <iframe src="https://www.iorad.com/player/2807321/Adobe-Photoshop--Black-and-White-Textures-and-Image-Blending?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
+Save the modified version as **`Lastname-Firstname-CompTech1-Part2-Texture-Modified.tif`**.
+
 #### Import and embed the texture
 
 1. Import the processed copy into Composition 2.
@@ -510,19 +512,20 @@ Your PDFs will be opened in Illustrator to check the artwork, setup, layers, gui
 
 ## <span class="step-label">Submission files</span>
 
+Upload all files below, including **both the original scan and the modified texture**.
+
 | Item | Required filename |
 |---|---|
 | Three planning pages in one PDF | `Lastname-Firstname-CompTech1-Part2-Sketches.pdf` |
 | Composition 1 | `Lastname-Firstname-CompTech1-Part2-1.pdf` |
 | Composition 2 | `Lastname-Firstname-CompTech1-Part2-2.pdf` |
 | Composition 3 | `Lastname-Firstname-CompTech1-Part2-3.pdf` |
-| Original unedited scan | `Lastname-Firstname-CompTech1-Part2-Texture.tif` |
+| Original unedited colour scan | `Lastname-Firstname-CompTech1-Part2-Texture.tif` |
+| Modified black-and-white texture with Photoshop layers preserved | `Lastname-Firstname-CompTech1-Part2-Texture-Modified.tif` |
 
-Use `.png` for the original scan only when TIFF is unavailable from the scanner. Keep your `.ai` files and processed TIFF as working files.
+Use `.png` for the original scan only when TIFF is unavailable from the scanner. The modified texture must be a **TIFF with layers preserved**. Keep your `.ai` files as working files.
 
-If your files are too large to upload to Avenue to Learn, you may compress them into a ZIP file using the same naming format.
-
-> Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing composition or document-setup requirements, unembedded textures, or flattened or non-editable PDFs will affect the grade.
+If your files are too large to upload to Avenue to Learn, compress them into `Lastname-Firstname-CompTech1-Part2.zip`, keeping the required filenames inside.
 
 ---
 
