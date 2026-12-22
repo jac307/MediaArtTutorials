@@ -91,7 +91,7 @@ For your response, consider **how combining images into a hybrid form can expres
 
 Create **one planning document containing the four sections below**.
 
-> **Complete the research and planning document during class to earn the participation and engagement point.** Use class time for brief research, sketching, photography, and feedback.
+> **Complete the research and planning document during class and submit on Avenue to earn the participation and engagement point.** Use class time for brief research, sketching, photography, and feedback.
 
 ---
 
@@ -140,39 +140,39 @@ Book and bring a **department DSLR camera**. Review the equipment and camera tut
 
 Use **Aperture Priority (`Av`) mode** and experiment with framing, focus, lighting, and depth of field. Take several photographs, then select **a different main photograph for each composition**. Both may come from the same photography session.
 
-> Keep the selected camera files **unedited and uncropped**, with their metadata preserved. Submit these originals separately from the finished montages.
+Keep your original photographs **unedited and uncropped**. Rename the camera files as:
 
-### <span class="step-label">5. Collect source images and record credits</span>
+- **Composition 1:** `Lastname-Firstname-CompTech4-Photo-1.jpg`
+- **Composition 2:** `Lastname-Firstname-CompTech4-Photo-2.jpg`
 
-For downloaded images, you may use [Pexels](https://www.pexels.com/){:target="_blank" rel="noopener noreferrer"} or [Wikimedia Commons](https://commons.wikimedia.org/){:target="_blank" rel="noopener noreferrer"}. Check each image’s licence and follow its conditions for reuse and modification.
+> If you photographed in RAW, keep the original extension, such as **`.CR2`**. Rename the files without opening and resaving them. You may only work with JPGs instead of working with the RAW files.
 
-Create an **image credits table** in your planning document. For each downloaded image, include:
+### <span class="step-label">5. Collect source images</span>
 
-- A **thumbnail** (a small preview of the image so it can be easily identified).
-- The **creator’s name**.
-- A **direct link to the image’s source page**.
-- The **licence and a link to its terms**.
+Find images on [Pexels](https://www.pexels.com/){:target="_blank" rel="noopener noreferrer"} or [Wikimedia Commons](https://commons.wikimedia.org/){:target="_blank" rel="noopener noreferrer"}. Check that their licences allow reuse and modification.
 
-Include your own photographs too, recording **your name, the original filename, and the date taken**. Keep the table updated as your compositions develop.
+In your planning document, include **direct links to the images selected for each composition**. Full image credits will be required in the final presentation.
 
 ---
 
 ### <span class="step-label">Review and submit the planning document</span>
 
-Combine the work from **all five planning steps into one PDF**. Place Composition 1 on the first page and Composition 2 on the second, followed by the **image credits table** on additional pages as needed.
+Combine the work from **all five planning steps into one PDF**: Composition 1 on the first page and Composition 2 on the second.
 
 Check that your document includes:
 
 - [ ] **Two credited artist references**, with brief observations.
 - [ ] **Two concepts and two annotated sketches**.
-- [ ] **Photography plans and thumbnails of selected original photographs**, when available.
-- [ ] An **image credits table** covering your own photographs and downloaded images.
+- [ ] **Photography plans**.
+- [ ] **Direct links to the downloaded images selected for each composition**.
 
-> **Show your planning document to the instructor during class to receive feedback and earn the participation and engagement point.**
+Show your document to the instructor during class for feedback.
 
-Continue updating your image selections, sketches, and credits as your compositions develop.
+Save as **`Lastname-Firstname-CompTech4-Planning.pdf`**.
 
-Save as **`Lastname-Firstname-CompTech4-Planning.pdf`** and submit the **updated document by the assignment deadline**, together with your original photographs and finished compositions.
+> **Upload your planning PDF to Avenue to Learn before the end of class to earn the participation and engagement point.**
+
+You may refine your plans and image selections as your compositions develop. Full image credits and original photographs are required with the final submission.
 
 </div>
 </details>
@@ -184,7 +184,7 @@ Save as **`Lastname-Firstname-CompTech4-Planning.pdf`** and submit the **updated
 <details class="tutorial-section" id="create-the-two-photomontages">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Stage 2: Create and refine</span>
-    <span class="section-description">Develop two layered Photoshop compositions using your photographs and licensed source images.</span>
+    <span class="section-description">Develop two layered Photoshop compositions using your photographs and licensed source images, and save the editable files</span>
   </summary>
 
 <div class="section-content" markdown="1">
@@ -269,6 +269,15 @@ Experiment with the layer order and blending settings, then refine the combinati
 
 Make corrections before saving the final versions.
 
+### <span class="step-label">Save each composition as a layered TIFF</span>
+
+1. Choose **File → Save As**, or **Save a Copy** if needed, and select **TIFF**.
+2. Keep **Layers** enabled where shown. In TIFF Options, preserve layers using **RLE or ZIP layer compression**.
+3. Keep the layers when Photoshop warns that they will increase the file size. **Do not select Discard Layers and Save a Copy.**
+4. Reopen each saved TIFF in Photoshop. Confirm that the appearance is correct and that the image layers, masks, and adjustments remain editable.
+
+Save the original photographs separately. Keep their camera-native format and metadata; do not export edited copies as originals.
+
 </div>
 </details>
 
@@ -278,19 +287,31 @@ Make corrections before saving the final versions.
 
 <details class="tutorial-section" id="present-and-save-the-photomontages">
   <summary>
-    <span class="section-title" role="heading" aria-level="2">Stage 3: Present and save</span>
-    <span class="section-description">Present the finished works, explain the form–concept connection, and save the editable files.</span>
+    <span class="section-title" role="heading" aria-level="2">Stage 3: Presentation Document</span>
+    <span class="section-description">Save Photomontages as JPEGS, present the finished works and explain the form–concept connection.</span>
   </summary>
 
 <div class="section-content" markdown="1">
+
+### <span class="step-label">Export JPEG copies for the presentation document</span>
+
+Export a **JPEG copy of each finished photomontage** to place in your presentation document. JPEGs are smaller than layered TIFFs, making them easier to import and keeping your presentation file manageable.
+
+1. Open your finished TIFF in Photoshop.
+2. Go to **File → Export → Export As**.
+3. Choose **JPG** and a high-quality setting. Check the preview for image clarity.
+4. Click **Export** and save using the same filename with the **`.jpg`** extension.
+
+Use these JPEG copies in your presentation. **Keep and submit the layered TIFFs separately**, as required. JPEGs do not preserve editable layers.
+
+---
 
 ### <span class="step-label">Create the presentation document</span>
 
 Create **one PDF with two main pages**, one for each composition. Include:
 
 - The **composition number and title**.
-- A **large image of the final photomontage**.
-- A **small image of your original main photograph** for comparison.
+- A **medium-size image of the final photomontage**.
 - A **75–100-word paragraph** explaining your concept, the strategy adapted from the artist, and how specific choices in image selection, scale, placement, masking, or blending communicate that idea.
 
 Use a consistent layout, readable text, clear hierarchy, and sufficient contrast. Keep written text selectable.
@@ -310,17 +331,6 @@ For each image, include:
 
 Save as **`Lastname-Firstname-CompTech4-Presentation.pdf`**.
 
-### <span class="step-label">Save each composition as a layered TIFF</span>
-
-1. Choose **File → Save As**, or **Save a Copy** if needed, and select **TIFF**.
-2. Keep **Layers** enabled where shown. In TIFF Options, preserve layers using **RLE or ZIP layer compression**.
-3. Keep the layers when Photoshop warns that they will increase the file size. **Do not select Discard Layers and Save a Copy.**
-4. Reopen each saved TIFF in Photoshop. Confirm that the appearance is correct and that the image layers, masks, and adjustments remain editable.
-
-See Adobe's [TIFF saving instructions](https://helpx.adobe.com/photoshop/desktop/save-and-export/save-files/save-in-tiff-format.html){:target="_blank" rel="noopener noreferrer"} if needed.
-
-Save the original photographs separately. Keep their camera-native format and metadata; do not export edited copies as originals.
-
 </div>
 </details>
 
@@ -328,18 +338,14 @@ Save the original photographs separately. Keep their camera-native format and me
 
 ## <span class="step-label">Submission files</span>
 
-Submit the **planning PDF before the end of class**. Submit the **remaining files by the assignment deadline**.
-
 | Item | Required filename |
 |---|---|
-| Research and two annotated sketches in one two-page PDF | `Lastname-Firstname-CompTech4-Planning.pdf` |
-| Finished compositions, commentary, and image credits in one PDF | `Lastname-Firstname-CompTech4-Presentation.pdf` |
+| Research, concepts, two annotated sketches, photography plans, and source links in one two-page PDF | `Lastname-Firstname-CompTech4-Planning.pdf` |
+| Finished compositions, commentary, and full image credits in one PDF | `Lastname-Firstname-CompTech4-Presentation.pdf` |
 | Composition 1: Cut-and-layer photomontage, with editable layers | `Lastname-Firstname-CompTech4-1.tif` |
 | Composition 2: Blended photomontage, with editable layers | `Lastname-Firstname-CompTech4-2.tif` |
 | Original, unedited main photograph for Composition 1 | `Lastname-Firstname-CompTech4-Photo-1.jpg` |
 | Original, unedited main photograph for Composition 2 | `Lastname-Firstname-CompTech4-Photo-2.jpg` |
-
-If you photographed in RAW, keep the camera's original extension, such as **`.CR2`**, using the same filename base. You may rename the original file without editing or resaving its image content. Keep any additional Photoshop working files.
 
 If the files are too large for Avenue to Learn, submit them together as **`Lastname-Firstname-CompTech4.zip`**, keeping the required filenames inside.
 
