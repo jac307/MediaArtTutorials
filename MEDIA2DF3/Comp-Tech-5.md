@@ -172,6 +172,8 @@ Create **two separate Illustrator files, each with one artboard**:
 - **Composition 1 — Positive form:** `Lastname-Firstname-CompTech5-1.ai`
 - **Composition 2 — Negative form:** `Lastname-Firstname-CompTech5-2.ai`
 
+![Setup Screenshots for all three artboard sizes](imgs/5-Setup.png)
+
 | Setting | Required value |
 |---|---|
 | Units | Inches |
@@ -180,7 +182,7 @@ Create **two separate Illustrator files, each with one artboard**:
 | Bleed | **0.3 in** on all sides |
 | Colour mode | **RGB** |
 | Raster effects | **High, 300 PPI** |
-| Guides | Inner rectangular guides **0.5 in from the artboard edges** |
+| Guides | **Inner** rectangular guides **0.5 in from the artboard edges** |
 | Working filename | `Lastname-Firstname-CompTech5.ai` |
 
 Create these layers from top to bottom:
@@ -192,8 +194,6 @@ Create these layers from top to bottom:
 | **Background** | Background colour and vector shapes that interact with the typography |
 
 > Convert construction lines into guides. Keep the layers separate and clearly organized.
-
-![Setup Screenshots for all three artboard sizes](imgs/5-Setup.png)
 
 ---
 
