@@ -16,16 +16,16 @@ Respond to **Martha Rosler** through cut-and-layer juxtaposition and to **Andrea
 | Composition 2 | A blended photomontage using **visual metaphor**, responding to Andrea Costantini |
 | Original photography | **One different main photograph for each composition**, taken by you specifically for this assignment using a DSLR camera |
 | Downloaded imagery | **At least one downloaded image in each composition**, licensed for reuse and modification |
-| Concept | A specific idea communicated through the relationship between the combined images |
 | Software and files | Adobe Photoshop; **two layered TIFFs** with editable image layers, masks, and adjustments |
 
-Your original photograph must be a **main subject or dominant visual element** in each composition and remain identifiable after editing. You may explore one theme through two different ideas or choose separate themes.
+**Important: Technical construction and the relationship between form and concept will be graded.**
 
-**Technical construction and the relationship between form and concept will be graded.**
+> Your original photograph must be a **main subject or dominant visual element** in each composition and remain identifiable after editing. You may explore one theme through two different ideas or choose separate themes.
 
-If photography, sketching, or another required process creates an access barrier, contact the instructor to arrange an equivalent method. The written instructions contain the requirements; tutorials provide additional demonstrations.
+<!-- ////////////// -->
+<!-- CONCEPTS FROM THE LECTURE -->
+<!-- ////////////// -->
 
-<!-- CONCEPTS FROM THE LECTURE: FORM, CONCEPT, AND ARTIST REFERENCES -->
 <details class="tutorial-section" id="photomontage-concepts-and-references">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Concepts from the lecture</span>
@@ -44,7 +44,8 @@ In a photomontage, combining images changes how we interpret them. Make those re
 - **Recontextualization:** Moving an image into a different setting or relationship to change its meaning.
 - **Visual metaphor:** Using an image or combination of images to express another idea through an implied connection.
 
-<!-- ARTIST REFERENCE 1: MARTHA ROSLER -->
+---
+
 ### <span class="step-label">Martha Rosler: Juxtaposition and recontextualization</span>
 
 In *House Beautiful: Bringing the War Home*, Rosler combines images of the Vietnam War with affluent American interiors. The relationship between these contexts questions their separation in everyday media and domestic life.
@@ -55,7 +56,8 @@ Reference: [Martha Rosler — Photomontages](https://www.martharosler.net/photom
 
 For your response, consider **how placing recognizable images in a new relationship can communicate a contradiction, question, or tension**. Choose your own context and subject matter.
 
-<!-- ARTIST REFERENCE 2: ANDREA COSTANTINI -->
+---
+
 ### <span class="step-label">Andrea Costantini: Visual metaphor and image transformation</span>
 
 Costantini's surreal photographic collages create dreamlike relationships between recognizable subjects. Examine how images can merge or transform to suggest an idea beyond their literal content.
@@ -71,7 +73,14 @@ For your response, consider **how combining images into a hybrid form can expres
 </div>
 </details>
 
-<!-- STAGE 1: IN-CLASS RESEARCH, PLANNING, AND PHOTOGRAPHY -->
+---
+
+## Complete the activity in three stages
+
+<!-- ////////////// -->
+<!-- STAGE 1 -->
+<!-- ////////////// -->
+
 <details class="tutorial-section" id="research-and-plan-the-photomontages">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Stage 1: Research and plan</span>
@@ -80,7 +89,11 @@ For your response, consider **how combining images into a hybrid form can expres
 
 <div class="section-content" markdown="1">
 
-> **Complete the research and planning document during class and upload it before the end of class to earn the participation and engagement point.** Use class time for brief research, sketching, photography, and feedback.
+Create **one planning document containing the four sections below**.
+
+> **Complete the research and planning document during class to earn the participation and engagement point.** Use class time for brief research, sketching, photography, and feedback.
+
+---
 
 ### <span class="step-label">1. Examine the artist references</span>
 
@@ -116,7 +129,7 @@ Show and label:
 
 Add a brief photography plan identifying your subject, background, and intended lighting. Polished drawings are not required.
 
-### <span class="step-label">4. Prepare your original photographs and sources</span>
+### <span class="step-label">4. Prepare your original photographs</span>
 
 Book and bring a **department DSLR camera**. Review the equipment and camera tutorials before photographing:
 
@@ -127,24 +140,47 @@ Book and bring a **department DSLR camera**. Review the equipment and camera tut
 
 Use **Aperture Priority (`Av`) mode** and experiment with framing, focus, lighting, and depth of field. Take several photographs, then select **a different main photograph for each composition**. Both may come from the same photography session.
 
-Keep the selected camera files **unedited and uncropped**, with their metadata preserved. Submit these originals separately from the finished montages.
+> Keep the selected camera files **unedited and uncropped**, with their metadata preserved. Submit these originals separately from the finished montages.
 
-For downloaded images, you may use [Pexels](https://www.pexels.com/){:target="_blank" rel="noopener noreferrer"} or [Wikimedia Commons](https://commons.wikimedia.org/){:target="_blank" rel="noopener noreferrer"}. Check the image's licence and follow its conditions for reuse and modification. Begin recording sources as you collect them.
+### <span class="step-label">5. Collect source images and record credits</span>
 
-### <span class="step-label">Submit the planning document</span>
+For downloaded images, you may use [Pexels](https://www.pexels.com/){:target="_blank" rel="noopener noreferrer"} or [Wikimedia Commons](https://commons.wikimedia.org/){:target="_blank" rel="noopener noreferrer"}. Check each image’s licence and follow its conditions for reuse and modification.
 
-Combine your planning into **one two-page PDF**: Composition 1 on the first page and Composition 2 on the second. Each page must include the artist reference and observations, concept, annotated sketch, photography plan, and any image sources already selected.
+Create an **image credits table** in your planning document. For each downloaded image, include:
+
+- A **thumbnail** (a small preview of the image so it can be easily identified).
+- The **creator’s name**.
+- A **direct link to the image’s source page**.
+- The **licence and a link to its terms**.
+
+Include your own photographs too, recording **your name, the original filename, and the date taken**. Keep the table updated as your compositions develop.
+
+---
+
+### <span class="step-label">Review and submit the planning document</span>
+
+Combine the work from **all five planning steps into one PDF**. Place Composition 1 on the first page and Composition 2 on the second, followed by the **image credits table** on additional pages as needed.
+
+Check that your document includes:
 
 - [ ] **Two credited artist references**, with brief observations.
 - [ ] **Two concepts and two annotated sketches**.
-- [ ] **Photography plans and initial image sources**.
+- [ ] **Photography plans and thumbnails of selected original photographs**, when available.
+- [ ] An **image credits table** covering your own photographs and downloaded images.
 
-Save as **`Lastname-Firstname-CompTech4-Planning.pdf`** and upload it **before the end of class**. The original photographs and finished compositions are due with the final submission.
+> **Show your planning document to the instructor during class to receive feedback and earn the participation and engagement point.**
+
+Continue updating your image selections, sketches, and credits as your compositions develop.
+
+Save as **`Lastname-Firstname-CompTech4-Planning.pdf`** and submit the **updated document by the assignment deadline**, together with your original photographs and finished compositions.
 
 </div>
 </details>
 
-<!-- STAGE 2: PHOTOSHOP CONSTRUCTION AND THE TWO FORMAL APPROACHES -->
+<!-- ////////////// -->
+<!-- STAGE 2 -->
+<!-- ////////////// -->
+
 <details class="tutorial-section" id="create-the-two-photomontages">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Stage 2: Create and refine</span>
@@ -177,6 +213,8 @@ Use images with enough detail for their final size. Check them at **100% zoom** 
 
 See Adobe's [non-destructive editing guide](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/create-layer-compositions/non-destructive-editing-techniques.html){:target="_blank" rel="noopener noreferrer"} for further guidance.
 
+---
+
 ### <span class="step-label">Composition 1: Cut, juxtapose, and recontextualize</span>
 
 Create a photomontage that brings recognizable images into a new context. Respond to **Rosler's use of juxtaposition** by making the relationship between your chosen images communicate your own idea.
@@ -187,6 +225,8 @@ Create a photomontage that brings recognizable images into a new context. Respon
 4. Adjust scale, placement, overlap, colour, and image edges so the juxtaposition communicates a specific contrast, tension, or question.
 
 The visual relationship between the images must carry the concept. Refine the composition's focal point, balance, and surrounding space.
+
+---
 
 ### <span class="step-label">Composition 2: Blend images to create a visual metaphor</span>
 
@@ -237,6 +277,8 @@ Use these demonstrations to practise **selections, masks, transformations, layer
 </div>
 </details>
 
+---
+
 ### <span class="step-label">Review both compositions</span>
 
 - [ ] **The concept is visible** through the relationship between images.
@@ -249,7 +291,10 @@ Make corrections before saving the final versions.
 </div>
 </details>
 
-<!-- STAGE 3: PRESENTATION, IMAGE CREDITS, AND LAYERED TIFF DELIVERY -->
+<!-- ////////////// -->
+<!-- STAGE 3 -->
+<!-- ////////////// -->
+
 <details class="tutorial-section" id="present-and-save-the-photomontages">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Stage 3: Present and save</span>
