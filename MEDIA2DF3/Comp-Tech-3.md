@@ -950,6 +950,20 @@ Open each PDF before uploading it.
 
 ---
 
+### <span class="step-label">Export JPEG copies for the presentation document</span>
+
+Export a **JPEG copy of each finished composition** to place in your presentation document. JPEGs are smaller than layered PDFs, making them easier to import and keeping your presentation file manageable.
+
+1. Open your finished artwork in **Illustrator**.
+2. Go to **File → Export → Export As**.
+3. Choose **JPEG (.jpg)** and enter the filename.
+4. Select **Use Artboards** to export only the artboard area. Choose **All** or specify the required artboard.
+5. Click **Export**. In **JPEG Options**, choose **RGB** and a high-quality setting, then click **OK**.
+
+Use the JPEG copy in your presentation. **Keep your editable Illustrator file or PDF separately**. JPEGs do not preserve editable layers.
+
+<iframe src="https://www.iorad.com/player/2807784/Adobe-Illustrator--Export-as-JPG?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
 ### <span class="step-label">Create the design analysis document</span>
 
 Create **one three-page landscape PDF** (any software), with one final design on each page:

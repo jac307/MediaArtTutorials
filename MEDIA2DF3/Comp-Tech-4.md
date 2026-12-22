@@ -276,7 +276,7 @@ Make corrections before saving the final versions.
 3. Keep the layers when Photoshop warns that they will increase the file size. **Do not select Discard Layers and Save a Copy.**
 4. Reopen each saved TIFF in Photoshop. Confirm that the appearance is correct and that the image layers, masks, and adjustments remain editable.
 
-Save the original photographs separately. Keep their camera-native format and metadata; do not export edited copies as originals.
+<iframe src="https://www.iorad.com/player/2807781/Adobe-Photoshop--Save-file-as-TIFF?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 </div>
 </details>
@@ -288,7 +288,7 @@ Save the original photographs separately. Keep their camera-native format and me
 <details class="tutorial-section" id="present-and-save-the-photomontages">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Stage 3: Presentation Document</span>
-    <span class="section-description">Save Photomontages as JPEGS, present the finished works and explain the form–concept connection.</span>
+    <span class="section-description">Save Photomontages as JPEGs, present the finished works and explain the form–concept connection.</span>
   </summary>
 
 <div class="section-content" markdown="1">
@@ -303,6 +303,8 @@ Export a **JPEG copy of each finished photomontage** to place in your presentati
 4. Click **Export** and save using the same filename with the **`.jpg`** extension.
 
 Use these JPEG copies in your presentation. **Keep and submit the layered TIFFs separately**, as required. JPEGs do not preserve editable layers.
+
+<iframe src="https://www.iorad.com/player/2807782/Adobe-Photoshop--Export-as-JPEG?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 ---
 
