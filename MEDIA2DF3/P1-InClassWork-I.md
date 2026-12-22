@@ -214,10 +214,6 @@ Each group must create **one shared Project 1 planning document in Adobe InDesig
 
 The document will continue to be updated throughout the project.
 
-![Student planning document showing concept development, sketches, measurements, and the cutting layout](imgs/P1_WIP1.jpg)
-
-> *Example of a work-in-progress planning document from a previous Project 1 student group, showing how sketches, written explanations, measurements, and material planning can be presented together.*
-
 ##### Document setup
 
 Use:
@@ -232,6 +228,10 @@ Use:
 <iframe title="Introduction to Adobe InDesign" src="https://www.iorad.com/player/2776270/InDesign---Introduction?iframeHash=mobilequick-1&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 > **Warning:** Images placed in an InDesign document are usually linked to their original file location. If you move, rename, or delete a linked image, InDesign may no longer be able to find it. You may see a low-resolution preview and a Missing Link warning. You will need to relink the image to its new location.
+
+![Student planning document showing concept development, sketches, measurements, and the cutting layout](imgs/P1_WIP1.jpg)
+
+> *Example of a work-in-progress planning document from a previous Project 1 student group, showing how sketches, written explanations, measurements, and material planning can be presented together.*
 
 The planning PDF is not simply a collection of notes and sketches. It must be a **designed document**.
 
