@@ -203,15 +203,34 @@ Create **one Photoshop document for each composition**:
 
 Use images with enough detail for their final size. Check them at **100% zoom** for unwanted pixelation or blur.
 
-### <span class="step-label">Work with editable layers</span>
+---
 
-- Use **File → Place Embedded** to add source images as embedded Smart Objects.
-- Keep source images on separate, clearly named layers.
-- Use **layer masks** to hide and reveal areas while preserving the image.
-- Use **adjustment layers** for colour and tonal changes.
-- Keep the image layers, masks, and adjustments editable throughout the process.
+### <span class="step-label">Construct original, editable artwork</span>
 
-See Adobe's [non-destructive editing guide](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/create-layer-compositions/non-destructive-editing-techniques.html){:target="_blank" rel="noopener noreferrer"} for further guidance.
+Review the **tutorials in the viewer below** for techniques you can apply to your photomontages, including:
+
+- **Selections and cutouts:** Use the Pen Tool, selection tools, and layer masks to isolate subjects and refine image edges.
+- **Collage construction:** Move, resize, rotate, and layer image fragments to create meaningful relationships.
+- **Non-destructive adjustments:** Modify colour, contrast, brightness, or black-and-white values using editable adjustment layers.
+- **Image blending:** Experiment with masks, blending modes, opacity, and layer order to merge images and develop visual metaphors.
+
+Choose techniques that support your **concept and the required approach for each composition**. Adapt the processes to your own photographs and source images.
+
+Keep images on **separate, clearly named layers**. Preserve your source images with **layer masks and adjustment layers**, and save the final compositions as **TIFFs with editable layers**.
+
+<iframe
+  src="tutorials/techIV-tutorial-viewer.html"
+  title="Composition Techniques IV: Photoshop tutorials"
+  width="100%"
+  height="720"
+  style="border: 0;"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
+
+![Illustrator technique examples from Tamaken Design](imgs/Tamaken.png)
+
+For optional graphic elements, explore the image and video tutorials by [Tamaken Design](https://www.instagram.com/tamaken_design/){:target="_blank" rel="noopener noreferrer"}. These **Illustrator examples** can help you develop shapes, patterns, gradients, and transformations to incorporate into your Photoshop compositions.
 
 ---
 
@@ -239,40 +258,6 @@ Create a photomontage in which images merge into a hybrid subject or scene. Resp
 
 Experiment with the layer order and blending settings, then refine the combination that communicates your idea most clearly.
 
-<!-- SUPPORTING TUTORIALS: COLLAGE, SELECTIONS, AND BLENDING -->
-<details class="tutorial-section" id="photomontage-photoshop-tutorials">
-  <summary>
-    <span class="section-title" role="heading" aria-level="3">Photoshop tutorials</span>
-    <span class="section-description">Review collage construction, precise selections, and double-exposure techniques as needed.</span>
-  </summary>
-
-<div class="section-content" markdown="1">
-
-Use these demonstrations to practise **selections, masks, transformations, layering, and blending**. Adapt the processes to your own images and concepts.
-
-#### Collage construction
-
-<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
-  <iframe src="https://www.youtube.com/embed/5j9_ywshuDw" title="Beginner's Guide to Photoshop Collages" width="560" height="315" style="width: 100%; height: 100%; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-[Open the collage tutorial](https://www.youtube.com/watch?v=5j9_ywshuDw){:target="_blank" rel="noopener noreferrer"}
-
-#### Pen Tool and selections
-
-<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
-  <iframe src="https://www.youtube.com/embed/VsSjXNOE7NM" title="Master the Pen Tool in Under 8 Minutes in Photoshop" width="560" height="315" style="width: 100%; height: 100%; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-[Open the Pen Tool tutorial](https://www.youtube.com/watch?v=VsSjXNOE7NM){:target="_blank" rel="noopener noreferrer"}
-
-#### Double exposure and blending
-
-<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
-  <iframe src="https://www.youtube.com/embed/fts5PKVXzIg" title="How to Make a Double Exposure Effect in Adobe Photoshop" width="560" height="315" style="width: 100%; height: 100%; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-[Open the double-exposure tutorial](https://www.youtube.com/watch?v=fts5PKVXzIg){:target="_blank" rel="noopener noreferrer"}
 
 </div>
 </details>
