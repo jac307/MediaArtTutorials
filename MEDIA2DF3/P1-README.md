@@ -9,8 +9,6 @@
   </figcaption>
 </figure>
 
-> **Note:** The first two examples demonstrate **structural gradation through changes in size**, but do not demonstrate **colour gradation**. Use them as references for structure; your sculpture must also include the required colour gradation.
-
 ## Overview
 
 Work in **groups of three students** to design and construct a **three-dimensional composition from two-dimensional vector shapes**.
