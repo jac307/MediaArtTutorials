@@ -636,6 +636,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
 
 These examples illustrate the three **design formats**. Apply **your selected visual style** when developing your own connected designs.
 
+---
+
 ### Logo
 
 A logo identifies an organization, project, event, product, or service through a clear and recognizable visual mark.
