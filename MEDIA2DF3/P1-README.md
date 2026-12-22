@@ -31,6 +31,94 @@ Group members may divide research, sketching, digital production, documentation,
 
 ---
 
+## Project stages
+
+- [Part 1 — In-Class Work I: Brainstorm, sketch, and prepare laser-cut files](P1-InClassWork-I.md)
+- [Part 2 — In-Class Work II: Plan colour and begin production](P1-InClassWork-II.md)
+- [Final submission: Assembly, exhibition, and documentation](P1-Final-Submission.md)
+
+---
+
+<!-- REQUIRED MATERIALS: GROUPS OF THREE; ONE WOOD SHEET PER GROUP -->
+<details class="tutorial-section" id="required-materials-for-project-1">
+  <summary>
+    <span class="section-title" role="heading" aria-level="2">Required materials for Project 1</span>
+    <span class="section-description">Review the supplied materials, shared purchases, and two paint options for a group of three.</span>
+  </summary>
+
+<div class="section-content" markdown="1">
+
+### <span class="step-label">Materials charged through McMaster</span>
+
+Estimated cost: **$10 CAD per student**, charged through McMaster accounts. This includes:
+
+- **Fine-grit sandpaper** for Project 1.
+- **One birchwood sheet per group**, **24 × 12 in and 0.3 in thick**, for Project 1.
+- **High-quality paper and printing** for Project 2.
+
+**The base and all sculpture components must come from the same sheet.** Account for both when planning the cutting layout.
+
+---
+
+### <span class="step-label">Materials purchased by each group</span>
+
+Each **group of three** must provide one shared set of materials:
+
+| Material | Requirement |
+|---|---|
+| **Acrylic brushes** | **Mid-range, semi-professional brushes designed for acrylic paint**. Choose brushes that hold their shape and apply smooth, even coats to wood. |
+| **Glue brush** | One small, inexpensive brush for applying glue |
+| **Paint storage** | **15 small, individually resealable paint containers per group**. Two groups may split a [30-container Bead Landing organizer](https://canada.michaels.com/product/30-container-bead-organizer-by-bead-landing-10164848){:target="_blank" rel="noopener noreferrer"}, keeping 15 containers each. |
+| **Wood glue** | One small bottle suitable for assembling the wooden components |
+| **Acrylic paint** | Choose **Option 1 or Option 2** below |
+
+Use existing suitable materials where possible. Coordinate purchases within your group and check current prices before buying. **The McMaster materials charge does not cover these group purchases.**
+
+### <span class="step-label">Choose a paint option</span>
+
+![Examples from previous Composition Techniques V activities](imgs/Paint.avif)
+
+Both options must provide **white, black, and primary colours suited to your planned palette**. White is used for base coats and mixing lighter colours.
+
+> **Your MUST work with Primary Colours only**
+
+<!-- PAINT OPTION 1: SEPARATE BOTTLES -->
+#### Option 1 — Separate paint bottles or tubes
+
+Purchase:
+
+- **White:** One **8.45 oz bottle or tube**, approximately **250 mL**.
+- **Black:** One **4 oz bottle or tube**, approximately **118 mL**.
+- **At least two primary colours:** Red, blue, and/or yellow, each in a **4 oz bottle or tube**, approximately **118 mL**.
+
+Select the primary colours according to the hues needed for your group's colour gradation. Suitable paint ranges include **[Liquitex BASICS](https://www.michaels.com/search?q=Liquitex%C2%AE%20BASICS){:target="_blank" rel="noopener noreferrer"}** and **[Artist's Loft](https://www.michaels.com/search?q=Artist%27s%20Loft){:target="_blank" rel="noopener noreferrer"}**, or equivalents with comparable coverage and handling.
+
+<!-- PAINT OPTION 2: SMALL COLOUR SET PLUS EXTRA WHITE -->
+#### Option 2 — Introductory colour set plus extra white
+
+As an alternative, purchase:
+
+- **One [Liquitex BASICS Acrylic 6 Colour Introductory Paint Set](https://canada.michaels.com/product/liquitex-basics-acrylic-6-colour-introductory-paint-set-10162591){:target="_blank" rel="noopener noreferrer"}**, containing six **22 mL tubes**: primary red, primary blue, primary yellow, phthalocyanine green, Mars black, and titanium white.
+- **One additional white bottle or tube:** **8.45 oz**, approximately **250 mL**.
+
+For the smaller sculpture made from one shared wood sheet, this set plus extra white is a **reasonable starting quantity for a group of three**, using thin, even coats. The set's small white tube alone is unlikely to cover base coating and colour mixing.
+
+> **Review your colour plan before purchasing.** Groups using one colour over large areas or making many coats may need an additional tube of that colour. Keep mixed paints in sealed containers to reduce drying and waste.
+
+### <span class="step-label">Purchasing options</span>
+
+Materials may be purchased from:
+
+- [Michaels](https://canada.michaels.com/){:target="_blank" rel="noopener noreferrer"}.
+- [Mixed Media Art Shop](https://v2.mixedmediahamilton.com/){:target="_blank" rel="noopener noreferrer"}, **1058 King St W, Hamilton**.
+
+Examples of suitable tools include **Simply Simmons** or **Royal & Langnickel** acrylic brushes and a **Bead Landing organizer with individual paint-storage pots**. Equivalent products are acceptable when they meet the stated requirements.
+
+</div>
+</details>
+
+---
+
 ## Required SOTA training and laser-cutting appointment
 
 Laser production will take place through the **School of the Arts (SOTA)**. Complete the following steps in order.
@@ -61,99 +149,6 @@ Once your final files are approved, use the [SOTA studio booking system](https:/
 Choose **TSH 110 — Laser Cutter / Engraver**.
 
 Coordinate the appointment with your group and allow time afterward for sanding, painting, drying, and assembly. Check **Avenue to Learn** for file-review instructions, production updates, and deadlines.
-
----
-
-## Project stages
-
-- [Part 1 — In-Class Work I: Brainstorm, sketch, and prepare laser-cut files](P1-InClassWork-I.md)
-- [Part 2 — In-Class Work II: Plan colour and begin production](P1-InClassWork-II.md)
-- [Final submission: Assembly, exhibition, and documentation](P1-Final-Submission.md)
-
----
-
-<!-- REQUIRED MATERIALS: GROUPS OF THREE; ONE WOOD SHEET PER GROUP -->
-<details class="tutorial-section" id="required-materials-for-project-1">
-  <summary>
-    <span class="section-title" role="heading" aria-level="2">Required materials for Project 1</span>
-    <span class="section-description">Review the supplied materials, shared purchases, and two paint options for a group of three.</span>
-  </summary>
-
-<div class="section-content" markdown="1">
-
-### <span class="step-label">Materials charged through McMaster</span>
-
-Estimated cost: **$10 CAD per student**, charged through McMaster accounts. This includes:
-
-- **Fine-grit sandpaper** for Project 1.
-- **One birchwood sheet per group**, **24 × 12 in and 0.3 in thick**, for Project 1.
-- **High-quality paper and printing** for Project 2.
-
-**The base and all sculpture components must come from the same sheet.** Account for both when planning the cutting layout.
-
-### <span class="step-label">Materials purchased by each group</span>
-
-Each **group of three** must provide one shared set of materials:
-
-| Material | Requirement |
-|---|---|
-| **Acrylic brushes** | Suitable brushes for the members assigned to painting; choose brushes that can apply smooth, even coats to wood |
-| **Glue brush** | One small, inexpensive brush for applying glue |
-| **Paint storage** | At least **15 small resealable paint containers**, or an equivalent organizer with individually sealable containers |
-| **Wood glue** | One small bottle suitable for assembling the wooden components |
-| **Acrylic paint** | Choose **Option 1 or Option 2** below |
-
-Use existing suitable materials where possible. Coordinate purchases within your group and check current prices before buying. **The McMaster materials charge does not cover these group purchases.**
-
-### <span class="step-label">Choose a paint option</span>
-
-Both options must provide **white, black, and primary colours suited to your planned palette**. White is used for base coats and mixing lighter colours.
-
-<!-- PAINT OPTION 1: SEPARATE BOTTLES -->
-#### Option 1 — Separate paint bottles or tubes
-
-Purchase:
-
-- **White:** One **8.45 oz bottle or tube**, approximately **250 mL**.
-- **Black:** One **4 oz bottle or tube**, approximately **118 mL**.
-- **At least two primary colours:** Red, blue, and/or yellow, each in a **4 oz bottle or tube**, approximately **118 mL**.
-
-Select the primary colours according to the hues needed for your group's colour gradation. Suitable paint ranges include **Liquitex BASICS** and **Artist's Loft**, or equivalents with comparable coverage and handling.
-
-<!-- PAINT OPTION 2: SMALL COLOUR SET PLUS EXTRA WHITE -->
-#### Option 2 — Introductory colour set plus extra white
-
-As an alternative, purchase:
-
-- **One [Liquitex BASICS Acrylic 6 Colour Introductory Paint Set](https://canada.michaels.com/product/liquitex-basics-acrylic-6-colour-introductory-paint-set-10162591){:target="_blank" rel="noopener noreferrer"}**, containing six **22 mL tubes**: primary red, primary blue, primary yellow, phthalocyanine green, Mars black, and titanium white.
-- **One additional white bottle or tube:** **8.45 oz**, approximately **250 mL**.
-
-For the smaller sculpture made from one shared wood sheet, this set plus extra white is a **reasonable starting quantity for a group of three**, using thin, even coats. The set's small white tube alone is unlikely to cover base coating and colour mixing.
-
-**Review your colour plan before purchasing.** Groups using one colour over large areas or making many coats may need an additional tube of that colour. Keep mixed paints in sealed containers to reduce drying and waste.
-
-### <span class="step-label">Purchasing options</span>
-
-Materials may be purchased from:
-
-- [Michaels](https://canada.michaels.com/){:target="_blank" rel="noopener noreferrer"}.
-- [Mixed Media Art Shop](https://v2.mixedmediahamilton.com/){:target="_blank" rel="noopener noreferrer"}, **1058 King St W, Hamilton**.
-
-Examples of suitable tools include **Simply Simmons** or **Royal & Langnickel** acrylic brushes and a **Bead Landing organizer with individual paint-storage pots**. Equivalent products are acceptable when they meet the stated requirements.
-
-Prices and availability vary. Buy the required sizes rather than relying on product photographs or package appearance.
-
-### <span class="step-label">Materials checklist</span>
-
-- [ ] The group has planned **the base and all shapes within one wood sheet**.
-- [ ] Suitable painting brushes and one inexpensive glue brush are available.
-- [ ] At least **15 resealable paint containers** are available.
-- [ ] The group has wood glue.
-- [ ] The group has a **250 mL bottle or tube of white** and the black and colour paints specified in the chosen option.
-- [ ] The paint quantities suit the group's colour plan and reduced sculpture size.
-
-</div>
-</details>
 
 ---
 
