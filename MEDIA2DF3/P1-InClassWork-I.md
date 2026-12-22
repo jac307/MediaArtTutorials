@@ -214,6 +214,10 @@ Each group must create **one shared Project 1 planning document in Adobe InDesig
 
 The document will continue to be updated throughout the project.
 
+![Student planning document showing concept development, sketches, measurements, and the cutting layout](imgs/P1_WIP1.jpg)
+
+> *Example of a work-in-progress planning document from a previous Project 1 student group, showing how sketches, written explanations, measurements, and material planning can be presented together.*
+
 ##### Document setup
 
 Use:
