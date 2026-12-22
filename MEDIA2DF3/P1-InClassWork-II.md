@@ -4,7 +4,7 @@
 
 # P1 – In-Class Work II: Colour Planning, Palette Testing & Production
 
-*Group project — four students per group*
+*Group project — three students per group*
 
 <figure style="width: 80%; margin: auto;">
   <img src="imgs/33.png" style="width: 100%; height: auto;" alt="Examples related to colour planning and production for layered wooden sculptures">
@@ -15,48 +15,79 @@
 
 ---
 
-> You must have completed and submitted the **two 24 × 12 in Inkscape production files** from Part 1 before attending your scheduled laser-cutting session.
+> **Before laser cutting, complete the SOTA training and obtain the professor's approval of your single 24 × 12 in SVG from Part 1.** Your group must book and complete laser cutting **outside scheduled class time**. See the [Project 1 Overview](P1-README.md) for training and booking instructions.
 
 ## Goal
 
 During Part 2, your group will develop and test the **colour system** for Project 1 while moving into physical production.
 
-Your colour decisions should build directly on concepts explored in **Composition Techniques II**, including:
+**Colour gradation is required.** Apply a clearly visible progression through several mixed colours across a **main sequence of repeated planes**.
 
-- Colour schemes
-- Colour contrast
-- Colour perspective
-- Colour gradation
-- Colour proportioning
-- Dominant, secondary, and accent colours
+> Other sections, including the base or supporting forms, may use individual colours from your palette. These areas should support the complete colour plan.
 
+<!-- 
+/////////////////
+CONCEPTS FROM LECTURES
+/////////////////
+-->
 
-Colour should also respond to the formal decisions established during **Composition Techniques I**, including repetition, variation, structure, space, texture, concentration, radiation, contrast, and surface activity.
+<details class="tutorial-section" id="review-and-apply-previous-design-concepts">
+  <summary>
+    <span class="section-title" role="heading" aria-level="2">Concepts from the lectures</span>
+    <span class="section-description">Review the formal, spatial, textural, and colour concepts from Composition Techniques I and II.</span>
+  </summary>
 
-> Colour should support the structure and concept of the composition rather than function as decoration added at the end.
+<div class="section-content" markdown="1">
 
-## Accessibility and learning support
+Use these concepts and the lecture slides to guide your group's planning and design decisions.
 
-- The written instructions contain the required steps. In-class demonstrations provide additional support.
-- Divide colour planning, paint mixing, scanning, digital documentation, laser production, sanding, and painting responsibilities across the group. Record each student’s contributions.
-- You may use colour-identification tools, numerical colour values, zoom, screen magnification, adapted input devices, or other assistive technology.
-- Do not rely on colour names or colour perception alone. Record mixing information and use labels or numerical values when they help identify the palette.
-- If colour perception, paint mixing, sanding, lifting, laser production, or another required process creates an access barrier, contact the instructor early to arrange an equivalent role or method that meets the same learning outcomes and makerspace safety requirements.
-- Make the updated planning PDF text-based where possible, with readable type, strong contrast, descriptive headings, and a logical reading order.
+### Composition Techniques I
 
-## Complete the activity in four stages
+- [Composition Techniques I — Part 1](Comp-Tech-1-Part1.md)
+- [Composition Techniques I — Part 2](Comp-Tech-1-Part2.md)
+
+Consider how your structure applies:
+
+- **Form:** Interrelationships of Form; Dot, Line, Plane, and Mass.
+- **Repetition and variation:** Repetition arrangements, Similarity, Gradation, Anomaly, Concentration, and Radiation.
+- **Visual relationships:** Contrast, Space, and Texture.
+- **Structure:** Grids and structural organization.
+- **Form and space:** Surface Activity, Breaking Space, and Arranging Form.
+
+> Translate these ideas from a **two-dimensional composition into a three-dimensional physical structure**.
+
+### Composition Techniques II
+
+Review [Composition Techniques II](Comp-Tech-2.md) for:
+
+- Colour schemes.
+- Colour contrast and perspective.
+- Colour gradation.
+- Colour proportioning.
+- Relationships between dominant, secondary, and accent colours.
+
+> Colour will be developed in **Part 2**. During Part 1, focus on a strong structure that can support the planned colour application.
+
+Apply these concepts where they support the complete composition. You do not need to force every principle into every individual shape.
+
+</div>
+</details>
+
+---
+
+## Complete the activity in two stages
 
 Complete the following stages in order.
 
 <!-- 
 /////////////////
-SECTION 1
+STAGE 1
 /////////////////
 -->
 
 <details class="tutorial-section" id="sketch-and-plan-the-colour-approach">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 1: Sketch and plan the colour approach</span>
+    <span class="section-title" role="heading" aria-level="2">Stage 1: Sketch and plan the colour approach</span>
     <span class="section-description">
       Develop the colour system and add the new planning material to your existing Adobe InDesign document.
     </span>
@@ -68,9 +99,9 @@ Reopen the **Adobe InDesign planning document** developed during Part 1.
 
 Before mixing paint, your group must decide how colour will operate across the complete three-dimensional composition.
 
-#### Develop the colour approach
+---
 
-+ [Composition Techniques II](Comp-Tech-2.md)
+### <span class="step-label">1.</span>Develop the colour approach
 
 Consider:
 
@@ -88,11 +119,30 @@ Consider:
 - Relationship between colour and the base
 - Visual movement across the complete structure
 
-Your colour approach should respond to the **shape, scale, placement, repetition, hierarchy, and spatial organization** already established in Part 1.
+> Your colour approach should respond to the **shape, scale, placement, repetition, hierarchy, and spatial organization** established in Part 1.
+
+---
+
+### <span class="step-label">2.</span>Plan the required colour gradation
+
+Identify:
+
+1. **Where the gradation will appear** on a main sequence of repeated planes.
+2. Its **starting colour, ending colour, and direction** through the structure.
+3. The **intermediate mixtures** that will make the transition gradual.
+4. Which other sections will use **individual colours**, and how these relate to the gradation.
+
+Make the progression clear in your coloured sketch or mockup, and label the order of the painted planes.
 
 > Do not simply assign unrelated colours to individual pieces. The complete composition should use an intentional and cohesive colour system.
 
-#### Add colour planning to the InDesign document
+---
+
+### <span class="step-label">3.</span>Add colour planning to the InDesign document
+
+![Student colour-planning document showing palette, colour distribution, and proportion estimates](imgs/P1-Colour-Planning-Example.jpg)
+
+*Example of colour-planning pages from a previous student project. Use this as a reference for presenting your palette, coloured sketches, and colour proportions. Your plan must clearly show the required colour gradation.*
 
 Add a new **Colour Approach** section to your existing Project 1 planning document.
 
@@ -105,7 +155,7 @@ Include:
    - Identify the colour relationship or system you intend to use.
 
 3. **Colour sketches**
-   - Add coloured sketches or digital mockups showing how colour will move across the complete structure.
+   - Show the complete sculpture, including the **required gradation**, its direction, and the order of the intermediate colours. Also show areas painted in individual colours.
 
 4. **Colour proportioning**
    - Identify the intended dominant, secondary, and accent colour relationships.
@@ -114,7 +164,7 @@ Include:
    - Explain how colour relates to repetition, variation, depth, hierarchy, texture, and spatial organization.
 
 6. **Colour distribution**
-   - Clearly show which areas or pieces will receive each colour or colour range.
+   - Map each colour or mixture to its intended pieces. Clearly identify **the sequence forming the gradation** and any sections using individual colours.
 
 > The new colour pages must follow the same **visual system, typography, hierarchy, margins, and layout** established in the original InDesign document.
 
@@ -122,20 +172,20 @@ Re-export the complete updated document as:
 
 `Group-#-Project1-Design.pdf`
 
-You will **resubmit the complete document**, including both the original Part 1 planning and the new colour-planning section.
+> You will **resubmit the complete document**, including both the original Part 1 planning and the new colour-planning section.
 
 </div>
 </details>
 
 <!-- 
 /////////////////
-SECTION 2
+STAGE 2
 /////////////////
 -->
 
 <details class="tutorial-section" id="mix-test-scan-and-submit-the-physical-colour-palette">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 2: Mix, test, scan, and submit the physical colour palette</span>
+    <span class="section-title" role="heading" aria-level="2">Stage 2: Mix, test, scan, and submit the physical colour palette</span>
     <span class="section-description">
       Hand-mix the planned colours, test them on the provided worksheet, and submit the scanned palette for feedback before painting the final pieces.
     </span>
@@ -143,24 +193,19 @@ SECTION 2
 
 <div class="section-content" markdown="1">
 
+### <span class="step-label">Step 1: Create/Mix Colors</span>
+
 After completing the colour plan, begin testing the palette using acrylic paint.
 
 The instructor will provide each group with a printed copy of the [P1 – Colour Palette worksheet (PDF)](imgs/P1-Colour-Palette-Proportion-Plan.pdf). The linked digital copy is also available for reference.
 
 Your group must **hand-mix the colours and paint directly onto the worksheet** to create a physical record of the proposed palette.
 
-#### Allowed paints
+#### Paint materials
 
-All colours must be mixed using:
+Use one of the paint options in the [Project 1 materials list](P1-README.md#required-materials-for-project-1). Mix your palette using the available **primary colours, white, and black**. The green included in the approved introductory set may also be used.
 
-- Red
-- Yellow
-- Blue
-- White
-- Black
-
-
-> Do not use additional pre-mixed colours.
+**Hand-mix the intermediate colours for your gradation.** A set of ready-made colours alone does not replace this mixing and testing process.
 
 #### Colour mixing
 
@@ -177,30 +222,35 @@ Consider:
 - Colour proportioning
 - Dominant, secondary, and accent relationships
 
-
 Mix **small test quantities first**.
 
 > At this stage, you are testing the palette. Do not mix the full quantity of paint required for the final sculpture until the palette has received feedback.
 
 Paint the proposed colours directly into the boxes on the provided worksheet.
 
-Apply the paint evenly so the worksheet provides an accurate representation of how the colours may appear on the birchwood.
+- Arrange the **gradation mixtures in order**, from the starting colour through the intermediate stages to the ending colour.
+- Label each stage and identify where it will appear on the sculpture.
+- Record colours for other sections separately, so the required progression is easy to identify.
+- Keep mixing notes so you can reproduce each colour.
 
-Keep notes about how each colour was mixed so that you can reproduce it later.
+Apply even coats and **let the paint dry before comparing the colours**. Check that adjacent stages form a gradual progression, and refine any unintended jumps.
 
-#### Scan and submit the palette
+---
 
-Once the physical palette worksheet is complete, **scan it in colour**.
+### <span class="step-label">Step 2: Photograph and submit the palette</span>
 
-##### Scan requirements
+Once the worksheet is complete and the paint is **fully dry**, take a clear **colour photograph**.
 
-- Use a scanner
-- Scan in **colour**
-- Minimum resolution: **300 PPI**
-- Do not apply filters or colour adjustments
-- Export as a **PDF**
+#### Photograph requirements
 
-Save the scanned worksheet as:
+- Place the worksheet flat under **even, neutral lighting**, such as indirect daylight.
+- Avoid direct sunlight, strong shadows, flash reflections, and coloured lighting that changes the appearance of the paint.
+- Hold the camera **directly above and parallel to the worksheet**.
+- Use the highest available image resolution. Keep all swatches and labels sharp and readable.
+- Crop to the worksheet’s edges without removing any information.
+- **Do not apply filters or colour adjustments.** Retake the photograph if the colours appear noticeably distorted by the lighting.
+
+Export the photograph as a **PDF**, saved as:
 
 `Group-#-ColourPalette.pdf`
 
@@ -209,166 +259,10 @@ Submit:
 1. `Group-#-Project1-Design.pdf`
 2. `Group-#-ColourPalette.pdf`
 
-> **Do not paint your final birchwood pieces until you receive feedback from the instructor on the colour palette.**
-
-#### After receiving feedback
-
-If the palette is approved, you may proceed to final colour production.
-
-If changes are requested:
-
-1. Adjust the colour approach.
-2. Re-mix the affected colours.
-3. **Redo the physical palette worksheet as required.**
-4. Scan the revised palette.
-5. Submit or show the revised version as instructed.
-6. Wait for confirmation before applying the final colours to the project.
-
-> Feedback on the palette is part of the design process. Your first palette should be treated as a **test and prototype**, not automatically as the final colour solution.
+> **The palette must show the planned colour gradation. Do not apply the final colours to your birchwood pieces until the professor has reviewed and approved the palette.**
 
 </div>
 </details>
-
-<!-- 
-/////////////////
-SECTION 3
-/////////////////
--->
-
-<details class="tutorial-section" id="schedule-laser-cut-and-prepare-the-birchwood-pieces">
-  <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 3: Schedule, laser cut, and prepare the birchwood pieces</span>
-    <span class="section-description">
-      Schedule a production session at the Thode Makerspace, complete the laser cutting and engraving, and prepare the birchwood pieces for painting.
-    </span>
-  </summary>
-
-<div class="section-content" markdown="1">
-
-In parallel with the colour-planning activities, each group must schedule a **laser-cutting session with the professor at the Thode Makerspace**.
-
-Available appointment options will be posted on **Avenue to Learn**.
-
-#### Schedule the session
-
-Your group must:
-
-1. Select one of the available appointment times.
-2. Confirm the appointment.
-3. If revisions were requested after Part 1 feedback, **upload the updated Inkscape files to Avenue to Learn (Part 1 Submission Folder) at least one day before your scheduled laser-cutting session**.
-4. Arrive at the Thode Makerspace at the scheduled time.
-5. Complete the laser cutting and engraving with the instructor.
-
-> Your Inkscape files must be fully prepared before the session. File preparation is assessed, so corrections to measurements, cutting or engraving settings, paths, or layout during the session will affect the grade for this component.
-
-The instructor will check:
-
-- Cutting and engraving settings
-- Measurements
-- Material organization
-- Use of the two birchwood sheets
-- **Arrival on time**
-- Participation during production
-
-> Attendance at the scheduled session is required. If an approved circumstance or access barrier affects attendance, contact the instructor as early as possible to arrange an alternative session or equivalent participation plan.
-> Groups that miss their scheduled appointment without an approved alternative must follow **Thode Makerspace procedures** and book a new session directly through the **Thode Makerspace website**.
-
-#### Laser cutting and engraving
-
-During your scheduled session, laser cut and engrave the components using the two approved Inkscape files.
-
-Carefully collect and organize all components, including:
-
-- Base
-- Repeated planes
-- Connectors
-- Supports
-- Small components
-
-Keep the pieces organized so that you can identify their intended position in the final composition.
-
-#### Surface preparation
-
-After laser cutting:
-
-1. Use **fine-grit sandpaper** to lightly sand the pieces.
-2. Remove splinters and rough edges.
-3. Remove excessive burn residue where appropriate.
-4. Clean dust from the surfaces.
-5. Keep the engraved areas clearly visible.
-
-> **Do not apply the final colour palette until you have received feedback on the submitted palette worksheet.**
-
-</div>
-</details>
-
-<!-- 
-/////////////////
-SECTION 4
-/////////////////
--->
-
-<details class="tutorial-section" id="apply-the-approved-colour-palette">
-  <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 4: Apply the approved colour palette</span>
-    <span class="section-description">
-      Reproduce the approved palette, prepare the surfaces, and apply the final colour system to the birchwood components.
-    </span>
-  </summary>
-
-<div class="section-content" markdown="1">
-
-Once your palette has been **reviewed and approved**, reproduce the colours in quantities sufficient to complete the final project.
-
-#### Prepare the paint
-
-- Recreate the approved colours carefully.
-- Refer to your physical palette and mixing notes.
-- Mix enough paint for **2–3 thin coats**, plus extra for details and touch-ups.
-- Store mixed colours in the required containers.
-- Keep colours organized throughout the painting process.
-
-#### White base coat
-
-Before applying the final colours:
-
-- Apply a consistent **white base coat** to the areas that will be painted.
-- Allow the base coat to dry completely.
-
-The white base creates a more consistent surface and helps maintain the intended hue, saturation, and value of the final palette.
-
-#### Apply the final colours
-
-> **Do not assemble your sculpture yet.** Assembly is part of the final submission process. First, you must complete the painting of all planes and other components.
-
-- Follow the approved colour plan.
-- Keep brush strokes smooth and consistent.
-- Apply thin, even coats.
-- Allow each coat to dry fully.
-- Maintain clean edges.
-- Preserve the visibility and intentionality of engraved texture.
-- Maintain the planned dominant, secondary, and accent relationships.
-- Refer continuously to the approved palette rather than mixing colours from memory.
-
-> Changes to the approved palette should not be introduced during painting without discussing them with the instructor.
-
-</div>
-</details>
-
----
-
-## Final checklist
-
-- [ ] Our updated planning PDF includes the colour concept, scheme, sketches, mixing plan, colour-and-form explanation, and colour distribution.
-- [ ] We recorded labels or mixing information that make each colour identifiable.
-- [ ] The physical palette uses only red, yellow, blue, white, and black paint.
-- [ ] The colour scan is unfiltered, at least 300 PPI, and saved as a PDF.
-- [ ] We received and addressed the instructor’s palette feedback before final painting.
-- [ ] Our approved Inkscape production files were ready before the laser-cutting session.
-- [ ] The cut pieces are organized, sanded, and free from unsafe splinters or loose debris.
-- [ ] The finished colours follow the approved palette and remain consistent across the pieces.
-- [ ] We opened both submission files and confirmed that their text and images display correctly.
-- [ ] Both filenames follow the required format.
 
 ## Submission
 
@@ -379,16 +273,31 @@ Submit **two digital files per group** for Part 2:
 | Updated Project 1 InDesign planning document | `Group-#-Project1-Design.pdf` |
 | Scanned physical colour palette | `Group-#-ColourPalette.pdf` |
 
-Files that cannot be opened, identified, or accessed may need to be resubmitted and may be considered late. Missing document requirements, incomplete colour planning, incorrect scan specifications, or incomplete revisions will affect the grade.
-
-The following component is **graded in person**:
-
-| Component | Evaluation |
-|---|---|
-| Scheduled laser-cutting session at Thode Makerspace | In-person |
+Files that cannot be opened, identified, or accessed may need to be resubmitted and may be considered late. **Missing or unclear colour gradation**, incomplete planning, incorrect scan specifications, unresolved production-file issues, or incomplete revisions will affect the grade.
 
 > **Do not begin final colour application until the colour palette has received instructor feedback. If revisions are requested, the palette must be corrected and tested again before painting.**
-> Review the Final Submission instructions under [Project 1 Overview](P1-README.md) and complete the final steps.
+
+---
+
+### <span class="step-label">What's next?</span>
+
+#### Arrange laser cutting
+
+Complete the **SOTA training** and obtain the **professor’s approval of your final SVG** before booking through the [SOTA studio booking system](https://bookings.cloud.microsoft/book/StudioArtIAs@mcmaster.ca/?ismsaljsauthenabled){:target="_blank" rel="noopener noreferrer"}. Select **TSH 110 — Laser Cutter / Engraver**.
+
+Your group must arrange and complete laser cutting **outside scheduled class time**.
+
+#### Wait for palette approval
+
+Mix only **small test quantities** until the professor approves your palette. If changes are requested, revise the mixtures, photograph the updated worksheet, and resubmit it as instructed.
+
+**Do not mix the full paint quantities or apply the final colours until the palette is approved.**
+
+#### Read the production and final submission instructions
+
+Read [Production, Assembly, and Final Submission](P1-Final-Submission.md) **now** for surface preparation, painting, assembly, exhibition, and documentation requirements.
+
+Allow enough time for cutting, sanding, painting, drying, and assembly before the deadlines.
 
 ---
 

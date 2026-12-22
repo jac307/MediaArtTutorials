@@ -99,7 +99,7 @@ SECTION 1
 
 <div class="section-content" markdown="1">
 
-#### Develop the group concept
+### <span class="step-label">1.</span>Develop the group concept
 
 Work together to create a three-dimensional composition built from approximately **20–30 two-dimensional planes** organized on a defined base. Size the planes and base together so the entire project fits within **one shared wood sheet**.
 
@@ -120,7 +120,7 @@ The composition should explore:
 
 ---
 
-#### Design the base
+### <span class="step-label">2.</span>Design the base
 
 The composition must include a physical **base**.
 
@@ -149,7 +149,7 @@ Consider:
 
 ---
 
-#### Work within the material limit
+### <span class="step-label">3.</span>Work within the material limit
 
 Each group of **three students** receives:
 
@@ -178,7 +178,7 @@ The outlines may be rough, but the **measurements must be accurate and clearly l
 
 ---
 
-#### Plan engraved texture
+### <span class="step-label">4.</span>Plan engraved texture
 
 Texture must be incorporated into the project through **laser engraving**.
 
@@ -208,13 +208,13 @@ Clearly identify in your sketches:
 
 ---
 
-#### Create the Brainstorming and Design Document
+### <span class="step-label">5.</span>Create the Brainstorming and Design Document
 
 Each group must create **one shared Project 1 planning document in Adobe InDesign**.
 
 The document will continue to be updated throughout the project.
 
-##### Document setup
+#### Document setup
 
 Use:
 
@@ -249,7 +249,7 @@ Pay attention to:
 
 > Your sketches should be placed intentionally and should feel visually integrated with the written information.
 
-##### The document must include
+#### The document must include
 
 1. **Group number and student names**
 2. **Concept statement**
@@ -271,8 +271,7 @@ Pay attention to:
     * Include **one image of the complete 24 × 12 in sheet layout**, showing the base, all planes, connectors, supports, and other structural pieces on the same sheet.
 
 > **Colour will be developed in Part 2.** This stage focuses on the concept, structure, measurements, and cutting layout.
-
-Ask the instructor for feedback before preparing the final laser files.
+> Ask the instructor for feedback before preparing the final laser files.
 
 </div>
 </details>
@@ -425,6 +424,8 @@ Review the **required materials list** under [Project 1 Overview](P1-README.md) 
 ---
 
 ### <span class="step-label">Obtain approval and arrange laser cutting</span>
+
+![Photo Documentation of Laser Cut process from a previous project](imgs/LaserCut.JPG)
 
 1. **Submit the planning PDF and checked SVG** using the filenames below.
 2. **Have the professor review the final files.** Make any requested corrections and re-upload the revised files. The professor must approve the final version and will forward the approved files for production.
