@@ -14,7 +14,7 @@ Apply **at least two Gestalt principles in each design**. You may reuse the same
 
 | Component | Requirement |
 |---|---|
-| Project | One imaginary company, band, event, project, or personal brand with a defined purpose and audience |
+| Project | One imaginary company, band, event, or project, or your own real personal brand, with a defined purpose and audience |
 | Final designs | **One logo, one poster, and one static desktop website homepage** |
 | Visual style | Choose **one** of the ten styles in the reference section |
 | Design principles | Apply **at least two Gestalt principles in each design**. You may reuse the same principles across all three designs, adapting their application to each format. |
@@ -42,7 +42,47 @@ Use these references and the lecture slides while planning and reviewing your wo
 
 The options include historical movements and contemporary visual aesthetics. Use the descriptions as starting points, then identify characteristics supported by your chosen reference images.
 
-<div class="style-review-list">
+<style>
+#review-the-visual-styles .style-review-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+
+#review-the-visual-styles .style-review-grid > .style-review-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+#review-the-visual-styles .style-review-grid .style-review-video,
+#review-the-visual-styles .style-review-grid .style-review-content {
+  flex: none;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+}
+
+#review-the-visual-styles .style-review-grid video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 260px;
+  object-fit: contain;
+}
+
+@media (max-width: 760px) {
+  #review-the-visual-styles .style-review-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+</style>
+
+<div class="style-review-list style-review-grid">
 
 <article class="style-review-row">
   <div class="style-review-video">
@@ -224,7 +264,7 @@ The options include historical movements and contemporary visual aesthetics. Use
 <details class="tutorial-section" id="review-the-gestalt-principles">
   <summary>
     <span class="section-title" role="heading" aria-level="3">Gestalt principles</span>
-    <span class="section-description">Choose two principles that help organize your designs and communicate their purpose.</span>
+    <span class="section-description">Choose at least two principles for each design to organize its elements and communicate its purpose.</span>
   </summary>
 
 <div class="section-content" markdown="1">
@@ -339,6 +379,77 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
 </div>
 </details>
 
+<details class="tutorial-section" id="design-formats-and-references">
+  <summary>
+    <span class="section-title" role="heading" aria-level="2">Design formats and references</span>
+    <span class="section-description">Review the purpose and visual organization of a logo, poster, and website homepage before planning your designs.</span>
+  </summary>
+
+<div class="section-content" markdown="1">
+
+These examples illustrate the three **design formats**. Apply **your selected visual style** when developing your own connected designs.
+
+<div class="format-options-grid">
+
+  <figure class="format-option-card">
+    <h3>Logo</h3>
+    <p>
+      A logo identifies an organization, project, event, product, or service through a clear and recognizable visual mark.
+    </p>
+    <p>
+      It should remain legible at different sizes and communicate through simplified shapes, typography, colour, or symbols. Your logo will also appear on the poster and homepage.
+    </p>
+    <img
+      src="imgs/format-logo-example.webp"
+      alt="Example of a logo designed by Jessica Walsh"
+      loading="lazy"
+    >
+    <figcaption>
+      Example: Logo by <a href="https://andwalsh.com/" target="_blank" rel="noopener noreferrer">Jessica Walsh</a>.
+    </figcaption>
+  </figure>
+
+  <figure class="format-option-card">
+    <h3>Poster</h3>
+    <p>
+      A poster communicates information about an event, campaign, organization, product, or public message within one vertical or horizontal composition.
+    </p>
+    <p>
+      It should establish a clear focal point and guide the viewer through the headline, imagery, supporting information, and practical details. Its message should be easy to identify.
+    </p>
+    <img
+      src="imgs/format-poster-example.jpg"
+      alt="Example of a poster designed by Xu Li"
+      loading="lazy"
+    >
+    <figcaption>
+      Example: Poster by <a href="https://typomania.net/2019/speakers-2019/xu-li/" target="_blank" rel="noopener noreferrer">Xu Li</a>.
+    </figcaption>
+  </figure>
+
+  <figure class="format-option-card">
+    <h3>Website homepage</h3>
+    <p>
+      A website homepage introduces a project and helps visitors understand its purpose, find information, and choose what to do next.
+    </p>
+    <p>
+      It uses navigation, hierarchy, readable text, imagery, and clear grouping to organize content. For this activity, create one static desktop homepage view that shares the visual identity of your logo and poster.
+    </p>
+    <img
+      src="imgs/format-website-example.png"
+      alt="Example of Shantell Martin's website homepage"
+      loading="lazy"
+    >
+    <figcaption>
+      Example: <a href="https://shantellmartin.art/homepage" target="_blank" rel="noopener noreferrer">Shantell Martin’s website homepage</a>.
+    </figcaption>
+  </figure>
+
+</div>
+
+</div>
+</details>
+
 ---
 
 ## Complete the activity in three stages
@@ -354,6 +465,8 @@ Reference images: [Interaction Design Foundation, CC BY-SA 4.0](https://ixdf.org
 Create **one planning document containing the four sections below**.
 
 > **Complete this stage during class and upload your PDF before the end of class to earn the participation and engagement point.** Use class time for research, sketching, discussion, and feedback.
+
+---
 
 ### <span class="step-label">1. Define the project</span>
 
@@ -465,11 +578,21 @@ Create these layers **from top to bottom**:
 
 Lock the Guides layer once it is set up. Keep important text and content within the margin guides.
 
+<iframe
+  src="tutorials/techIII-tutorial-viewer.html"
+  title="Grid tutorials"
+  width="100%"
+  height="720"
+  style="border: 0;"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
+
 > **Technical construction will be graded.** Check document setup, editable objects, alignment, paths, masks, layers, and embedded images throughout the activity.
 
 ---
 
-### <span class="step-label">Create the logo</span>
+### <span class="step-label">1. Create the logo</span>
 
 Design an original **symbol, wordmark, or combination of both** that identifies your imaginary project.
 
@@ -478,7 +601,7 @@ Design an original **symbol, wordmark, or combination of both** that identifies 
 - Check that it remains clear when reduced to the size used on the poster and homepage.
 - Use this logo in both of the other designs.
 
-### <span class="step-label">Create the poster</span>
+### <span class="step-label">2. Create the poster</span>
 
 Design a poster that communicates **one clear message** about the same project.
 
@@ -492,7 +615,7 @@ Include:
 
 Establish a focal point and readable hierarchy. Use the selected style to organize the composition and connect imagery, typography, colour, and spacing.
 
-### <span class="step-label">Create the website homepage</span>
+### <span class="step-label">3. Create the website homepage</span>
 
 Design **one static desktop homepage view** on the 1920 × 1080 px artboard.
 
