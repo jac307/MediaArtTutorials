@@ -29,7 +29,57 @@ Create the vector artwork in **Adobe Illustrator**, then check and finalize the 
 
 The planning document should be **designed and assembled in Adobe InDesign**.
 
-## Complete the activity in four stages
+<!-- 
+/////////////////
+CONCEPTS FROM LECTURES
+/////////////////
+-->
+
+<details class="tutorial-section" id="review-and-apply-previous-design-concepts">
+  <summary>
+    <span class="section-title" role="heading" aria-level="2">Concepts from the lectures</span>
+    <span class="section-description">Review the formal, spatial, textural, and colour concepts from Composition Techniques I and II.</span>
+  </summary>
+
+<div class="section-content" markdown="1">
+
+Use these concepts and the lecture slides to guide your group's planning and design decisions.
+
+### Composition Techniques I
+
+- [Composition Techniques I — Part 1](Comp-Tech-1-Part1.md)
+- [Composition Techniques I — Part 2](Comp-Tech-1-Part2.md)
+
+Consider how your structure applies:
+
+- **Form:** Interrelationships of Form; Dot, Line, Plane, and Mass.
+- **Repetition and variation:** Repetition arrangements, Similarity, Gradation, Anomaly, Concentration, and Radiation.
+- **Visual relationships:** Contrast, Space, and Texture.
+- **Structure:** Grids and structural organization.
+- **Form and space:** Surface Activity, Breaking Space, and Arranging Form.
+
+> Translate these ideas from a **two-dimensional composition into a three-dimensional physical structure**.
+
+### Composition Techniques II
+
+Review [Composition Techniques II](Comp-Tech-2.md) for:
+
+- Colour schemes.
+- Colour contrast and perspective.
+- Colour gradation.
+- Colour proportioning.
+- Relationships between dominant, secondary, and accent colours.
+
+> Colour will be developed in **Part 2**. During Part 1, focus on a strong structure that can support the planned colour application.
+
+Apply these concepts where they support the complete composition. You do not need to force every principle into every individual shape.
+
+</div>
+</details>
+
+---
+
+## Complete the activity in three stages
 
 Complete the following stages in order.
 
@@ -39,71 +89,9 @@ SECTION 1
 /////////////////
 -->
 
-<details class="tutorial-section" id="review-and-apply-previous-design-concepts">
-  <summary>
-    <span class="section-title" role="heading" aria-level="2">Stage 1: Review and apply previous design concepts</span>
-    <span class="section-description">
-      Connect the project to the formal, spatial, textural, and colour concepts developed in Composition Techniques I and II.
-    </span>
-  </summary>
-
-<div class="section-content" markdown="1">
-
-Your group must develop the project using concepts explored throughout **Composition Techniques I and II**.
-
-##### Composition Techniques I
-
-+ [Composition Techniques I - Part 1](Comp-Tech-1-Part1.md)
-+ [Composition Techniques I - Part 2](Comp-Tech-1-Part2.md)
-
-Consider how your structure applies:
-
-- Interrelationships of Form
-- Repetition and repetition arrangements
-- Similarity
-- Gradation
-- Anomaly
-- Concentration
-- Radiation
-- Contrast
-- Space
-- Texture
-- Grid and structural organization
-- Dot, Line, Plane, and Mass
-- Surface Activity
-- Breaking Space
-- Arranging Form
-
-
-Your project should translate these ideas from a **two-dimensional composition into a three-dimensional physical structure**.
-
-##### Composition Techniques II
-
-The final project will also apply:
-
-* Colour schemes
-* Colour contrast
-* Colour perspective
-* Colour gradation
-* Colour proportioning
-* Relationships between dominant, secondary, and accent colours
-
-> Colour will be developed in **Part 2**. During this session (Part 1), concentrate on creating a strong structure that can later support an intentional colour system.
-
-You do not need to force every principle into every individual shape. Instead, the **complete project should demonstrate that your group is intentionally working with the major formal, spatial, textural, and colour concepts developed in Composition Techniques I and II.**
-
-</div>
-</details>
-
-<!-- 
-/////////////////
-SECTION 2
-/////////////////
--->
-
 <details class="tutorial-section" id="brainstorm-sketch-and-prepare-the-concept-document">
   <summary>
-    <span class="section-title" role="heading" aria-level="2">Stage 2: Brainstorm, sketch, and prepare the concept document</span>
+    <span class="section-title" role="heading" aria-level="2">Stage 1: Brainstorm, sketch, and prepare the concept document</span>
     <span class="section-description">
       Develop the structure collaboratively and create a designed InDesign document containing the concept, sketches, measurements, and material planning.
     </span>
@@ -129,6 +117,8 @@ The composition should explore:
 
 
 > Each group member must contribute to the planning. Contributions may include ideas, sketches, measurements, annotations, file preparation, or another approved method.
+
+---
 
 #### Design the base
 
@@ -157,27 +147,36 @@ Consider:
 - Placement of the planes
 - Overall silhouette
 
+---
+
 #### Work within the material limit
 
-Each group of **three students** receives exactly:
+Each group of **three students** receives:
 
-* **One birchwood sheet**
-* **24 × 12 in**
-* **0.3 in thick**
+- **One birchwood sheet**
+- **24 × 12 in**
+- **0.3 in thick**
 
-> **The base and all sculpture components must fit within this one sheet.** Plan the sculpture at the reduced scale required by this material limit.
+> **The base and all sculpture components must fit within this one sheet**, including repeated planes, connectors, supports, and additional structural pieces.
 
-This includes:
+**Define the dimensions before preparing the digital files.** The professor will provide a **24 × 12 in sheet of paper** so your group can plan at the actual cutting size.
 
-* The base
-* All repeated planes
-* Connectors
-* Supports
-* Additional structural pieces
+![Measured cutting layout showing the base, individual components, and their dimensions](imgs/P1-Measured-Cutting-Layout.jpg)
 
-Plan dimensions carefully before preparing the final files.
+*Example of a measured cutting layout showing the base, individual components, and their dimensions.*
 
-> Consider how shapes can be rotated, nested, or reorganized to reduce unused areas while maintaining adequate spacing for laser cutting.
+Use a **ruler and pen** to:
+
+1. Draw a rough layout of the **base and all components at full size (1:1)**. One inch on paper represents one inch of wood.
+2. Label the **width and height of the base and each component**, including connectors and supports. Record all measurements **in inches**.
+3. Check that every piece fits within the paper, leaving the required margins and spacing for laser cutting.
+4. Adjust the dimensions or arrangement before creating the Illustrator file.
+
+The outlines may be rough, but the **measurements must be accurate and clearly labelled**. Use these dimensions when building the digital artwork.
+
+> Rotate, nest, or rearrange shapes to reduce unused space while keeping adequate separation between cutting paths.
+
+---
 
 #### Plan engraved texture
 
