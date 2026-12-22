@@ -794,8 +794,8 @@ Create **one Illustrator file for each design**. Use these settings:
 | Units | Pixels | Inches | Pixels |
 | Artboard size | **1000 × 1000 px** | **11 × 17 in**, vertical, or **17 × 11 in**, horizontal | **1920 × 1080 px**, landscape |
 | Artboards | 1 | 1 | 1 |
-| Bleed | 10 px on all sides | 0.3 in on all sides | 10 px on all sides |
-| Margin guides | 20 px inside each artboard edge | 0.5 in inside each artboard edge | 50 px inside each artboard edge |
+| Bleed | 10 px on all sides | 0.5 in on all sides | 10 px on all sides |
+| Margin guides | 40 px **inside** each artboard edge | 0.5 in **inside** each artboard edge | 30 px **inside** each artboard edge |
 | Colour mode | RGB | RGB | RGB |
 | Raster effects | High, 300 PPI | High, 300 PPI | High, 300 PPI |
 | Working filename | `Lastname-Firstname-CompTech3-Logo.ai` | `Lastname-Firstname-CompTech3-Poster.ai` | `Lastname-Firstname-CompTech3-Website.ai` |
@@ -809,6 +809,8 @@ Create these layers **from top to bottom**:
 | **Background** | Background colours, shapes, patterns, and textures |
 
 Lock the Guides layer once it is set up. Keep important text and content within the margin guides.
+
+<iframe src="https://www.iorad.com/player/2807855/Adobe-Illustrator--Document-Setup-for-Composition-Techniques-III?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
 
 > **Technical construction will be graded.** Check document setup, editable objects, alignment, paths, masks, layers, and embedded images throughout the activity.
 
