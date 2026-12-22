@@ -79,7 +79,7 @@ Apply these concepts where they support the complete composition. You do not nee
 
 ---
 
-## Complete the activity in three stages
+## Complete the activity in two stages
 
 Complete the following stages in order.
 
@@ -279,13 +279,13 @@ Ask the instructor for feedback before preparing the final laser files.
 
 <!-- 
 /////////////////
-SECTION 3
+SECTION 2
 /////////////////
 -->
 
 <details class="tutorial-section" id="learn-the-inkscape-workflow">
   <summary>
-    <span class="section-title" role="heading" aria-level="2">Stage 3: Adobe Illustrator ➔ Inkscape workflow</span>
+    <span class="section-title" role="heading" aria-level="2">Stage 2: Adobe Illustrator ➔ Inkscape workflow</span>
     <span class="section-description">
       Create accurately measured vector shapes in Adobe Illustrator, then open the file in Inkscape to check and prepare the required cutting and engraving settings.
     </span>
@@ -405,26 +405,6 @@ After checking the dimensions and cutting and engraving settings in **Inkscape**
 </div>
 </details>
 
-
-<!-- STAGE 4: PROFESSOR APPROVAL AND LASER CUTTING OUTSIDE CLASS -->
-<details class="tutorial-section" id="approve-files-and-book-laser-cutting">
-  <summary>
-    <span class="section-title" role="heading" aria-level="2">Stage 4: Obtain approval and arrange laser cutting</span>
-    <span class="section-description">Have the final files approved, then book and complete laser cutting through SOTA outside class time.</span>
-  </summary>
-
-<div class="section-content" markdown="1">
-
-1. **Submit the planning PDF and checked SVG** using the filenames below.
-2. **Have the professor review the final files.** Make any requested corrections and re-upload the revised files. The professor must approve the final version and will forward the approved files for production.
-3. **Book your group's laser-cutting appointment** through the [SOTA studio booking system](https://bookings.cloud.microsoft/book/StudioArtIAs@mcmaster.ca/?ismsaljsauthenabled){:target="_blank" rel="noopener noreferrer"}. Select **TSH 110 — Laser Cutter / Engraver**.
-4. **Complete laser cutting outside scheduled class time**, following the studio staff's instructions. Your group is responsible for coordinating the appointment and allowing time for sanding, painting, drying, and assembly.
-
-> **Professor approval is required before laser cutting.** Complete the SOTA training and confirm approval of the final files before booking your appointment.
-
-</div>
-</details>
-
 ---
 
 ## Submission
@@ -441,6 +421,17 @@ Files that cannot be opened, identified, or accessed may need to be resubmitted 
 The professor will provide feedback **1–2 days after the Part 1 submission deadline**. If revisions are required, **correct the SVG and affected planning pages, re-upload the updated files to Avenue to Learn, and obtain final approval before booking laser cutting**.
 
 Review the **required materials list** under [Project 1 Overview](P1-README.md) and bring the required materials to the next class.
+
+---
+
+### <span class="step-label">Obtain approval and arrange laser cutting</span>
+
+1. **Submit the planning PDF and checked SVG** using the filenames below.
+2. **Have the professor review the final files.** Make any requested corrections and re-upload the revised files. The professor must approve the final version and will forward the approved files for production.
+3. **Book your group's laser-cutting appointment** through the [SOTA studio booking system](https://bookings.cloud.microsoft/book/StudioArtIAs@mcmaster.ca/?ismsaljsauthenabled){:target="_blank" rel="noopener noreferrer"}. Select **TSH 110 — Laser Cutter / Engraver**.
+4. **Complete laser cutting outside scheduled class time**, following the studio staff's instructions. Your group is responsible for coordinating the appointment and allowing time for sanding, painting, drying, and assembly.
+
+> **Professor approval is required before laser cutting.** Complete the SOTA training and confirm approval of the final files before booking your appointment.
 
 ---
 
