@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Composition Techniques IV: Photoshop tutorials</title>
+  <title>Project 2: Illustrator tutorials</title>
   <style>
     * { box-sizing: border-box; }
     html { height: 100%; background: #fff; color: #25252b; }
@@ -101,10 +101,10 @@
   </style>
 </head>
 <body>
-  <main class="viewer" aria-label="Composition Techniques IV: Photoshop tutorials" aria-roledescription="carousel">
+  <main class="viewer" aria-label="Project 2: Illustrator tutorials" aria-roledescription="carousel">
     <header class="intro">
-      <h1>Composition Techniques IV: Photoshop tutorials</h1>
-      <p>Use the arrows to choose a tutorial. Apply the techniques to your own images and concepts.</p>
+      <h1>Project 2: Illustrator tutorials</h1>
+      <p>Use the arrows to choose a tutorial. Adapt the techniques to your own animal interpretation.</p>
     </header>
 
     <div class="stage" id="tutorial-stage">
@@ -116,7 +116,7 @@
           <small>Tutorial preview</small>
         </div>
       </section>
-      <iframe class="tutorial-frame" id="tutorial-frame" title="Photoshop tutorial" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
+      <iframe class="tutorial-frame" id="tutorial-frame" title="Illustrator tutorial" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
     </div>
 
     <nav class="controls" aria-label="Choose a tutorial">
@@ -125,7 +125,7 @@
       </button>
       <div class="current" role="status" aria-live="polite" aria-atomic="true">
         <strong id="current-title">Tutorial 1</strong>
-        <span id="tutorial-count">Tutorial 1 of 6</span>
+        <span id="tutorial-count">Tutorial 1 of 8</span>
       </div>
       <button class="next" id="next-tutorial" type="button" aria-label="Next tutorial" aria-controls="tutorial-stage">
         <span class="button-word">Next</span><span class="arrow" aria-hidden="true">&#8594;</span>
@@ -137,12 +137,14 @@
     <noscript>
       <p>JavaScript is required to switch tutorials. Open a tutorial directly:</p>
       <ul>
-        <li><a href="https://www.youtube.com/watch?v=5j9_ywshuDw" target="_blank" rel="noopener noreferrer">Collage Construction in Photoshop</a></li>
-        <li><a href="https://www.youtube.com/watch?v=VsSjXNOE7NM" target="_blank" rel="noopener noreferrer">Pen Tool and Precise Selections</a></li>
-        <li><a href="https://www.youtube.com/watch?v=KyUqVF4hsjw" target="_blank" rel="noopener noreferrer">Select and Mask: Refine Cutout Edges</a></li>
-        <li><a href="https://www.youtube.com/watch?v=fts5PKVXzIg" target="_blank" rel="noopener noreferrer">Double Exposure and Image Blending</a></li>
-        <li><a href="https://www.iorad.com/player/2807321/Adobe-Photoshop--Black-and-White-Textures-and-Image-Blending" target="_blank" rel="noopener noreferrer">Black-and-White Textures and Image Blending</a></li>
-        <li><a href="https://www.iorad.com/player/2807727/Adobe-Photoshop--Colour-Adjustments-and-Image-Blending" target="_blank" rel="noopener noreferrer">Colour Adjustments and Image Blending</a></li>
+        <li><a href="https://www.youtube.com/watch?v=NHivaPFLOps&amp;t=139s" target="_blank" rel="noopener noreferrer">Illustrator Brushes — Andy Tells Things</a></li>
+        <li><a href="https://www.youtube.com/watch?v=XeQo6fT0n_o&amp;t=139s" target="_blank" rel="noopener noreferrer">Illustrator Effects — Andy Tells Things</a></li>
+        <li><a href="https://www.youtube.com/watch?v=qrGHs4d0yt0&amp;t=139s" target="_blank" rel="noopener noreferrer">Grain Texture Without Brushes — T&amp;T Tutorials</a></li>
+        <li><a href="https://www.youtube.com/watch?v=pYU1gSQJ8Qw&amp;t=139s" target="_blank" rel="noopener noreferrer">Adding Texture — Yes I&#x27;m a Designer</a></li>
+        <li><a href="https://www.youtube.com/watch?v=SSPLw84kwq4&amp;t=139s" target="_blank" rel="noopener noreferrer">Blending Modes — IllustratorHow</a></li>
+        <li><a href="https://www.youtube.com/watch?v=CtWyF72r1uM&amp;t=139s" target="_blank" rel="noopener noreferrer">Adding Textures — wot&#x27;n tarnation</a></li>
+        <li><a href="https://www.youtube.com/watch?v=RD5ph4yZ7Xs&amp;t=139s" target="_blank" rel="noopener noreferrer">Fur Effect — Yes I&#x27;m a Designer</a></li>
+        <li><a href="https://www.youtube.com/watch?v=LqMxioRA7_g&amp;t=139s" target="_blank" rel="noopener noreferrer">Realistic 3D Fur — Vector Slate</a></li>
       </ul>
     </noscript>
   </main>
@@ -154,34 +156,44 @@
     */
     const tutorials = [
   {
-    "title": "Collage Construction in Photoshop",
-    "embedUrl": "https://www.youtube.com/embed/5j9_ywshuDw",
-    "tutorialUrl": "https://www.youtube.com/watch?v=5j9_ywshuDw"
+    "title": "Illustrator Brushes — Andy Tells Things",
+    "embedUrl": "https://www.youtube.com/embed/NHivaPFLOps?start=139",
+    "tutorialUrl": "https://www.youtube.com/watch?v=NHivaPFLOps&t=139s"
   },
   {
-    "title": "Pen Tool and Precise Selections",
-    "embedUrl": "https://www.youtube.com/embed/VsSjXNOE7NM",
-    "tutorialUrl": "https://www.youtube.com/watch?v=VsSjXNOE7NM"
+    "title": "Illustrator Effects — Andy Tells Things",
+    "embedUrl": "https://www.youtube.com/embed/XeQo6fT0n_o?start=139",
+    "tutorialUrl": "https://www.youtube.com/watch?v=XeQo6fT0n_o&t=139s"
   },
   {
-    "title": "Select and Mask: Refine Cutout Edges",
-    "embedUrl": "https://www.youtube.com/embed/KyUqVF4hsjw",
-    "tutorialUrl": "https://www.youtube.com/watch?v=KyUqVF4hsjw"
+    "title": "Grain Texture Without Brushes — T&T Tutorials",
+    "embedUrl": "https://www.youtube.com/embed/qrGHs4d0yt0?start=139",
+    "tutorialUrl": "https://www.youtube.com/watch?v=qrGHs4d0yt0&t=139s"
   },
   {
-    "title": "Double Exposure and Image Blending",
-    "embedUrl": "https://www.youtube.com/embed/fts5PKVXzIg",
-    "tutorialUrl": "https://www.youtube.com/watch?v=fts5PKVXzIg"
+    "title": "Adding Texture — Yes I'm a Designer",
+    "embedUrl": "https://www.youtube.com/embed/pYU1gSQJ8Qw?start=139",
+    "tutorialUrl": "https://www.youtube.com/watch?v=pYU1gSQJ8Qw&t=139s"
   },
   {
-    "title": "Black-and-White Textures and Image Blending",
-    "embedUrl": "https://www.iorad.com/player/2807321/Adobe-Photoshop--Black-and-White-Textures-and-Image-Blending?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1",
-    "tutorialUrl": "https://www.iorad.com/player/2807321/Adobe-Photoshop--Black-and-White-Textures-and-Image-Blending"
+    "title": "Blending Modes — IllustratorHow",
+    "embedUrl": "https://www.youtube.com/embed/SSPLw84kwq4?start=139",
+    "tutorialUrl": "https://www.youtube.com/watch?v=SSPLw84kwq4&t=139s"
   },
   {
-    "title": "Colour Adjustments and Image Blending",
-    "embedUrl": "https://www.iorad.com/player/2807727/Adobe-Photoshop--Colour-Adjustments-and-Image-Blending?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1",
-    "tutorialUrl": "https://www.iorad.com/player/2807727/Adobe-Photoshop--Colour-Adjustments-and-Image-Blending"
+    "title": "Adding Textures — wot'n tarnation",
+    "embedUrl": "https://www.youtube.com/embed/CtWyF72r1uM?start=139",
+    "tutorialUrl": "https://www.youtube.com/watch?v=CtWyF72r1uM&t=139s"
+  },
+  {
+    "title": "Fur Effect — Yes I'm a Designer",
+    "embedUrl": "https://www.youtube.com/embed/RD5ph4yZ7Xs?start=139",
+    "tutorialUrl": "https://www.youtube.com/watch?v=RD5ph4yZ7Xs&t=139s"
+  },
+  {
+    "title": "Realistic 3D Fur — Vector Slate",
+    "embedUrl": "https://www.youtube.com/embed/LqMxioRA7_g?start=139",
+    "tutorialUrl": "https://www.youtube.com/watch?v=LqMxioRA7_g&t=139s"
   }
 ];
 
@@ -214,7 +226,7 @@
         document.getElementById("placeholder-number").textContent = String(currentIndex + 1).padStart(2, "0");
         placeholder.hidden = Boolean(embedUrl);
         frame.hidden = !embedUrl;
-        frame.title = `${tutorial.title}: Photoshop tutorial`;
+        frame.title = `${tutorial.title}: Illustrator tutorial`;
         if (embedUrl) {
           frame.src = embedUrl;
         } else {

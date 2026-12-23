@@ -215,7 +215,28 @@ Make deliberate decisions about **shape, space, colour, texture, hierarchy, scal
 
 ### Tutorials and References
 
+Use the **tutorials in the viewer below** and revisit the previous Composition Techniques tutorials. Select techniques that support your **animal interpretation, concept, and composition**, and adapt them to your own artwork.
 
+<iframe
+  src="tutorials/p2-tutorial-viewer.html"
+  title="Project 2: Illustrator tutorials"
+  width="100%"
+  height="720"
+  style="border: 0;"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
+
+> **Image Trace and other automated tracing methods are prohibited for Project 2.** Keep your sketches and editable working files available to demonstrate how the artwork was constructed.
+
+![Illustrator technique examples from Tamaken Design](imgs/Tamaken.png)
+![Illustrator technique examples from Tamaken Design](imgs/Tamaken2.png)
+
+Explore the image and video tutorials by [Tamaken Design on Instagram](https://www.instagram.com/tamaken_design/){:target="_blank" rel="noopener noreferrer"} for additional approaches to **shapes, patterns, gradients, textures, and transformations**.
+
+![Illustrator technique examples from Benocds](imgs/benocds-examples.png)
+
+Additional references: [software tutorials on YouTube](https://www.youtube.com/@design_spot/featured){:target="_blank" rel="noopener noreferrer"} and [@benocds on Instagram](https://www.instagram.com/benocds/){:target="_blank" rel="noopener noreferrer"}.
 
 ---
 
