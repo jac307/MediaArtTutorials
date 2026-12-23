@@ -60,16 +60,14 @@ To access the booking system:
 ## Projects
 
 - [Project 1: Vector to Volume](P1-README.md)
-
-<!-- 
-- [Project 2: Morphologies](P2-README.md) -->
+- [Project 2: Morphologies](P2-README.md)
 
 ---
 
 ## General activities
 
-<!-- - [Student-Led Critical Discussion — teams of three](Presentations.md)
-- [Class Exhibition](Class-Exhibition.md) -->
+- [Student-Led Critical Discussion — teams of three](Student-Led-Critical-Discussion.md)
+- [Class Exhibition](Class-Exhibition.md)
 
 ---
 
