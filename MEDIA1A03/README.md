@@ -4,12 +4,9 @@
 
 > Linked instructions are accessible only while the course is in session.
 
-<!-- ---
-
 ## Assessments
 
-Coming soon... -->
- 
+[Project 1](P1/P1-README.md) 
 ________________________________________________________________________
 
 Credits: Jessica A. Rodríguez
