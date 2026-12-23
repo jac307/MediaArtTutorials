@@ -21,7 +21,7 @@ The final printed series will include the four artworks and **one credited refer
 
 Use **Adobe InDesign** for the shared planning document. Create the artworks in **Adobe Illustrator, Adobe Photoshop, or a combination of both**.
 
-**Image Trace and other automated tracing methods are prohibited for this project.** Keep your sketches and editable working files available upon request.
+> **Image Trace and other automated tracing methods are prohibited for this project.** Keep your sketches and editable working files available upon request.
 
 <!-- CONCEPTS FROM THE LECTURE: APPLY LEARNING FROM COMPOSITION TECHNIQUES I–V -->
 <details class="tutorial-section" id="review-and-apply-previous-design-concepts">
@@ -49,7 +49,18 @@ Apply relevant learning across the series. You do not need every technique in ev
 </div>
 </details>
 
-<!-- STAGE 1: RESEARCH AND SHARED PLANNING -->
+---
+
+## Complete the activity in two stages
+
+Complete the following stages in order.
+
+<!-- 
+/////////////////
+STAGE 1
+/////////////////
+-->
+
 <details class="tutorial-section" id="research-develop-the-visual-direction-and-create-the-planning-document">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Stage 1: Research and plan the series</span>
@@ -65,6 +76,8 @@ Collect visual references showing **different viewpoints, body positions, and cl
 Study the animal's **shape, anatomy, proportions, silhouette, movement, texture, surface patterns, colour, habitat, and behaviour**. Identify which features make it distinctive and how they could be preserved, exaggerated, simplified, fragmented, or abstracted.
 
 Select **one photographic reference for the final five-image series** and identify it in your research. Use the references to develop your own interpretations.
+
+---
 
 ### <span class="step-label">Agree on the interpretations and roles</span>
 
@@ -89,7 +102,13 @@ Agree on what will connect the four artworks. Consider **colour relationships, s
 
 Each interpretation should have its own visual solution while contributing to the connected series.
 
+---
+
 ### <span class="step-label">Create the shared planning document</span>
+
+![Student planning document showing concept development, sketches, measurements, and the cutting layout](imgs/P2_WIP1.jpg)
+
+> *Example of a Project 2 planning document from previous students. Use it as a reference for organizing research, sketches, written explanations, and colour planning. Include all sections required by the current instructions.*
 
 Create **one Adobe InDesign document per pair**, to be updated throughout the project.
 
@@ -113,16 +132,25 @@ Include these sections:
 
 Use a consistent layout with readable typography, clear hierarchy, margins, alignment, and spacing. Integrate research images, sketches, and written notes intentionally.
 
-**Each student must make a documented contribution** to research, planning, and design development. Contributions may include sketches, notes, diagrams, reference analysis, or another agreed method.
+> **Each student must make a documented contribution** to research, planning, and design development. Contributions may include sketches, notes, diagrams, reference analysis, or another agreed method.
+
+<iframe title="Introduction to Adobe InDesign" src="https://www.iorad.com/player/2776270/InDesign---Introduction?iframeHash=mobilequick-1&src=iframe&oembed=1" width="100%" height="500px" style="width: 100%; height: 500px; border-bottom: 1px solid #ccc;" referrerpolicy="strict-origin-when-cross-origin" frameborder="0" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen" allow="camera; microphone; clipboard-write;" sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"></iframe>
+
+> **Warning:** Images placed in an InDesign document are usually linked to their original file location. If you move, rename, or delete a linked image, InDesign may no longer be able to find it. You may see a low-resolution preview and a Missing Link warning. You will need to relink the image to its new location.
 
 </div>
 </details>
 
-<!-- STAGE 2: CONSISTENT COMPOSITION SETTINGS -->
-<details class="tutorial-section" id="set-up-the-digital-composition-files">
+<!-- 
+/////////////////
+STAGE 2
+/////////////////
+-->
+
+<details class="tutorial-section" id="set-up-and-develop-the-first-composition">
   <summary>
-    <span class="section-title" role="heading" aria-level="2">Stage 2: Set up the composition files</span>
-    <span class="section-description">Choose a shared format and use the required Illustrator or Photoshop settings.</span>
+    <span class="section-title" role="heading" aria-level="2">Stage 2: Set up and develop the first composition</span>
+    <span class="section-description">Choose a shared format, prepare the files, and develop your realistic or figurative interpretation.</span>
   </summary>
 
 <div class="section-content" markdown="1">
@@ -140,9 +168,9 @@ Agree on **one format for all four compositions**:
 
 **All four artworks must use the same dimensions, aspect ratio, and orientation.** The reference photograph will also be prepared at this size for final printing.
 
-### <span class="step-label">Illustrator setup</span>
+Create **one separate file per composition**, using the settings for your chosen software.
 
-Create **one file per composition**.
+### <span class="step-label">Illustrator setup</span>
 
 | Setting | Required value |
 |---|---|
@@ -155,11 +183,7 @@ Create **one file per composition**.
 
 Create these layers from top to bottom: **Guides → Composition → Background**. Add inner margin guides **0.3 in from the artboard edges** to the Guides layer.
 
-Submit an **editable PDF** with **Preserve Illustrator Editing Capabilities** enabled. Embed any imported images before saving.
-
 ### <span class="step-label">Photoshop setup</span>
-
-Create **one file per composition**.
 
 | Setting | Required value |
 |---|---|
@@ -169,28 +193,9 @@ Create **one file per composition**.
 | Colour mode | **RGB** |
 | Bit depth | **16-bit recommended** |
 
-Keep clearly named, editable layers, masks, adjustments, and painting layers. Submit a **TIFF with layers preserved**.
+Keep clearly named, editable layers, masks, adjustments, and painting layers.
 
-### <span class="step-label">Name the first composition</span>
-
-Each student uses their own name:
-
-- **Illustrator:** `Lastname-Firstname-P2-1.pdf`
-- **Photoshop:** `Lastname-Firstname-P2-1.tiff`
-
-Keep the original working files and sketches available upon request, including files used across both programs.
-
-</div>
-</details>
-
-<!-- STAGE 3: FIRST INDIVIDUAL ARTWORK -->
-<details class="tutorial-section" id="begin-the-first-individual-composition">
-  <summary>
-    <span class="section-title" role="heading" aria-level="2">Stage 3: Develop the first individual composition</span>
-    <span class="section-description">Translate the planned realistic or figurative interpretation into a developed digital artwork.</span>
-  </summary>
-
-<div class="section-content" markdown="1">
+---
 
 ### <span class="step-label">Develop the artwork</span>
 
@@ -208,89 +213,31 @@ Make deliberate decisions about **shape, space, colour, texture, hierarchy, scal
 
 **Image Trace and other automated tracing methods are prohibited.** Your sketches and working files must demonstrate how the artwork was constructed.
 
-<!-- OPTIONAL SUPPORT: EXISTING SOFTWARE TUTORIALS -->
-<details class="tutorial-section" id="project-2-supplemental-software-tutorials">
-  <summary>
-    <span class="section-title" role="heading" aria-level="3">Supplemental software tutorials</span>
-    <span class="section-description">Review demonstrations that support the techniques needed for your animal interpretation.</span>
-  </summary>
+### Tutorials and References
 
-<div class="section-content" markdown="1">
 
-Use the previous Composition Techniques tutorials and the demonstrations below as practical references. Select techniques that support your **animal interpretation, concept, and composition**.
 
-![Illustrator technique examples from Tamaken Design](imgs/TamakenDesign.png)
+---
 
-Additional references: [Tamaken Design on Instagram](https://www.instagram.com/tamaken_design/){:target="_blank" rel="noopener noreferrer"} and [software tutorials on YouTube](https://www.youtube.com/@design_spot/featured){:target="_blank" rel="noopener noreferrer"}.
+### <span class="step-label">Save the first composition</span>
 
-#### Tutorial 1
+Each student uses their own name:
 
-<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
-  <iframe style="width: 100%; height: 100%; border: 0;" loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/NHivaPFLOps?si=ziXmH2AczRHg6nwo&amp;start=139" title="Supplemental Illustrator or Photoshop tutorial 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
+| Software | Required submission |
+|---|---|
+| **Illustrator** | `Lastname-Firstname-P2-1.pdf` — enable **Preserve Illustrator Editing Capabilities** and embed imported images |
+| **Photoshop** | `Lastname-Firstname-P2-1.tiff` — preserve all editable layers |
 
-#### Tutorial 2
-
-<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
-  <iframe style="width: 100%; height: 100%; border: 0;" loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/XeQo6fT0n_o?si=sCjUi25DDtKG4oB2&amp;start=139" title="Supplemental Illustrator or Photoshop tutorial 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-#### Tutorial 3
-
-<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
-  <iframe style="width: 100%; height: 100%; border: 0;" loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/qrGHs4d0yt0?si=REYnEhlwoJq-wlSh&amp;start=139" title="Supplemental Illustrator or Photoshop tutorial 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-#### Tutorial 4
-
-<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
-  <iframe style="width: 100%; height: 100%; border: 0;" loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/pYU1gSQJ8Qw?si=xIRBEP-Y1LO2sXt8&amp;start=139" title="Supplemental Illustrator or Photoshop tutorial 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-#### Tutorial 5
-
-<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
-  <iframe style="width: 100%; height: 100%; border: 0;" loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/SSPLw84kwq4?si=lPfTkZ-abhamI6Ka&amp;start=139" title="Supplemental Illustrator or Photoshop tutorial 5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-#### Tutorial 6
-
-<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
-  <iframe style="width: 100%; height: 100%; border: 0;" loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/CtWyF72r1uM?si=UAuaNbY8w0UT_Re6&amp;start=139" title="Supplemental Illustrator or Photoshop tutorial 6" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-#### Tutorial 7
-
-<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
-  <iframe style="width: 100%; height: 100%; border: 0;" loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/RD5ph4yZ7Xs?si=MZ-4sc4mbasnuDtP&amp;start=139" title="Supplemental Illustrator or Photoshop tutorial 7" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-#### Tutorial 8
-
-<div style="width: 80%; margin: 1rem auto; aspect-ratio: 16 / 9;">
-  <iframe style="width: 100%; height: 100%; border: 0;" loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/LqMxioRA7_g?si=SMY8f8fB6nLzqTV_&amp;start=139" title="Supplemental Illustrator or Photoshop tutorial 8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-</div>
-</details>
+Keep the original working files and sketches available upon request, including files used across both programs.
 
 </div>
 </details>
 
 ---
 
-## <span class="step-label">Review and submit</span>
+## Submission
 
-Before uploading, check that:
-
-- [ ] The shared planning PDF includes all seven sections and four annotated sketch sets.
-- [ ] The sketches identify relevant concepts and techniques from **Composition Techniques I–V** and explain their application.
-- [ ] The pair has agreed on one format for all four artworks and the reference photograph.
-- [ ] Each student's realistic or figurative composition is **at least 70% complete**.
-- [ ] The artwork remains editable, imported Illustrator images are embedded, and automated tracing has not been used.
-- [ ] All three files have the correct filenames and display correctly when reopened.
-
-Submit **three files per pair** by the Part 1 deadline:
+Submit **three files per pair**:
 
 | Item | Required filename |
 |---|---|
@@ -301,10 +248,6 @@ Submit **three files per pair** by the Part 1 deadline:
 Each student must replace the name placeholders with **their own name**.
 
 > Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing planning sections, insufficient development, incorrect settings, or incomplete technical requirements will affect the grade.
-
-### <span class="step-label">Read the next instructions</span>
-
-Review [Part 2: Second composition and print-layout planning](P2-InClassWork-II.md). Check the [Project 2 Overview](P2-README.md) for the required **SOTA pre-printing meeting, professor approval, and print-file submission deadline**.
 
 ---
 
