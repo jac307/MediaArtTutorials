@@ -88,7 +88,7 @@ The project is developed through **three weekly activities**, moving from planni
 
 | Week | Stage | Required work | Points |
 |---|---|---|---:|
-| **W2** | **Planning and Technical Exploration** | Select a location, explore photographic composition, develop initial sketches, and complete a short DaVinci Resolve masking exercise. | **5** |
+| **W2** | **[Planning and Technical Exploration](P1-W2.md)** | Select a location, explore photographic composition, develop initial sketches, and complete a short DaVinci Resolve masking exercise. | **5** |
 | **W3** | **Media Documentation and Mock-up** | Record original photographs, videos, and sounds. Select your main photograph and create a static mock-up identifying the video masks and planned soundscape. | **5** |
 | **W4** | **Final Audiovisual Photographic Mosaic** | Combine the photograph, masked moving images, and original soundscape in DaVinci Resolve. Complete and export the final artwork. | **15** |
 | | **Total** | | **25** |
