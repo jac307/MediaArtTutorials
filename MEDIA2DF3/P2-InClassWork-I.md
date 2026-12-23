@@ -4,8 +4,6 @@
 
 # P2 — In-Class Work I: Research, Sketching, and First Composition
 
-*Collaborative planning in pairs, with individual artwork*
-
 <figure style="width: 100%; margin: auto;">
   <img src="imgs/26c.jpg" style="width: 100%; height: auto;" alt="Additional animal morphology compositions by previous students">
   <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
@@ -23,7 +21,12 @@ Use **Adobe InDesign** for the shared planning document. Create the artworks in 
 
 > **Image Trace and other automated tracing methods are prohibited for this project.** Keep your sketches and editable working files available upon request.
 
-<!-- CONCEPTS FROM THE LECTURE: APPLY LEARNING FROM COMPOSITION TECHNIQUES I–V -->
+<!-- 
+/////////////////
+CONCEPTS FROM LECTURE
+/////////////////
+-->
+
 <details class="tutorial-section" id="review-and-apply-previous-design-concepts">
   <summary>
     <span class="section-title" role="heading" aria-level="2">Concepts from the lecture</span>
@@ -218,7 +221,7 @@ Make deliberate decisions about **shape, space, colour, texture, hierarchy, scal
 Use the **tutorials in the viewer below** and revisit the previous Composition Techniques tutorials. Select techniques that support your **animal interpretation, concept, and composition**, and adapt them to your own artwork.
 
 <iframe
-  src="tutorials/p2-tutorial-viewer.html"
+  src="tutorials/P2-tutorial-viewer.html"
   title="Project 2: Illustrator tutorials"
   width="100%"
   height="720"

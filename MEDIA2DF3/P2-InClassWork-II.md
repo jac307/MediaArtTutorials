@@ -2,269 +2,242 @@
 
 ---
 
-# P2 – In-Class Work II: Second Composition & Print Layout Planning
+# P2 — In-Class Work II: Complete Compositions, Prepare Printing, and Plan the Exhibition
 
-*Project 2 – In Pairs with Individual Work*
+*Collaborative planning in pairs, with individual artwork*
 
 <figure style="width: 100%; margin: auto;">
-  <img src="imgs/27.jpg" style="width: 100%; height: auto;" alt="Examples of cohesive animal composition series created by previous students">
+  <img src="imgs/25.jpg" style="width: 100%; height: auto;" alt="Examples of animal morphology compositions arranged and mounted for exhibition by previous students">
   <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
-    Examples by previous students.
+    Examples of exhibition formats developed by previous students. Consider how the arrangement, mounting, and overall shape of your display can relate to your assigned animal.
   </figcaption>
 </figure>
 
----
+Each student will **complete and revise Composition 1** and **create Composition 2: an abstract interpretation**. Work with your partner to prepare the five-image series for printing and plan its exhibition presentation.
 
-## Goal
-
-During Part 2, each student will complete their **first individual composition** and develop their **second individual composition**. The pair will also update their **Adobe InDesign planning document** and prepare a layout including four compositions and an original photograph ready for printing.
-
----
+> **Use the last class to receive feedback and make revisions.** The printing file is due **one day after the In-Class Work II deadline**, in the separate Avenue to Learn folder named **Printing Document**. Check Avenue to Learn for the exact dates and times.
 
 ## Software
 
-- **Adobe InDesign** — planning and project documentation
-- **Adobe Illustrator** — vector-based composition and illustration
-- **Adobe Photoshop** — raster-based composition, image manipulation, collage, texture, and digital painting
+Use **Adobe InDesign** for the shared planning document. Create the artworks in **Adobe Illustrator, Adobe Photoshop, or a combination of both**.
 
-> **Do not use Image Trace in Adobe Illustrator or automated tracing techniques to generate the compositions.**
-
-## Complete the activity in three stages
-
-Complete the following stages in order.
+> **Image Trace and other automated tracing methods are prohibited for this project.** Keep your sketches and editable working files available upon request.
 
 <!-- 
 /////////////////
-SECTION 1
+STAGE 1
 /////////////////
 -->
 
-<details class="tutorial-section" id="develop-the-second-individual-composition">
+<details class="tutorial-section" id="complete-both-individual-compositions">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 1: Develop the second individual composition</span>
-    <span class="section-description">
-      Create the abstract composition using the visual direction and technical specifications established during Part 1.
-    </span>
+    <span class="section-title" role="heading" aria-level="2">Stage 1: Complete both individual compositions</span>
+    <span class="section-description">Revise the first composition using instructor feedback and develop the abstract interpretation.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
-Each student will create/complete their **second individual composition: the abstract interpretation** of the assigned animal.
+### <span class="step-label">Use the shared document settings</span>
 
-The abstract composition should transform the animal through formal and conceptual experimentation rather than simply reproduce its appearance.
+Create **one file per composition**, using the same format selected in Part 1:
 
-Consider:
-
-- Shape simplification
-- Fragmentation
-- Positive and negative space
-- Repetition
-- Scale
-- Cropping
-- Gestalt principles
-- Texture
-- Colour
-- Spatial relationships
-- Visual rhythm
-- Hierarchy
-
-
-The animal does not need to remain immediately recognizable, but the composition should develop from its **distinctive visual, anatomical, behavioural, or textural characteristics** identified during your research.
-
-> Avoid creating an arbitrary abstract composition. There should be a clear relationship between your research, concept, and final visual decisions.
-
-#### Document setup
-
-The second composition must use the **same dimensions, aspect ratio, and orientation** selected by the pair during Part 1.
-
-Approved formats are:
-
-| Format | Orientation |
+| Dimensions | Orientation |
 |---|---|
 | **6 × 8 in** | Portrait |
 | **8 × 6 in** | Landscape |
 | **6 × 6 in** | Square |
 | **7 × 7 in** | Square |
 
-> All four compositions and the original photograph must use the **same dimensions and aspect ratio**.
+**All four compositions and the reference photograph must use the same dimensions and orientation.**
 
-##### Adobe Illustrator
+| Setting | Illustrator | Photoshop |
+|---|---|---|
+| Units | Inches | Inches |
+| Size | Shared format selected above | Shared format selected above |
+| Artboards | **1 per composition** | Not required |
+| Colour mode | **RGB** | **RGB** |
+| Resolution | Raster effects: **High, 300 PPI** | **300 PPI** |
+| Bleed | **0.3 in on all sides** | Not required |
+| Bit depth | Not applicable | **16-bit recommended** |
 
-If working in Illustrator:
+In **Illustrator**, use the layer order **Guides → Composition → Background**, with inner guides **0.3 in from the artboard edges**. Embed imported images and save a PDF with **Preserve Illustrator Editing Capabilities** enabled.
 
-| Setting | Requirement |
-|---|---|
-| Units | Inches |
-| Size | Same dimensions selected by the pair |
-| Bleed | 0.3 in on all sides |
-| Colour Mode | RGB |
-| Raster Effects | High — 300 PPI |
+In **Photoshop**, keep clearly named, editable layers, masks, and adjustments. Save a **TIFF with layers preserved**.
 
-**Required layers:**
+---
 
-- **Guides**
-- **Composition**
-- **Background**
+### <span class="step-label">Complete and revise Composition 1</span>
 
-> The Guides layer must include an inner margin guide **0.3 in from the edges**. For submission, export the Illustrator composition as a **PDF with Preserve Illustrator Editing Capabilities enabled** so the layers and vector elements remain editable.
+Finish your **realistic or figurative interpretation** from Part 1. Review the instructor's feedback and make the required changes to the concept, composition, colour, form, texture, technical construction, or document setup.
 
-##### Adobe Photoshop
+> **Submit the revised, completed version of Composition 1.** It must reflect the feedback rather than repeat the unfinished Part 1 submission.
 
-If working in Photoshop:
+---
 
-| Setting | Requirement |
-|---|---|
-| Units | Inches |
-| Size | Same dimensions selected by the pair |
-| Resolution | 300 PPI |
-| Colour Mode | RGB |
-| Bit Depth | 16-bit recommended |
+### <span class="step-label">Create Composition 2: Abstract interpretation</span>
 
-Maintain clearly organized and editable layers.
+Develop an abstract interpretation from the animal's **distinctive anatomy, movement, behaviour, patterns, or textures** identified during your research.
 
-> Do not flatten the working Photoshop file. Save the final editable file as a **.TIFF** for submission.
+Experiment with simplification, fragmentation, repetition, scale, positive and negative space, colour, texture, or spatial relationships. Apply relevant concepts and techniques from **Composition Techniques I–V**.
 
-#### File naming
+The animal does not need to remain immediately recognizable, but its characteristics must guide your visual decisions. Your abstract composition must also differ meaningfully from your partner's interpretation.
 
-Save the second composition as:
+---
 
-- Illustrator: `Lastname-Firstname-P2-2.pdf`
-- Photoshop: `Lastname-Firstname-P2-2.tiff`
+### <span class="step-label">Review the complete series</span>
 
-> The file type depends on the software used to create the final composition.
+Compare all four artworks with your partner. Refine shared colour, form, texture, or compositional relationships while preserving the differences between the realistic, figurative, and abstract interpretations.
+
+The instructor may recommend further changes during the last class. Use this time to revise the work before preparing the final printing file.
+
+---
+
+### Tutorials and References
+
+Use the **tutorials in the viewer below** and revisit the previous Composition Techniques tutorials. Select techniques that support your **animal interpretation, concept, and composition**, and adapt them to your own artwork.
+
+<iframe
+  src="tutorials/P2-tutorial-viewer.html"
+  title="Project 2: Illustrator tutorials"
+  width="100%"
+  height="720"
+  style="border: 0;"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
+
+> **Image Trace and other automated tracing methods are prohibited for Project 2.** Keep your sketches and editable working files available to demonstrate how the artwork was constructed.
+
+![Illustrator technique examples from Tamaken Design](imgs/Tamaken.png)
+![Illustrator technique examples from Tamaken Design](imgs/Tamaken2.png)
+
+Explore the image and video tutorials by [Tamaken Design on Instagram](https://www.instagram.com/tamaken_design/){:target="_blank" rel="noopener noreferrer"} for additional approaches to **shapes, patterns, gradients, textures, and transformations**.
+
+![Illustrator technique examples from Benocds](imgs/benocds-examples.png)
+
+Additional references: [software tutorials on YouTube](https://www.youtube.com/@design_spot/featured){:target="_blank" rel="noopener noreferrer"} and [@benocds on Instagram](https://www.instagram.com/benocds/){:target="_blank" rel="noopener noreferrer"}.
 
 </div>
 </details>
 
 <!-- 
 /////////////////
-SECTION 2
+STAGE 2
 /////////////////
 -->
 
-<details class="tutorial-section" id="complete-and-revise-composition-1">
+<details class="tutorial-section" id="prepare-and-submit-the-printing-document">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 2: Complete and revise Composition 1</span>
-    <span class="section-description">
-      Finalize the first composition by addressing the instructor feedback provided after the Part 1 submission.
-    </span>
+    <span class="section-title" role="heading" aria-level="2">Stage 2: Prepare and submit the printing document</span>
+    <span class="section-description">Arrange the five final images on one 22 × 30 in sheet and submit the PDF to Printing Document.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
-Each student must also **complete Composition 1** from Part 1.
+### <span class="step-label">Create the print sheet</span>
 
-The instructor will provide feedback approximately **2 days after the Part 1 submission deadline** or **during class time**. Review this feedback carefully and make all required revisions before considering Composition 1 complete.
+Create **one Illustrator document with one 22 × 30 in artboard** for the pair. Include:
 
-Revisions may address:
+1. Student 1 — Realistic or figurative interpretation.
+2. Student 1 — Abstract interpretation.
+3. Student 2 — Realistic or figurative interpretation.
+4. Student 2 — Abstract interpretation.
+5. One **reference photograph** of the animal.
 
-- Concept and visual interpretation
-- Composition and hierarchy
-- Colour
-- Shape and spatial relationships
-- Texture
-- Representation
-- Technical execution
-- Document setup
-- Overall relationship to the four-piece series
+Arrange the images efficiently on the sheet. A **two-column, three-row grid** can accommodate the five images, leaving one position unused. Keep every image at the **actual dimensions selected in Part 1**, with clear gaps and space for trimming.
 
-> **Composition 1 must be updated according to the instructor's feedback.** The version submitted with the final project should reflect these revisions rather than the original Part 1 submission.
+> **The print sheet is a production layout.** After printing, the images will be trimmed and arranged according to your exhibition plan. The print-sheet grid does not determine the final display format.
+
+For the four artworks:
+
+- Use the final revised **Illustrator/PDF** or **Photoshop TIFF** files.
+- Preserve vector artwork when importing Illustrator compositions.
+- **Embed all imported files and images.**
+- Check that no artwork is clipped, overlapped, stretched, or missing.
+
+### <span class="step-label">Prepare the reference photograph</span>
+
+Use a high-quality image with sufficient resolution for the selected print size. Crop it to the shared format without stretching or distorting it.
+
+> Record the **photographer's name, source link, and any required licence information** in your project documentation.
+
+### <span class="step-label">Check and submit the PDF</span>
+
+> Check that **images/files are imported properly** on your Adobe Illustrator file before exporting.
+
+Follow any additional printing and export requirements posted on **Avenue to Learn**. Save the PDF as:
+
+**`Group-#-PrintingFile.pdf`**
+
+Reopen it and check:
+
+- [ ] The page measures **22 × 30 in** and contains all five images.
+- [ ] All images retain the required individual dimensions and proportions.
+- [ ] The artwork reflects the latest revisions.
+- [ ] Images, textures, and vector elements display correctly, with room for trimming.
+
+**One partner submits the PDF to the Avenue to Learn folder named Printing Document, one day after the In-Class Work II deadline.** This extra day allows for revisions and final print checks.
+
+> **The instructor may request corrections before approving the file for SOTA printing.** Make the requested changes and re-upload the corrected PDF as directed. Only work printed through the required SOTA workflow may be included in the Class Exhibition.
 
 </div>
 </details>
-
----
 
 <!-- 
 /////////////////
-PRINTING SESSION
+STAGE 3
 /////////////////
 -->
 
-<details class="tutorial-section" id="printing-session">
+<details class="tutorial-section" id="plan-the-exhibition-presentation">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Stage 3: Prepare your compositions for printing</span>
-    <span class="section-description">
-      Prepare and Submit the required print file with the correct settings.
-    </span>
+    <span class="section-title" role="heading" aria-level="2">Stage 3: Plan the exhibition presentation</span>
+    <span class="section-description">Review the final-submission instructions and discuss a sketch of the five-image display.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
-<!-- Before preparing the final printing document, both students must **review and address all feedback provided by the instructor on Compositions 1 and 2**, as well as any feedback related to the **overall cohesiveness of the four-composition series**.
+Read [**Final submission: Exhibition and documentation**](P2-Final-Submission.md) before deciding how to mount the prints.
 
-> Only prepare the final print file after making the required revisions to all four compositions. -->
+Develop an **intentional presentation format** for the complete series. Consider how the support, overall shape, arrangement, spacing, borders, or layering can reinforce the relationships between the images and your interpretation of the animal.
 
-#### Prepare the print document
+> **Simply attaching the five prints to a plain sheet without developing the presentation format does not meet this requirement.** A simple display can be effective when its structure and arrangement support the work.
 
-Create a new **44 inches long Illustrator document**; height depends on your compositions. You must include at least 2 inches on the top and 2 inches on the bottom.
+Make a **quick sketch or digital mockup** showing all five images, overall dimensions, spacing, mounting materials, and assembly details. **Show it to the instructor during class** and use the feedback before mounting the prints.
 
-Import the final versions of all five images in a row:
+Keep the sketch and notes in your existing InDesign document. **Include them in the final documentation PDF; a separate planning-PDF submission is not required for this activity.**
 
-1. Student 1 – Realistic or Figurative Composition
-2. Student 1 – Abstract Composition
-3. Student 2 – Realistic or Figurative Composition
-4. Student 2 – Abstract Composition
-5. Original photograph (record the credits of the author)
-
-For the four student compositions:
-
-- Import the final **Illustrator/PDF vector files** when the work was created in Illustrator.
-- Import the final **TIFF files** when the work was created in Photoshop.
-- Do not flatten or unnecessarily rasterize vector-based compositions before placing them into the final Illustrator document.
-- **Embed documents/images**.
-
-> Leave at least 4 inches in-between compositions + at least 2 inches on the edges. 
-
-#### Original photograph
-
-> Record the credits of the original photo: author + source.
-
-Select a **high-quality photograph** of the assigned animal with enough resolution for the final print size.
-
-You may:
-
-- Crop the photograph to match the selected composition format.
-- Resize the photograph as needed.
-- Adjust its placement within the frame.
-
-> **Do not distort or stretch the photograph.** Always maintain its original proportions when resizing.
-
-The final photograph must use the **same dimensions and aspect ratio** as the four digital compositions.
-
-#### Export File
-
-Save printing file as: 
-
-`Group-#-PrintingFile.pdf`. 
-
-#### Final checklist
-
-- [ ] Each student completed and revised both individual compositions.
-- [ ] All four compositions use the same dimensions, aspect ratio, and orientation.
-- [ ] **All imported documents/images were embedded.**
-- [ ] The sheet contains the four final compositions and one high-quality original photograph.
-- [ ] The print sheet preserves consistent spacing, space for trimming, and the original proportions of every image.
-- [ ] Illustrator or Photoshop source files remain layered and editable.
+Complete mounting preparation outside class as needed. **Bring the five prints and all required supports, adhesives, tools, and other installation materials to the Class Exhibition**, following the final-submission instructions and any updates on Avenue to Learn.
 
 </div>
 </details>
 
 ---
 
-## Submission 1
+## Submission
 
-Each student must submit **two composition files**:
+### <span class="step-label">In-Class Work II submission</span>
+
+**Each student submits their own two completed compositions by the In-Class Work II deadline.**
 
 | Item | Required filename |
 |---|---|
-| Student 1 – Updated Composition 1 | `Lastname-Firstname-P2-1.pdf` or `.tiff` |
-| Student 1 – Composition 2 | `Lastname-Firstname-P2-2.pdf` or `.tiff` |
-| Student 2 – Updated Composition 1 | `Lastname-Firstname-P2-1.pdf` or `.tiff` |
-| Student 2 – Composition 2 | `Lastname-Firstname-P2-2.pdf` or `.tiff` |
-| Pair – Printing File | `Group-#-PrintingFile.pdf`|
+| Updated, completed Composition 1 | `Lastname-Firstname-P2-1.pdf` or `.tiff` |
+| Completed Composition 2: Abstract interpretation | `Lastname-Firstname-P2-2.pdf` or `.tiff` |
 
-> Files that cannot be opened, identified, or accessed may need to be resubmitted and may be considered late. Missing planning-document requirements, incomplete compositions, or incorrect print-layout and file settings will affect the grade.
+Use **PDF for Illustrator artwork**, preserving editing capabilities, or **TIFF for Photoshop artwork**, preserving layers. Keep the original working files and sketches available upon request.
+
+### <span class="step-label">Printing Document submission — one day later</span>
+
+**One partner submits the shared printing PDF to the separate Printing Document folder.**
+
+| Item | Required filename |
+|---|---|
+| One 22 × 30 in sheet containing the five-image series | `Group-#-PrintingFile.pdf` |
+
+Check Avenue to Learn for the exact deadlines. Include the exhibition sketch in the **final Project 2 documentation**, submitted according to the [final-submission instructions](P2-Final-Submission.md).
+
+> Files that cannot be opened or identified may need to be resubmitted and may be considered late. Incomplete revisions, incorrect document or printing settings, missing images, or non-editable artwork files will affect the grade.
 
 ---
 
