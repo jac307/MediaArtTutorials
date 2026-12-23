@@ -5,7 +5,7 @@
 # P2 — Final Submission: Exhibition and Documentation
 
 <figure style="width: 100%; margin: auto;">
-  <img src="imgs/P1-Final-Documentation-Example.jpg" style="width: 100%; height: auto;" alt="Examples of three-dimensional compositions made from repeated layered planes">
+  <img src="imgs/P2-Final-Documentation-Example.jpg" style="width: 100%; height: auto;" alt="Examples of three-dimensional compositions made from repeated layered planes">
   <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
     Example of final Project 2 documentation from a previous student group, showing title-page design and exhibition documentation.
   </figcaption>

@@ -109,7 +109,7 @@ Each interpretation should have its own visual solution while contributing to th
 
 ### <span class="step-label">Create the shared planning document</span>
 
-![Student planning document showing concept development, sketches, measurements, and the cutting layout](imgs/P2_WIP1.jpg)
+![Student planning document showing concept development, sketches, measurements, and the cutting layout](imgs/P2_WIP2.jpg)
 
 > *Example of a Project 2 planning document from previous students. Use it as a reference for organizing research, sketches, written explanations, and colour planning. Include all sections required by the current instructions.*
 
