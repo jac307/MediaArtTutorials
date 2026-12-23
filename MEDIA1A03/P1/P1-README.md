@@ -53,15 +53,32 @@ You will also create an **original soundscape**, combining field recordings to e
 
 > **Original media only:** All photographs, videos, and audio recordings must be created by you at McMaster University or in the surrounding areas.
 
-### Required software
+---
 
-| Software | Purpose |
-|---|---|
-| **DaVinci Resolve** | Video editing, masking, layering, sequencing, soundscape composition, and final export. |
+### Required software — DaVinci Resolve
 
-**DaVinci Resolve is required for this project.** You will learn the necessary techniques through the weekly activities and tutorials.
+**DaVinci Resolve is required for this project.** You will use it for video editing, masking, layering, sequencing, soundscape composition, and final export. The necessary techniques will be introduced through weekly activities and tutorials.
 
-Keep your original recordings and editable DaVinci Resolve project files. You may be asked to provide them to demonstrate your creative and technical process.
+- **[Download DaVinci Resolve (free version)](https://www.blackmagicdesign.com/products/davinciresolve){:target="_blank" rel="noopener noreferrer"}**
+- Keep your original recordings and editable DaVinci Resolve project files. You may be asked to provide them to demonstrate your creative and technical process.
+
+> **Tablet users:** DaVinci Resolve is also available for compatible tablets through their app stores. However, **editing on a computer is strongly recommended** because the tablet version has a different interface and some limitations.
+
+#### Troubleshooting: GPU Configuration Warning
+
+If DaVinci Resolve 20 displays a **GPU Configuration Warning**, follow this video tutorial to troubleshoot the issue.
+
+<iframe
+  src="https://www.youtube.com/embed/EZau-cq5yMY"
+  title="How to Fix GPU Configuration Warning in DaVinci Resolve 20"
+  width="100%"
+  height="360"
+  style="border: 0; max-width: 720px;"
+  loading="lazy"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
 
 ---
 

@@ -7,6 +7,7 @@
 ## Assessments
 
 [Project 1](P1/P1-README.md) 
+
 ________________________________________________________________________
 
 Credits: Jessica A. Rodríguez
