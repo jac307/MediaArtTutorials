@@ -18,7 +18,7 @@ The final submission has **two components**:
 
 The project will be assessed on the application of **Composition Techniques I–V**, the development of distinct animal interpretations, cohesion across the series, technical quality, exhibition presentation, and documentation.
 
-> **Printing reminder:** Submit the **22 × 30 in printing PDF** to the separate **Printing Document** folder **one day after the In-Class Work II deadline**, following the [Part 2 printing instructions](P2-InClassWork-II.md#prepare-and-submit-the-printing-document). Make any corrections requested by the instructor. Only work printed through the required **SOTA workflow** may be included in the Class Exhibition. Check Avenue to Learn for exact deadlines and exhibition details.
+> **Printing reminder:** Submit the **22 × 30 in printing PDF** to the separate **Printing Document** folder **one day after the In-Class Work II deadline**, following the [Part 2 printing instructions](P2-InClassWork-II.md#prepare-and-submit-the-printing-document). Make any corrections requested by the instructor. Only work printed through the required **workflow** may be included in the Class Exhibition. Check Avenue to Learn for exact deadlines and exhibition details.
 
 ---
 

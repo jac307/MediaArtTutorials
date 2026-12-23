@@ -70,21 +70,7 @@ Estimated cost: **$10 CAD per student**, charged through McMaster accounts. This
 - **One birchwood sheet per Project 1 group of three students**, **24 × 12 in and 0.3 in thick**.
 
 > Costs are estimates and may change. Check **Avenue to Learn** for the confirmed course materials charge.
-
----
-
-## Required SOTA printing workflow
-
-Project 2 will be printed through the **School of the Arts (SOTA)**. Follow these steps:
-
-1. **Book a pre-printing meeting with SOTA staff** through the [SOTA studio booking system](https://bookings.cloud.microsoft/book/StudioArtIAs@mcmaster.ca/?ismsaljsauthenabled){:target="_blank" rel="noopener noreferrer"}. Indicate that the meeting is for **Project 2 print-file preparation**. Use this meeting to discuss the printing file and preparation requirements.
-2. **Prepare the print files** according to the project instructions and the guidance from SOTA staff.
-3. **Obtain the professor's approval of the final files.** Make any requested corrections before submitting them for printing.
-4. **Send the professor-approved files to SOTA by the deadline posted on Avenue to Learn**, following the submission instructions provided there. Allow time for the meeting, revisions, approval, and printing.
-
-> **Only work printed through this required SOTA workflow will be accepted for the Class Exhibition.** Complete the pre-printing meeting, obtain the professor's approval, and submit the approved files by the deadline.
-
-Check **Avenue to Learn** for specific booking, print-file submission, and deadline information.
+> **Only work printed through the required workflow will be accepted for the Class Exhibition.**.
 
 ---
 

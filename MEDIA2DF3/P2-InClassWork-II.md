@@ -178,7 +178,7 @@ Reopen it and check:
 
 **One partner submits the PDF to the Avenue to Learn folder named Printing Document, one day after the In-Class Work II deadline.** This extra day allows for revisions and final print checks.
 
-> **The instructor may request corrections before approving the file for SOTA printing.** Make the requested changes and re-upload the corrected PDF as directed. Only work printed through the required SOTA workflow may be included in the Class Exhibition.
+> **The instructor may request corrections before approving the file for printing submission.** Make the requested changes and re-upload the corrected PDF as directed. Only work printed through the required workflow may be included in the Class Exhibition.
 
 </div>
 </details>
