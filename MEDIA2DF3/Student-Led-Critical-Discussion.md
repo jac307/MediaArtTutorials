@@ -14,10 +14,7 @@ Lead a focused **25-minute presentation and discussion activity** that uses the 
 
 - **Team size:** Check Avenue to Learn
 - **Format:** In-person presentation and facilitated discussion
-- **Presentation weeks:** W2, W3, W4, W7, W8, and W9
-- **Team assignments and available presentation slots:** Check Avenue to Learn
 - **Total duration:** Exactly 25 minutes, including the discussion activity
-- **Assessment:** 7 points
 - **Equipment:** Use your own computer; HDMI adapters will be available
 - **Enrolment:** Select one available week in advance
 - **Submission:** Slides and activity materials are due one day before the presentation
@@ -72,7 +69,7 @@ All team members must make a documented contribution. Contributions may take dif
 </div>
 </details>
 
-## Complete the activity in three stages
+## Complete the activity in two stages
 
 <details class="tutorial-section" id="prepare-presentation">
   <summary>
@@ -257,21 +254,13 @@ The presenting team must explain the instructions, distribute the materials, tra
 </details>
 
 
-<details class="tutorial-section" id="submission-assessment">
-  <summary>
-    <span class="section-title" role="heading" aria-level="2">Stage 3: Submit the materials and review the assessment criteria</span>
-    <span class="section-description">
-      Submit the presentation and activity materials, then confirm that the session meets all assessment criteria.
-    </span>
-  </summary>
+---
 
-<div class="section-content" markdown="1">
-
-#### Submission deadline
+## Submission deadline
 
 Each team must submit its materials **at least one day before the scheduled presentation**.
 
-#### Submit
+### Submit
 
 - Presentation slides as a PDF: `Week#-Presentation.pdf`
 - Discussion activity instructions as a PDF: `Week#-Discussion-Activity.pdf`
@@ -281,38 +270,7 @@ Each team must submit its materials **at least one day before the scheduled pres
 
 Before submitting, confirm that each PDF has selectable text, a logical reading order, readable type, strong contrast, descriptive headings, and image descriptions. Provide captions or a transcript for required audio or video.
 
-#### Assessment criteria
-
-| Criterion | Points | Expectations |
-|---|---:|---|
-| **Submission requirements and deadline** | 1.0 | Submits all required presentation and activity materials by the deadline, using the required file formats and filename structure. |
-| **Required content and depth** | 1.5 | Introduces the reading, author, artist, and artwork concisely. Accurately explains exactly two theoretical ideas through close analysis of the assigned artwork. |
-| **Analysis and reading–artwork connections** | 1.5 | Uses specific artworks and visible details to teach the theory. Points to relevant evidence and explains how artistic decisions clarify, apply, complicate, or challenge each idea and affect meaning or the viewer's experience. |
-| **Discussion activity and class participation** | 1.5 | Leads a purposeful, well-prepared, hands-on activity in which participants use the assigned artwork to explain or apply a theoretical idea. Provides clear instructions and encourages responses supported by visual evidence. |
-| **Engagement, communication, and facilitation** | 1.5 | Maintains class engagement through clear communication in an agreed format, effective pacing, coordinated team roles, accessible materials and instructions, responsive facilitation, and active interaction with participants. |
-| **Total** | **7.0** | |
-
-> General summaries, naming principles without explaining them through the artwork, unsupported claims, unrelated examples, unclear activity instructions, or exceeding the time limit will weaken the assessment.
-
-#### Final checklist
-
-- [ ] We confirmed our week, group, assigned reading, artist, and artwork.
-- [ ] Every team member made a documented contribution.
-- [ ] The presentation introduces the reading, author, artist, and artwork concisely.
-- [ ] We teach exactly two theoretical ideas through specific artworks or details.
-- [ ] We point to visible evidence and explain how it makes each idea understandable.
-- [ ] Every image includes a title, year, source, and useful caption or description when available.
-- [ ] Slides and handouts use readable type, strong contrast, clear headings, and do not rely on colour alone.
-- [ ] Required audio or video has captions or a transcript.
-- [ ] The activity asks participants to use artwork and visual evidence to explain or apply the theory, with multiple ways to participate.
-- [ ] Written and spoken activity instructions are concise and easy to follow.
-- [ ] We rehearsed the complete session and can finish within 25 minutes.
-- [ ] The presentation, activity instructions, and printable materials use the required filenames and open correctly.
-
 > Files that cannot be opened, identified, or accessed may need to be resubmitted and may be considered late. Missing presentation components, inaccessible required media, or incomplete activity materials will affect the grade.
-
-</div>
-</details>
 
 ---
 

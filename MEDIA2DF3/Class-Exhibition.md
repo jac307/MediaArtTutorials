@@ -12,6 +12,8 @@ The exhibition will include both projects and a **selection of in-class exercise
 
 > **The exhibition takes place during Week 13. Check Avenue to Learn for the exact date, time, location, assigned exhibition space, setup and cleanup arrangements, and any updates.** Review this information before finalizing your display or purchasing materials.
 
+---
+
 ## Prepare your projects
 
 Read each project's **final-submission instructions** for the complete preparation, presentation, materials, and documentation requirements:
@@ -24,6 +26,8 @@ Read each project's **final-submission instructions** for the complete preparati
 **Check Avenue to Learn for updates to these requirements and the details of your assigned exhibition space.** Make sure your display fits the available area and follows the installation instructions.
 
 Coordinate preparation and responsibilities with your **Project 1 group** and **Project 2 partner**.
+
+---
 
 ## Install your work before the opening
 
@@ -62,6 +66,8 @@ Before taking down the displays, take the exhibition photographs required for **
 
 Remove your work at the instructed time and take responsibility for your materials. Leave your display area clean and organized.
 
+----
+
 ## Assessment and participation
 
 The exhibition grade will consider:
@@ -73,16 +79,6 @@ The exhibition grade will consider:
 Divide tasks according to the needs of your group and partner. Use readable labels, clear language, strong contrast, and communication supports as needed.
 
 If an access need, illness, religious observance, caregiving responsibility, or other approved circumstance affects your participation, contact the instructor as early as possible to arrange an equivalent way to meet the learning outcomes. This may include an alternative to lifting, carrying, mounting, standing, or speaking with visitors.
-
-## Final checklist
-
-- [ ] We reviewed both projects' final-submission instructions and the latest Avenue to Learn updates.
-- [ ] Both projects are complete, and our presentation fits the assigned exhibition space.
-- [ ] We have the supports, materials, tools, and time required to install the work before opening.
-- [ ] We know our setup or cleanup assignments and have coordinated project responsibilities.
-- [ ] Our displays are stable, readable, and keep accessible routes clear.
-- [ ] We are prepared to discuss the work and participate throughout the exhibition.
-- [ ] We have planned the required photographs and the removal of our work and materials.
 
 ---
 
