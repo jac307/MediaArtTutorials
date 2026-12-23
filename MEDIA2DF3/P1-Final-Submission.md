@@ -163,7 +163,7 @@ Take **3–4 photographs in the exhibition context** for the final document. Inc
 
 <div class="section-content" markdown="1">
 
-Reopen the **Adobe InDesign document** developed throughout Parts 1 and 2. Create a final version that records the project's development and completed presentation.
+After the exhibition, reopen the **Adobe InDesign document** developed throughout Parts 1 and 2. Create a final version that records the project's development and completed presentation.
 
 Maintain the established visual system: typography, hierarchy, margins, alignment, spacing, and image placement should remain consistent across pages.
 
@@ -242,7 +242,7 @@ Submit **one final documentation PDF per group**:
 
 | Item | Required filename |
 |---|---|
-| Complete Project 1 documentation, including professional photography, the final palette, and exhibition documentation | `Group-#-Project1-Final.pdf` |
+| Complete Project 1 documentation | `Group-#-Project1-Final.pdf` |
 
 > Files that cannot be opened or identified may need to be resubmitted and may be considered late. Missing or incomplete sculptures, missing colour gradation, weak craftsmanship, incomplete documentation, or photographs that do not meet the requirements will affect the grade.
 
