@@ -6,12 +6,21 @@
 
 *Collaborative planning in pairs, with individual artwork*
 
-<figure style="width: 100%; margin: auto;">
+<!-- <figure style="width: 100%; margin: auto;">
   <img src="imgs/25.jpg" style="width: 100%; height: auto;" alt="Examples of animal morphology compositions created by previous Project 2 students">
   <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
     Examples by previous students working with Morphologies of Animals from the Deep Sea.
   </figcaption>
+</figure> -->
+
+<figure style="width: 100%; margin: auto;">
+  <img src="imgs/26.jpg" style="width: 100%; height: auto;" alt="Examples of realistic, figurative, and abstract animal compositions by previous students">
+  <img src="imgs/26b.png" style="width: 100%; height: auto;" alt="Additional animal morphology compositions by previous students">
+  <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
+    Examples by previous students: Winter 2025 (top) & Fall 2025 (bottom).
+  </figcaption>
 </figure>
+
 
 ---
 
