@@ -121,10 +121,17 @@ The project develops over three weeks, combining individual research and product
 
 | Week | Stage | Required work | Points |
 |---|---|---|---:|
+| **W6** | **[Individual Artistic Research](P2-W6.md)** | Each student researches one selected artist, identifying and analyzing their artistic language, techniques, themes, and three key artistic features. | **5** |
+| **W7** | **[Collaborative Planning and Mock-up](P2-W7.md)** | Develop a shared concept combining both artists' approaches. Each student creates an individual sketch, mock-up, or prototype and gathers initial materials for their own composition. | **5** |
+| **W8** | **[Final Artistic Diptych](P2-W8.md)** | Each student completes one original graphic, video, or sound composition. Together, the two artworks must demonstrate a clear relationship through their shared artistic concept. | **15** |
+| | **Total** | | **25** |
+
+<!-- | Week | Stage | Required work | Points |
+|---|---|---|---:|
 | **W6** | **Individual Artistic Research** | Each student researches one selected artist, identifying and analyzing their artistic language, techniques, themes, and three key artistic features. | **5** |
 | **W7** | **Collaborative Planning and Mock-up** | Develop a shared concept combining both artists' approaches. Each student creates an individual sketch, mock-up, or prototype and gathers initial materials for their own composition. | **5** |
 | **W8** | **Final Artistic Diptych** | Each student completes one original graphic, video, or sound composition. Together, the two artworks must demonstrate a clear relationship through their shared artistic concept. | **15** |
-| | **Total** | | **25** |
+| | **Total** | | **25** | -->
 
 Each stage has separate instructions, assessment criteria, and submission requirements. Complete the stages in order, using feedback to develop and refine your work.
 
