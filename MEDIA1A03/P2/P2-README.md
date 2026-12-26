@@ -54,25 +54,29 @@ The two artworks should be connected through a shared concept while offering dis
 
 ## Production tracks
 
-Choose **one production track per pair**. Both students will work in the same medium, using the required software.
+Choose **one production track per pair**. Both students will work in the same medium, using the required software. Each student must produce **one original composition**, resulting in two connected artworks that form a diptych.
 
 | | Graphic Design | Film / Video | Music / Sound |
 |---|---|---|---|
 | **Required software** | Adobe Photoshop or Photopea | DaVinci Resolve | REAPER |
 | **Individual artwork** | One original graphic composition | One 30–60-second video | One 30–60-second sound composition |
 | **Pair's final output** | Two linked graphic compositions | Two linked short films | Two linked sound compositions |
-| **Original materials** | Student-created photographs, drawings, textures, typographic arrangements, and image manipulations | Student-recorded video footage. Sound recordings from Freesound are permitted with appropriate attribution. | All source sounds must be recorded or performed by the student. |
-| **Technical focus** | Layers, masks, image manipulation, typography, composition, and visual hierarchy | Cinematography, editing, sequencing, timing, and audiovisual relationships | Recording, editing, layering, sound processing, rhythm, and temporal organization |
-| **Creative possibilities** | Poster, editorial design, album cover, experimental graphic composition, etc. | Experimental film, moving-image collage, visual narrative, etc. | Electroacoustic composition, sound collage, instrumental or melodic composition |
-| **Process evidence** | Screenshots showing layers, masks, and image construction | Screenshots showing footage, editing, and timeline | Screenshots showing recordings, tracks, editing, and arrangement |
+| **Original materials** | Student-created and creatively transformed visual materials, including photographs, drawings, textures, and typography. | Original video footage recorded by the student. Sound recordings from Freesound are permitted with attribution. | At least 50% original source recordings. Remaining sounds may come from Freesound, with attribution. |
+| **Technical focus** | Layers, masks, image manipulation, typography, composition, and visual hierarchy | Cinematography, editing, sequencing, timing, and audiovisual relationships | Recording, sampling, editing, layering, sound processing, rhythm, and temporal organization |
+| **Creative possibilities** | Poster, editorial design, album cover, experimental graphic composition, etc. | Experimental film, moving-image collage, visual narrative, etc. | Electroacoustic composition, sound collage, rhythmic, instrumental, or melodic composition |
+| **Process evidence** | Screenshots showing layers, masks, and image construction | Screenshots showing original footage, editing, and timeline | Screenshots showing recordings, samples, tracks, processing, and arrangement |
 
 ### Original construction and source materials
 
-All compositions must demonstrate **substantial original work** and the application of techniques associated with the selected artists.
+All compositions must demonstrate **substantial original work** and the meaningful application of techniques associated with **both selected artists**.
 
-- **Graphic Design:** Construct and manipulate your composition using Photoshop or Photopea. You may combine original visual materials with externally sourced images, provided the resulting composition demonstrates substantial creative transformation and all sources are credited.
-- **Film / Video:** Record your own footage. You may use sound recordings from [Freesound](https://freesound.org/){:target="_blank" rel="noopener noreferrer"}, following their licensing and attribution requirements. The visual composition and editing must be your own.
-- **Music / Sound:** Record or perform all source sounds yourself. You may use instruments, voice, objects, environmental sounds, and REAPER's built-in audio processing tools. Premade loops and externally downloaded sound samples are not permitted.
+- **Graphic Design:** Construct and manipulate your composition using Photoshop or Photopea. You may combine original visual materials with externally sourced images, provided they are substantially transformed and integrated into your own composition. Credit all external materials.
+
+- **Film / Video:** Record all video footage yourself. You may use sound recordings from [Freesound](https://freesound.org/){:target="_blank" rel="noopener noreferrer"}, following their licensing and attribution requirements. Your cinematography, editing, and final audiovisual composition must be original.
+
+- **Music / Sound:** Create your composition in REAPER using sounds you record or perform yourself, including instruments, voice, everyday objects, and environmental recordings. You may also incorporate samples from [Freesound](https://freesound.org/){:target="_blank" rel="noopener noreferrer"}, provided **at least 50% of your distinct source recordings are original**. Edit, process, layer, or rearrange the sounds to develop your own composition. Credit external samples and follow their licensing requirements. Premade musical loops and complete backing tracks are not permitted.
+
+> **Music / Sound — 50% rule:** The percentage is calculated using the number of distinct source recordings, not the composition's duration or number of tracks. For example, if you use eight different recordings, at least four must be created by you. Duplicating, splitting, or processing one recording does not count as creating additional original sources.
 
 **Generative AI tools are not permitted to create artwork or source materials for this project.**
 
