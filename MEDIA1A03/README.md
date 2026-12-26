@@ -6,8 +6,8 @@
 
 ## Assessments
 
-[Project 1](P1/P1-README.md) 
-[Project 1](P2/P2-README.md) 
+- [Project 1](P1/P1-README.md) 
+- [Project 2](P2/P2-README.md) 
 
 ________________________________________________________________________
 
