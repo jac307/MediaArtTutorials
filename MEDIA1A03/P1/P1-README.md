@@ -54,6 +54,16 @@ You will also create an **original soundscape**, combining field recordings to e
 
 > **Original media only:** All photographs, videos, and audio recordings must be created by you at McMaster University or in the surrounding areas.
 
+### Editable project files and verification
+
+You must **keep your editable DaVinci Resolve project files and original source materials** throughout Project 1. These include your recorded photographs, video clips, audio recordings, and any other materials used to create your audiovisual mosaic.
+
+Although these files are not part of your initial submission, **you may be asked to provide them or demonstrate your editing process** to verify how your artwork was created, including your use of masks, video layering, editing, and sound composition.
+
+If requested, you must provide the original working files or demonstrate the relevant editing process. If you cannot provide sufficient evidence, you may be required to reconstruct the work. **If the required production process cannot be verified, the affected artwork may receive a grade of zero.**
+
+> **Important:** Exported MP4 files and process screenshots do not replace your editable DaVinci Resolve project or original recordings. Do not delete your source materials, flatten your editing timeline, or discard your project files after exporting.
+
 ---
 
 ### Required software — DaVinci Resolve
