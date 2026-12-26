@@ -82,6 +82,16 @@ All compositions must demonstrate **substantial original work** and the meaningf
 
 > Keep your original recordings, source materials, and editable working files. **You may be asked to provide them** to demonstrate your construction process.
 
+### Editable project files and verification
+
+You must **keep your editable project files and original source materials** throughout the project. These include Photoshop or Photopea files (PSD), DaVinci Resolve projects, REAPER projects (RPP), and any images, footage, or recordings used in your composition.
+
+Although these files are not part of your initial submission, **you may be asked to provide them or demonstrate your editing process** to verify how your artwork was created.
+
+If requested, you must provide the original working files or demonstrate the relevant editing process. If you cannot provide sufficient evidence, you may be required to reconstruct the work. **If the required production process cannot be verified, the affected artwork may receive a grade of zero.**
+
+> **Important:** Exported PDFs, MP4s, WAVs, and process screenshots do not replace your editable working files. Do not delete or flatten your original projects after exporting.
+
 ---
 
 ## The artistic diptych
