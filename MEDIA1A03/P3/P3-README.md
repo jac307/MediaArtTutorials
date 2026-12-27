@@ -27,10 +27,17 @@ The project develops across three weeks. Each stage prepares you for the next.
 
 | Week | Stage | Focus | Points |
 |---|---|---|---|
+| **W10** | [Technical Exploration](P3-W10.md) | Learn the selected tool, complete a guided exercise, and document initial experimentation. | **5** |
+| **W11** | [Concept and Prototype](P3-W11.md) | Develop your concept, create a working prototype, test it, and document feedback. | **5** |
+| **W12** | [Final Media Artwork and Research Journal](P3-W12.md) | Complete and present the artwork, document the creative process, and reflect on the final results. | **15** |
+| | | **Total** | **25** |
+
+<!-- 
 | **W10** | Technical Exploration | Learn the selected tool, complete a guided exercise, and document initial experimentation. | **5** |
 | **W11** | Concept and Prototype | Develop your concept, create a working prototype, test it, and document feedback. | **5** |
 | **W12** | Final Media Artwork and Research Journal | Complete and present the artwork, document the creative process, and reflect on the final results. | **15** |
-| | | **Total** | **25** |
+-->
+
 
 Each week has its own instructions and submission requirements. Consult the corresponding weekly page before beginning your work.
 
