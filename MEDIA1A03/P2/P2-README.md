@@ -7,7 +7,6 @@
 
 *Collaborative research and planning in pairs, with individual artistic production*
 
-
 <figure style="max-width: 900px; margin: 1.5em auto;">
 
   <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;">
@@ -29,9 +28,14 @@
 
   </div>
 
+
   <figcaption style="text-align: center; font-style: italic; font-size: 0.9em; margin-top: 0.75em;">
-    This assignment was inspired by the 2023 Wes Anderson social media trend, in which creators transformed everyday moments into short films using symmetrical framing, distinctive colour palettes, stylized compositions, and music associated with Anderson's cinematic style.
+  This assignment was inspired by the 2023 Wes Anderson social media trend, in which creators transformed everyday moments into short films using symmetrical framing, distinctive colour palettes, stylized compositions, and music associated with Anderson's cinematic style.
+  Videos (left to right): <strong>1.</strong> <a href="https://www.tiktok.com/@avawillyums" target="_blank" rel="noopener noreferrer">@avawillyums</a> (TikTok, original trend video);
+  <strong>2.</strong> <a href="https://www.instagram.com/wesandersonfc/" target="_blank" rel="noopener noreferrer">@wesandersonfc</a> (Instagram);
+  <strong>3.</strong> <a href="https://www.instagram.com/qmike/" target="_blank" rel="noopener noreferrer">@qmike</a> (Instagram).
   </figcaption>
+
 
 </figure>
 
@@ -49,6 +53,28 @@ Both compositions must demonstrate how the artistic approaches of **both artists
 > **Collaboration and individual responsibility:** Both students must participate in research, planning, and artistic production. You cannot divide the project so that one student completes the research while the other produces the artwork. Each student is responsible for their own research, prototype, and final composition.
 
 The two artworks should be connected through a shared concept while offering distinct interpretations. Your goal is not to reproduce existing artwork but to **analyze, reinterpret, and combine artistic approaches** to create something original.
+
+---
+
+## Project stages
+
+The project develops over three weeks, combining individual research and production with collaborative planning.
+
+| Week | Stage | Required work | Points |
+|---|---|---|---:|
+| **W6** | **[Individual Artistic Research](P2-W6.md)** | Each student researches one selected artist, identifying and analyzing their artistic language, techniques, themes, and three key artistic features. | **5** |
+| **W7** | **[Collaborative Planning and Mock-up](P2-W7.md)** | Develop a shared concept combining both artists' approaches. Each student creates an individual sketch, mock-up, or prototype and gathers initial materials for their own composition. | **5** |
+| **W8** | **[Final Artistic Diptych](P2-W8.md)** | Each student completes one original graphic, video, or sound composition. Together, the two artworks must demonstrate a clear relationship through their shared artistic concept. | **15** |
+| | **Total** | | **25** |
+
+<!-- | Week | Stage | Required work | Points |
+|---|---|---|---:|
+| **W6** | **Individual Artistic Research** | Each student researches one selected artist, identifying and analyzing their artistic language, techniques, themes, and three key artistic features. | **5** |
+| **W7** | **Collaborative Planning and Mock-up** | Develop a shared concept combining both artists' approaches. Each student creates an individual sketch, mock-up, or prototype and gathers initial materials for their own composition. | **5** |
+| **W8** | **Final Artistic Diptych** | Each student completes one original graphic, video, or sound composition. Together, the two artworks must demonstrate a clear relationship through their shared artistic concept. | **15** |
+| | **Total** | | **25** | -->
+
+Each stage has separate instructions, assessment criteria, and submission requirements. Complete the stages in order, using feedback to develop and refine your work.
 
 ---
 
@@ -114,26 +140,6 @@ Your two individual artworks must form a cohesive diptych through at least **two
 > **Important:** Creating one artwork inspired by Artist A and another inspired by Artist B does not meet the project requirements. **Both individual compositions must combine approaches from both artists AND connect to each other through a shared artistic concept.**
 
 ---
-
-## Project stages
-
-The project develops over three weeks, combining individual research and production with collaborative planning.
-
-| Week | Stage | Required work | Points |
-|---|---|---|---:|
-| **W6** | **[Individual Artistic Research](P2-W6.md)** | Each student researches one selected artist, identifying and analyzing their artistic language, techniques, themes, and three key artistic features. | **5** |
-| **W7** | **[Collaborative Planning and Mock-up](P2-W7.md)** | Develop a shared concept combining both artists' approaches. Each student creates an individual sketch, mock-up, or prototype and gathers initial materials for their own composition. | **5** |
-| **W8** | **[Final Artistic Diptych](P2-W8.md)** | Each student completes one original graphic, video, or sound composition. Together, the two artworks must demonstrate a clear relationship through their shared artistic concept. | **15** |
-| | **Total** | | **25** |
-
-<!-- | Week | Stage | Required work | Points |
-|---|---|---|---:|
-| **W6** | **Individual Artistic Research** | Each student researches one selected artist, identifying and analyzing their artistic language, techniques, themes, and three key artistic features. | **5** |
-| **W7** | **Collaborative Planning and Mock-up** | Develop a shared concept combining both artists' approaches. Each student creates an individual sketch, mock-up, or prototype and gathers initial materials for their own composition. | **5** |
-| **W8** | **Final Artistic Diptych** | Each student completes one original graphic, video, or sound composition. Together, the two artworks must demonstrate a clear relationship through their shared artistic concept. | **15** |
-| | **Total** | | **25** | -->
-
-Each stage has separate instructions, assessment criteria, and submission requirements. Complete the stages in order, using feedback to develop and refine your work.
 
 ### Individual and collaborative responsibilities
 
