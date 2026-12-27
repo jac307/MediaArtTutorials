@@ -13,17 +13,17 @@
 
     <video controls muted playsinline preload="metadata"
            style="width: 100%; aspect-ratio: 9/16; object-fit: contain;">
-      <source src="videos/Example-1.mp4" type="video/mp4">
+      <source src="media/Example-1.mp4" type="video/mp4">
     </video>
 
     <video controls muted playsinline preload="metadata"
            style="width: 100%; aspect-ratio: 9/16; object-fit: contain;">
-      <source src="videos/Example-2.mp4" type="video/mp4">
+      <source src="media/Example-2.mp4" type="video/mp4">
     </video>
 
     <video controls muted playsinline preload="metadata"
            style="width: 100%; aspect-ratio: 9/16; object-fit: contain;">
-      <source src="videos/Example-3.mp4" type="video/mp4">
+      <source src="media/Example-3.mp4" type="video/mp4">
     </video>
 
   </div>
