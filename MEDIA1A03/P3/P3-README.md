@@ -9,8 +9,6 @@
 
 ## Overview
 
-How can digital tools change the way we create, manipulate, and experience media?
-
 In this project, you will work in **groups of three** to create an original media artwork using a new creative technology. You will explore how media can be transformed through interaction, programming, generative systems, or nonlinear structures.
 
 Your group will choose **one of four production tracks**: Interactive Narrative, Live Coding, TouchDesigner + AI, or Interactive Game Design.
@@ -44,6 +42,10 @@ Your group must select **one of the four production tracks**. All three members 
 
 Each track has different technical and artistic expectations. Open the sections below to explore your options before making a decision.
 
+<!-- //////////
+Interactive Narrative - Twine
+////////// -->
+
 <details class="tutorial-section" id="track-twine">
   <summary>
     <span class="section-title" role="heading" aria-level="3">1. Interactive Narrative — Twine</span>
@@ -64,10 +66,10 @@ Each track has different technical and artistic expectations. Open the sections 
         loading="lazy">
     </a>
 
-    <a href="https://crowscrowscrows.itch.io/the-temple-of-no.png"
+    <a href="https://crowscrowscrows.itch.io/the-temple-of-no"
        target="_blank" rel="noopener noreferrer">
       <img
-        src="media/the-temple-of-no.jpg"
+        src="media/the-temple-of-no.png"
         alt="The Temple of No by Crows Crows Crows"
         style="width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 6px;"
         loading="lazy">
@@ -89,9 +91,11 @@ Each track has different technical and artistic expectations. Open the sections 
 
 </figure>
 
+---
+
 Use [Twine](https://twinery.org/){:target="_blank" rel="noopener noreferrer"} to create an interactive narrative combining **original writing, graphics, sound, and images and/or video**.
 
-Your group will develop a nonlinear story in which audience choices meaningfully influence how the narrative unfolds.
+**Main challenge:** Developing an original multimedia narrative with a coherent structure, visual presentation, and meaningful interaction.
 
 **Creative possibilities:**
 - Branching narratives with different perspectives, paths, or endings.
@@ -99,20 +103,18 @@ Your group will develop a nonlinear story in which audience choices meaningfully
 - Multimedia storytelling combining writing, illustrations, photography, video, and sound.
 - Experimental narratives using repetition, fragmented structures, or unexpected connections.
 
-**Content requirements:**
-- All narrative writing, graphics, images, video, and sound must be created by your group. Externally sourced creative materials and generative AI content are not permitted.
+**General Content requirements:**
 - The narrative must combine **text, original graphics, sound, and images and/or video**.
-- Audience choices must meaningfully influence the narrative, rather than simply move between pages.
-- The project must demonstrate intentional visual design, multimedia integration, and narrative structure.
+- All narrative writing, graphics, images, video, and sound must be created by your group. Externally sourced creative materials and generative AI content are not permitted.
 
-**Main challenge:** Developing an original multimedia narrative with a coherent structure, visual presentation, and meaningful interaction.
-
-**Focus:** Original content, nonlinear storytelling, multimedia composition, and audience experience.
-
-> **Working collaboratively with Twine:** Twine saves projects locally, even when using its online version. It does not support simultaneous editing. To work across computers, select **Publish to File** to export your project as an HTML file. Share the file with your group, then use **Import From File** in Twine to continue editing on another computer. Keep all external media files together and share them as well. Coordinate who is editing the current version to avoid overwriting changes. See [Twine's collaboration guide](https://twinery.org/reference/en/limitations/collaborating.html){:target="_blank" rel="noopener noreferrer"}.
+> **Working collaboratively with Twine:** Twine does not support simultaneous editing. However, you can save, share, and reopen project files on different computers to continue working. Coordinate with your group to avoid overwriting changes.
 
 </div>
 </details>
+
+<!-- //////////
+Live Coding — Estuary
+////////// -->
 
 <details class="tutorial-section" id="track-estuary">
   <summary>
@@ -121,22 +123,67 @@ Your group will develop a nonlinear story in which audience choices meaningfully
   </summary>
 <div class="section-content" markdown="1">
 
-Use [Estuary](https://estuary.mcmaster.ca/){:target="_blank" rel="noopener noreferrer"} to create an **experimental audiovisual composition or performance**.
 
-Your group must use **MiniTidal** for sound and **Hydra and/or CineCer0** for visuals. Explore how changing code in real time transforms rhythms, patterns, images, and their relationships.
+<figure style="max-width: 900px; margin: 1.5em auto;">
 
-**Main challenge:** Learning to manipulate sound and visuals through code. The emphasis is on experimentation and audiovisual relationships rather than conventional production techniques.
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: stretch;">
 
-**Example**
+    <a href="https://www.youtube.com/channel/UCmPNp4jfOpNmLggqEpOZvew"
+       target="_blank" rel="noopener noreferrer">
+      <img
+        src="media/livecodera-hamilton.png"
+        alt="LivecoderA Hamilton live coding performances"
+        style="width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 6px;"
+        loading="lazy">
+    </a>
 
-<a href="EXAMPLE-URL" target="_blank" rel="noopener noreferrer">
-  <img src="media/estuary-example.jpg" alt="Example of an audiovisual live coding performance" style="width: 100%; max-width: 650px; height: auto; display: block; border-radius: 6px;" loading="lazy">
-</a>
+    <a href="https://www.youtube.com/watch?v=nmjmmDvLkT0"
+       target="_blank" rel="noopener noreferrer">
+      <img
+        src="media/tidalcycles-hydra-performance.png"
+        alt="TidalCycles and Hydra live coded audiovisual performance by Abhinay Khoparzi and Samarth Gulati"
+        style="width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 6px;"
+        loading="lazy">
+    </a>
 
-*Example title and creator. Briefly describe how code is used to generate or manipulate sound and visuals. [Watch the performance](EXAMPLE-URL){:target="_blank" rel="noopener noreferrer"}.*
+  </div>
+
+  <figcaption style="text-align: center; font-style: italic; font-size: 0.9em; margin-top: 0.75em;">
+    Left:
+    <a href="https://www.youtube.com/channel/UCmPNp4jfOpNmLggqEpOZvew" target="_blank" rel="noopener noreferrer">LivecoderA Hamilton</a>,
+    a collection of live coding performances exploring experimental sound, visuals, and collaborative creative practices.
+    <br>
+    Right:
+    <a href="https://www.youtube.com/watch?v=nmjmmDvLkT0" target="_blank" rel="noopener noreferrer">TidalCycles + Hydra Live Coded Performance</a>
+    by Abhinay Khoparzi and Samarth Gulati (2020), an audiovisual performance using code to generate music and visuals.
+    <br>
+    These examples demonstrate how live coding can be used for experimental audiovisual creation. The second performance uses TidalCycles and Hydra directly rather than within Estuary. For Project 3, your group must use <strong>MiniTidal and Hydra and/or CineCer0 within Estuary</strong> to develop your own audiovisual composition.
+  </figcaption>
+
+</figure>
+
+Use [Estuary](https://estuary.mcmaster.ca/){:target="_blank" rel="noopener noreferrer"} to create an **experimental audiovisual composition or performance** using live coding to generate and manipulate sound and visuals in real time.
+
+**Main challenge:** Learning to use code as an artistic tool, experimenting with sound and visual transformations, and developing meaningful audiovisual relationships through collaborative performance.
+
+**Creative possibilities:**
+- Generative music and rhythmic patterns using repetition, variation, and layering.
+- Abstract visual compositions exploring colour, movement, patterns, and transformations.
+- Audiovisual performances connecting changes in sound and visuals.
+- Experimental compositions using improvisation, unexpected combinations, and live manipulation of code.
+
+**General Content requirements:**
+- The composition must combine **sound created with MiniTidal** and **visuals created or manipulated with Hydra and/or CineCer0**.
+- Your group must experiment with and modify the code to develop an original audiovisual composition. Simply reproducing tutorial examples is not sufficient.
+
+> **Working collaboratively with Estuary:** Estuary supports real-time collaborative editing and performance through shared online sessions. Group members can work on different parts of the audiovisual composition simultaneously.
 
 </div>
 </details>
+
+<!-- //////////
+Interactive Systems + AI
+////////// -->
 
 <details class="tutorial-section" id="track-touchdesigner">
   <summary>
@@ -145,22 +192,28 @@ Your group must use **MiniTidal** for sound and **Hydra and/or CineCer0** for vi
   </summary>
 <div class="section-content" markdown="1">
 
-Use [TouchDesigner](https://derivative.ca/){:target="_blank" rel="noopener noreferrer"} to create a visual or audiovisual system that responds to audience input.
+Use [TouchDesigner](https://derivative.ca/){:target="_blank" rel="noopener noreferrer"} to create an **experimental interactive visual or audiovisual artwork** combining real-time media manipulation with **AI-based motion tracking, generative AI, or both**.
 
-Your group may explore **AI-based motion tracking, generative AI, or a combination of both**, using movement, gestures, sound, or other inputs to transform media.
+**Main challenge:** Learning to build an interactive system that connects audience input, AI-based processes, and media transformations to create a meaningful artistic experience.
 
-**Main challenge:** Building a functioning interactive system and experimenting with the relationship between input, transformation, and output. The final artwork may be abstract or exploratory.
+**Creative possibilities:**
+- Hand or body movements controlling graphic shapes, colours, particles, or animations.
+- Interactive visual compositions responding to gestures, movement, or sound.
+- Generative AI imagery transformed through audience input or changing parameters.
+- Experimental audiovisual installations exploring relationships between human interaction, artificial intelligence, and digital media.
 
-**Example**
+**General Content requirements:**
+- The project must incorporate **AI-based motion tracking, generative AI, or both** within TouchDesigner.
+- Your group must develop an original artistic concept and modify the TouchDesigner network to create its own interactive system. Simply reproducing tutorial examples or displaying AI-generated imagery is not sufficient.
 
-<a href="EXAMPLE-URL" target="_blank" rel="noopener noreferrer">
-  <img src="media/touchdesigner-example.jpg" alt="Example of an interactive artwork created with TouchDesigner" style="width: 100%; max-width: 650px; height: auto; display: block; border-radius: 6px;" loading="lazy">
-</a>
-
-*Example title and creator. Briefly describe how audience input or AI processes transform the artwork. [Explore the project](EXAMPLE-URL){:target="_blank" rel="noopener noreferrer"}.*
+> **Working collaboratively with TouchDesigner:** TouchDesigner does not provide built-in simultaneous editing of the same project. Group members can share project files, develop different components, and combine their work. Coordinate file versions to avoid overwriting changes. AI-based tools may require additional installation or compatible computer hardware.
 
 </div>
 </details>
+
+<!-- //////////
+Interactive Game — Microsoft PowerPoint
+////////// -->
 
 <details class="tutorial-section" id="track-powerpoint">
   <summary>
@@ -169,28 +222,29 @@ Your group may explore **AI-based motion tracking, generative AI, or a combinati
   </summary>
 <div class="section-content" markdown="1">
 
-Use **Microsoft PowerPoint** to create an original game using slides, hyperlinks, animations, triggers, and interactive navigation.
+Use the **desktop version of Microsoft PowerPoint (not PowerPoint Online)** to create an **original interactive video game** combining slides, hyperlinks, animations, triggers, and visual design to develop a complete, playable experience.
 
-Your group will develop a **more fully realized game experience**, including original graphics, game mechanics, player choices, visual consistency, and different outcomes.
+**Main challenge:** Designing a fully developed game with meaningful mechanics, intuitive navigation, original graphics, and a consistent visual identity using software not primarily intended for game development.
 
-Because PowerPoint is a more familiar tool, greater development of the final game is expected.
+**Creative possibilities:**
+- Puzzle or escape-room games requiring players to solve challenges and unlock new areas.
+- Exploration games where players interact with objects, discover clues, and navigate environments.
+- Interactive adventures featuring branching paths, decisions, and different outcomes.
+- Experimental games exploring visual patterns, memory, timing, or problem-solving.
 
-**Main challenge:** Designing and building a complete, playable game with engaging mechanics and a coherent visual interface.
+**General Content requirements:**
+- The game must include **original graphics, meaningful player choices, interactive mechanics, animations, and different outcomes**.
+- The final project must be fully playable, with clear instructions, consistent visual design, and functioning interactions. A conventional presentation with clickable slides is not sufficient.
+- Because PowerPoint is a more familiar tool, **greater artistic development and refinement of the final game are expected**.
 
-**Example**
-
-<a href="EXAMPLE-URL" target="_blank" rel="noopener noreferrer">
-  <img src="media/powerpoint-example.jpg" alt="Example of an interactive game created with PowerPoint" style="width: 100%; max-width: 650px; height: auto; display: block; border-radius: 6px;" loading="lazy">
-</a>
-
-*Example title and creator. Briefly describe the game's mechanics and how players interact with its interface. [Explore the game](EXAMPLE-URL){:target="_blank" rel="noopener noreferrer"}.*
+> **Working collaboratively with PowerPoint:** Use the desktop application to develop and test your game. Group members can share the PowerPoint file through OneDrive and collaborate using the installed application. Coordinate changes to hyperlinks, navigation, and animations to ensure the game functions correctly.
 
 </div>
 </details>
 
-> **Choosing a track:** All four options have equal assessment value, but the balance of technical and artistic work differs. Consider your group's interests, skills, and willingness to experiment with unfamiliar technology.
-
 The specific technical requirements and minimum features for each track will be explained in **W11 — Concept and Prototype**.
+
+> **Choosing a track:** All four options have equal assessment value, but the balance of technical and artistic work differs. Consider your group's interests, skills, and willingness to experiment with unfamiliar technology.
 
 ---
 
@@ -228,46 +282,33 @@ The journal should demonstrate **how your project developed**, not simply docume
 
 ---
 
-## Artistic and technical expectations
+## Tutorial preparation and engagement
 
-Regardless of the production track, your group must demonstrate:
+**Read the weekly instructions before attending your tutorial.** Your preparation depends on when your tutorial takes place.
 
-**1. Original artistic concept**
+| Tutorial schedule | Expectations |
+|---|---|
+| **Early-week tutorials (Monday–Wednesday)** | You may begin your weekly activities during tutorial time, provided you have read the instructions and arrive prepared with the required materials. |
+| **Late-week tutorials (Wednesday–Friday)** | Begin your weekly activities before your tutorial. Bring your progress and use class time to continue, receive feedback, and complete the required work. |
 
-Develop an original idea that makes purposeful use of the selected technology. Your project should not simply reproduce an existing tutorial, example, or template.
+> **In-person engagement is graded.** Weekly assessments consider your preparation, participation, and progress during tutorial time, as well as completion of the required activities.
 
-**2. Meaningful media modification**
-
-Demonstrate how the selected technology transforms or organizes media through code, interaction, nonlinear navigation, or computational processes.
-
-**3. Intentional design**
-
-Consider composition, hierarchy, colour, typography, sound, rhythm, movement, interaction, and audience experience where relevant to your track.
-
-**4. Functionality and testing**
-
-Test your project to ensure that its interactions, audiovisual elements, or live performance operate as intended.
-
-**5. Documented experimentation**
-
-Show evidence of the decisions, experiments, difficulties, feedback, and revisions that contributed to the final result.
+Tutorial time is for software exploration, technical experimentation, collaborative planning, prototype development, testing, and feedback. Your group will also need to work outside class to develop the final artwork, document your process, and complete individual responsibilities.
 
 ---
 
 ## Assessment and submissions
 
-Project 3 is worth **25 points**, distributed across the three weekly activities.
+- **W10 — Technical Exploration (5 points):** Assessed through a completion-based rubric considering individual technical exercises, experimentation, required documentation, progress, and tutorial engagement.
+- **W11 — Concept and Prototype (5 points):** Assessed through a completion-based rubric considering the group's artistic concept, technical development, working prototype, documentation, collaboration, and tutorial engagement.
+- **W12 — Final Media Artwork and Research Journal (15 points):** Assessed through a detailed rubric considering the requirements of the selected production track, artistic and technical decisions, originality, functionality, experimentation, collaborative development, and critical reflection.
 
-Some components are submitted collaboratively, while others are completed individually. Follow each week's instructions for the required files, formats, and organization.
+Some materials will be submitted individually, while others will be submitted as a group through **Avenue to Learn**. Follow the submission instructions for each stage.
 
-Your work will be assessed according to:
+**Keep your original media materials, experiments, code, prototypes, editable project files, and previous versions.** These may be requested to verify the development of your project and each student's contributions.
 
-- Completion and application of the required technical activities.
-- Originality and development of the artistic concept.
-- Meaningful use of the chosen software and media modification techniques.
-- Quality of artistic and technical decisions.
-- Collaboration, experimentation, documentation, and critical reflection.
+Check **Avenue to Learn** for current deadlines, grace periods, submission folders, rubrics, and course updates.
 
-**Keep your editable project files, source materials, code, and working versions.** You may be asked to provide them or demonstrate how your project was constructed.
+---
 
-Check **Avenue to Learn** for submission deadlines, grace periods, rubrics, and course updates.
+Credits: Jessica A. Rodríguez
