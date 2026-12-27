@@ -88,7 +88,7 @@ Interactive Narrative - Twine
     <a href="https://crowscrowscrows.itch.io/the-temple-of-no" target="_blank" rel="noopener noreferrer">The Temple of No</a>
     by Crows Crows Crows (2016), an illustrated interactive adventure combining text, graphics, sound, and narrative choices.
     <br>
-    These projects demonstrate different approaches to interactive storytelling. Explore how the artists combine narrative, visual and sonic elements, and audience choices to shape the experience. For Project 3, your group must create its own writing and multimedia materials.
+    These projects demonstrate different approaches to interactive storytelling. Explore how the artists combine narrative, visual and sonic elements, and audience choices to shape the experience.
   </figcaption>
 
 </figure>
@@ -159,7 +159,7 @@ Live Coding — Estuary
     <a href="https://www.youtube.com/watch?v=nmjmmDvLkT0" target="_blank" rel="noopener noreferrer">TidalCycles + Hydra Live Coded Performance</a>
     by Abhinay Khoparzi and Samarth Gulati (2020), an audiovisual performance using code to generate music and visuals.
     <br>
-    These examples demonstrate how live coding can be used for experimental audiovisual creation. The second performance uses TidalCycles and Hydra directly rather than within Estuary. For Project 3, your group must use <strong>MiniTidal and Hydra and/or CineCer0 within Estuary</strong> to develop your own audiovisual composition.
+    These examples demonstrate how live coding can be used for experimental audiovisual creation. The second performance uses TidalCycles and Hydra directly rather than within Estuary.
   </figcaption>
 
 </figure>
@@ -232,7 +232,7 @@ Interactive Systems + AI
        target="_blank" rel="noopener noreferrer">Duga</a>
     by Jessica A. Rodríguez, in collaboration with Alejandro Brianza, an experimental visual-music composition combining archival imagery, digital editing, monoprinting, and generative AI in TouchDesigner.
     <br>
-    These artworks demonstrate two approaches to media transformation in TouchDesigner: motion tracking to control visuals and generative AI to reinterpret imagery. For Project 3, your group will explore either approach or combine both to develop an original interactive artwork.
+    These artworks demonstrate two approaches to media transformation in TouchDesigner: motion tracking to control visuals and generative AI to reinterpret imagery.
   </figcaption>
 
 </figure>
@@ -305,7 +305,7 @@ Interactive Game — Microsoft PowerPoint
        target="_blank" rel="noopener noreferrer">Adventure.pptx</a>
     by Gorypixels and Paranoia Games, an exploration game using PowerPoint animations, interactive navigation, and multiple endings.
     <br>
-    These projects demonstrate how PowerPoint can be used to create playable games rather than conventional presentations. Explore how the artists use graphics, navigation, player choices, and game mechanics to build interactive experiences. For Project 3, your group must develop its own original game concept, visual design, and interactive mechanics.
+    These projects demonstrate how PowerPoint can be used to create playable games rather than conventional presentations. Explore how the artists use graphics, navigation, player choices, and game mechanics to build interactive experiences.
   </figcaption>
 
 </figure>
