@@ -40,81 +40,157 @@ Each week has its own instructions and submission requirements. Consult the corr
 
 ## Choose your production track
 
-Your group must select **one production track**. All three members will work together to create one final project.
+Your group must select **one of the four production tracks**. All three members will work together to create one final artwork.
 
-### 1. Interactive Narrative — Twine
+Each track has different technical and artistic expectations. Open the sections below to explore your options before making a decision.
 
-Create an original interactive story or nonlinear narrative in which the audience's choices influence how the work unfolds.
+<details class="tutorial-section" id="track-twine">
+  <summary>
+    <span class="section-title" role="heading" aria-level="3">1. Interactive Narrative — Twine</span>
+    <span class="section-description">Create an original multimedia narrative with branching paths and meaningful audience choices.</span>
+  </summary>
+<div class="section-content" markdown="1">
 
-Use [Twine](https://twinery.org/){:target="_blank" rel="noopener noreferrer"} to develop connected passages, branching paths, and multimedia elements.
+<figure style="max-width: 900px; margin: 1.5em auto;">
 
-Your project should explore how interaction changes the structure, meaning, or experience of a narrative.
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: stretch;">
+
+    <a href="https://www.collection.eliterature.org/3/work.html?work=with-those-we-love-alive"
+       target="_blank" rel="noopener noreferrer">
+      <img
+        src="media/with-those-we-love-alive.png"
+        alt="With Those We Love Alive by Porpentine Charity Heartscape"
+        style="width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 6px;"
+        loading="lazy">
+    </a>
+
+    <a href="https://crowscrowscrows.itch.io/the-temple-of-no.png"
+       target="_blank" rel="noopener noreferrer">
+      <img
+        src="media/the-temple-of-no.jpg"
+        alt="The Temple of No by Crows Crows Crows"
+        style="width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 6px;"
+        loading="lazy">
+    </a>
+
+  </div>
+
+  <figcaption style="text-align: center; font-style: italic; font-size: 0.9em; margin-top: 0.75em;">
+    Left:
+    <a href="https://www.collection.eliterature.org/3/work.html?work=with-those-we-love-alive" target="_blank" rel="noopener noreferrer">With Those We Love Alive</a>
+    by Porpentine Charity Heartscape (2014), an experimental interactive narrative combining text, music, and audience participation.
+    <br>
+    Right:
+    <a href="https://crowscrowscrows.itch.io/the-temple-of-no" target="_blank" rel="noopener noreferrer">The Temple of No</a>
+    by Crows Crows Crows (2016), an illustrated interactive adventure combining text, graphics, sound, and narrative choices.
+    <br>
+    These projects demonstrate different approaches to interactive storytelling. Explore how the artists combine narrative, visual and sonic elements, and audience choices to shape the experience. For Project 3, your group must create its own writing and multimedia materials.
+  </figcaption>
+
+</figure>
+
+Use [Twine](https://twinery.org/){:target="_blank" rel="noopener noreferrer"} to create an interactive narrative combining **original writing, graphics, sound, and images and/or video**.
+
+Your group will develop a nonlinear story in which audience choices meaningfully influence how the narrative unfolds.
 
 **Creative possibilities:**
-- Branching stories with different perspectives or outcomes.
+- Branching narratives with different perspectives, paths, or endings.
 - Interactive fiction exploring memory, identity, space, or personal experiences.
-- Nonlinear narratives combining writing, images, audio, and video.
-- Experimental storytelling using repetition, fragmented structures, or unexpected connections.
+- Multimedia storytelling combining writing, illustrations, photography, video, and sound.
+- Experimental narratives using repetition, fragmented structures, or unexpected connections.
 
-**Original content requirement:** All narrative writing and multimedia materials must be created by your group. This includes text, photographs, illustrations, video, and sound. Do not use externally sourced creative content or generative AI to produce the story or its media.
+**Content requirements:**
+- All narrative writing, graphics, images, video, and sound must be created by your group. Externally sourced creative materials and generative AI content are not permitted.
+- The narrative must combine **text, original graphics, sound, and images and/or video**.
+- Audience choices must meaningfully influence the narrative, rather than simply move between pages.
+- The project must demonstrate intentional visual design, multimedia integration, and narrative structure.
 
-You may consult tutorials and technical references to learn how to implement the interactions.
+**Main challenge:** Developing an original multimedia narrative with a coherent structure, visual presentation, and meaningful interaction.
 
-**Focus:** Original storytelling, narrative structure, visual presentation, and meaningful audience choices.
+**Focus:** Original content, nonlinear storytelling, multimedia composition, and audience experience.
 
-### 2. Live Coding — Estuary
+> **Working collaboratively with Twine:** Twine saves projects locally, even when using its online version. It does not support simultaneous editing. To work across computers, select **Publish to File** to export your project as an HTML file. Share the file with your group, then use **Import From File** in Twine to continue editing on another computer. Keep all external media files together and share them as well. Coordinate who is editing the current version to avoid overwriting changes. See [Twine's collaboration guide](https://twinery.org/reference/en/limitations/collaborating.html){:target="_blank" rel="noopener noreferrer"}.
 
-Create a collaborative audiovisual composition using [Estuary](https://estuary.mcmaster.ca/){:target="_blank" rel="noopener noreferrer"}, a browser-based environment for live coding.
+</div>
+</details>
 
-Your group must use **MiniTidal** to create and manipulate sound, together with **Hydra and/or CineCer0** to create or manipulate visuals.
+<details class="tutorial-section" id="track-estuary">
+  <summary>
+    <span class="section-title" role="heading" aria-level="3">2. Live Coding — Estuary</span>
+    <span class="section-description">Experiment with sound and visuals through collaborative live coding.</span>
+  </summary>
+<div class="section-content" markdown="1">
 
-Explore how programming can function as an artistic practice, allowing sounds and images to change through live modifications to code.
+Use [Estuary](https://estuary.mcmaster.ca/){:target="_blank" rel="noopener noreferrer"} to create an **experimental audiovisual composition or performance**.
 
-**Creative possibilities:**
-- Generative musical patterns and rhythmic structures.
-- Abstract visuals responding to musical changes.
-- Live manipulation of images, video, text, and sound.
-- Experimental audiovisual performances combining repetition, variation, and improvisation.
+Your group must use **MiniTidal** for sound and **Hydra and/or CineCer0** for visuals. Explore how changing code in real time transforms rhythms, patterns, images, and their relationships.
 
-Your composition must include both audio and visual elements, with meaningful relationships between them.
+**Main challenge:** Learning to manipulate sound and visuals through code. The emphasis is on experimentation and audiovisual relationships rather than conventional production techniques.
 
-**Focus:** Live coding, audiovisual relationships, creative experimentation, and collaborative performance.
+**Example**
 
-### 3. Interactive Systems + AI — TouchDesigner
+<a href="EXAMPLE-URL" target="_blank" rel="noopener noreferrer">
+  <img src="media/estuary-example.jpg" alt="Example of an audiovisual live coding performance" style="width: 100%; max-width: 650px; height: auto; display: block; border-radius: 6px;" loading="lazy">
+</a>
 
-Create an interactive visual or audiovisual artwork using [TouchDesigner](https://derivative.ca/){:target="_blank" rel="noopener noreferrer"} and an AI-based tool or process.
+*Example title and creator. Briefly describe how code is used to generate or manipulate sound and visuals. [Watch the performance](EXAMPLE-URL){:target="_blank" rel="noopener noreferrer"}.*
 
-Explore how cameras, body movements, gestures, sounds, or other inputs can control and transform media in real time.
+</div>
+</details>
 
-Depending on the techniques available, your project may incorporate machine-learning-based tracking, computer vision, or generative AI.
+<details class="tutorial-section" id="track-touchdesigner">
+  <summary>
+    <span class="section-title" role="heading" aria-level="3">3. Interactive Systems + AI — TouchDesigner</span>
+    <span class="section-description">Create an experimental interactive artwork using motion tracking, generative AI, or both.</span>
+  </summary>
+<div class="section-content" markdown="1">
 
-**Creative possibilities:**
-- Hand movements controlling graphic shapes, colours, or particles.
-- Body or gesture tracking influencing visual compositions.
-- Interactive audiovisual systems responding to audience participation.
-- Generative imagery influenced by movement, sound, or other inputs.
+Use [TouchDesigner](https://derivative.ca/){:target="_blank" rel="noopener noreferrer"} to create a visual or audiovisual system that responds to audience input.
 
-Your project must include a meaningful relationship between **input, transformation, and output**. AI-generated imagery or tracking data alone is not sufficient; your group must design how the system behaves and how the audience interacts with it.
+Your group may explore **AI-based motion tracking, generative AI, or a combination of both**, using movement, gestures, sound, or other inputs to transform media.
 
-**Focus:** Interactive systems, real-time media, AI-based processes, and audience participation.
+**Main challenge:** Building a functioning interactive system and experimenting with the relationship between input, transformation, and output. The final artwork may be abstract or exploratory.
 
-### 4. Interactive Game Design — Microsoft PowerPoint
+**Example**
 
-Create an original interactive game using Microsoft PowerPoint.
+<a href="EXAMPLE-URL" target="_blank" rel="noopener noreferrer">
+  <img src="media/touchdesigner-example.jpg" alt="Example of an interactive artwork created with TouchDesigner" style="width: 100%; max-width: 650px; height: auto; display: block; border-radius: 6px;" loading="lazy">
+</a>
 
-Explore how slides, hyperlinks, animations, transitions, and visual composition can be used to create a playable experience.
+*Example title and creator. Briefly describe how audience input or AI processes transform the artwork. [Explore the project](EXAMPLE-URL){:target="_blank" rel="noopener noreferrer"}.*
 
-Your project must go beyond a conventional slideshow. Players should be able to navigate, make choices, and experience different outcomes through interaction.
+</div>
+</details>
 
-**Creative possibilities:**
-- Puzzle or exploration games.
-- Nonlinear adventures with branching decisions.
-- Interactive visual narratives.
-- Games built around observation, timing, memory, or problem-solving.
+<details class="tutorial-section" id="track-powerpoint">
+  <summary>
+    <span class="section-title" role="heading" aria-level="3">4. Interactive Game — Microsoft PowerPoint</span>
+    <span class="section-description">Design a complete, playable game with original graphics, meaningful decisions, and interactive mechanics.</span>
+  </summary>
+<div class="section-content" markdown="1">
 
-Develop an original concept, create your own game structure, and design a consistent visual interface.
+Use **Microsoft PowerPoint** to create an original game using slides, hyperlinks, animations, triggers, and interactive navigation.
 
-**Focus:** Game mechanics, navigation, interaction design, visual communication, and player experience.
+Your group will develop a **more fully realized game experience**, including original graphics, game mechanics, player choices, visual consistency, and different outcomes.
+
+Because PowerPoint is a more familiar tool, greater development of the final game is expected.
+
+**Main challenge:** Designing and building a complete, playable game with engaging mechanics and a coherent visual interface.
+
+**Example**
+
+<a href="EXAMPLE-URL" target="_blank" rel="noopener noreferrer">
+  <img src="media/powerpoint-example.jpg" alt="Example of an interactive game created with PowerPoint" style="width: 100%; max-width: 650px; height: auto; display: block; border-radius: 6px;" loading="lazy">
+</a>
+
+*Example title and creator. Briefly describe the game's mechanics and how players interact with its interface. [Explore the game](EXAMPLE-URL){:target="_blank" rel="noopener noreferrer"}.*
+
+</div>
+</details>
+
+> **Choosing a track:** All four options have equal assessment value, but the balance of technical and artistic work differs. Consider your group's interests, skills, and willingness to experiment with unfamiliar technology.
+
+The specific technical requirements and minimum features for each track will be explained in **W11 — Concept and Prototype**.
 
 ---
 
