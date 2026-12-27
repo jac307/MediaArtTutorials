@@ -5,8 +5,6 @@
 
 # Project 2 — Media Literacy
 
-*Collaborative research and planning in pairs, with individual artistic production*
-
 <figure style="max-width: 900px; margin: 1.5em auto;">
 
   <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;">
@@ -38,7 +36,6 @@
 
 
 </figure>
-
 
 ---
 
