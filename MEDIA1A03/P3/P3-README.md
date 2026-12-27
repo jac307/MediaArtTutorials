@@ -42,6 +42,8 @@ Your group must select **one of the four production tracks**. All three members 
 
 Each track has different technical and artistic expectations. Open the sections below to explore your options before making a decision.
 
+> **Choosing a track:** All four options have equal assessment value, but the balance of technical and artistic work differs. Consider your group's interests, skills, and willingness to experiment with unfamiliar technology.
+
 <!-- //////////
 Interactive Narrative - Twine
 ////////// -->
@@ -211,7 +213,7 @@ Interactive Systems + AI
     <a href="https://vimeo.com/1258209259"
        target="_blank" rel="noopener noreferrer">
       <img
-        src="media/duga.png"
+        src="media/duga.jpg"
         alt="Duga by Jessica A. Rodríguez in collaboration with Alejandro Brianza, a visual-music composition using generative AI"
         style="width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 6px;"
         loading="lazy">
@@ -331,8 +333,6 @@ Use the **desktop version of Microsoft PowerPoint (not PowerPoint Online)** to c
 </details>
 
 The specific technical requirements and minimum features for each track will be explained in **W11 — Concept and Prototype**.
-
-> **Choosing a track:** All four options have equal assessment value, but the balance of technical and artistic work differs. Consider your group's interests, skills, and willingness to experiment with unfamiliar technology.
 
 ---
 
