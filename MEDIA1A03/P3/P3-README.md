@@ -162,6 +162,8 @@ Live Coding — Estuary
 
 </figure>
 
+---
+
 Use [Estuary](https://estuary.mcmaster.ca/){:target="_blank" rel="noopener noreferrer"} to create an **experimental audiovisual composition or performance** using live coding to generate and manipulate sound and visuals in real time.
 
 **Main challenge:** Learning to use code as an artistic tool, experimenting with sound and visual transformations, and developing meaningful audiovisual relationships through collaborative performance.
@@ -192,6 +194,49 @@ Interactive Systems + AI
   </summary>
 <div class="section-content" markdown="1">
 
+
+<figure style="max-width: 900px; margin: 1.5em auto;">
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: stretch;">
+
+    <a href="https://vimeo.com/1143858244"
+       target="_blank" rel="noopener noreferrer">
+      <img
+        src="media/mimika.png"
+        alt="MIMIKA by Aelion, an interactive installation using hand tracking"
+        style="width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 6px;"
+        loading="lazy">
+    </a>
+
+    <a href="https://vimeo.com/1258209259"
+       target="_blank" rel="noopener noreferrer">
+      <img
+        src="media/duga.png"
+        alt="Duga by Jessica A. Rodríguez in collaboration with Alejandro Brianza, a visual-music composition using generative AI"
+        style="width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 6px;"
+        loading="lazy">
+    </a>
+
+  </div>
+
+  <figcaption style="text-align: center; font-style: italic; font-size: 0.9em; margin-top: 0.75em;">
+    Left:
+    <a href="https://vimeo.com/1143858244"
+       target="_blank" rel="noopener noreferrer">MIMIKA</a>
+    by Aelion, an interactive installation using hand tracking and TouchDesigner to transform audience gestures into generative visual compositions.
+    <br>
+    Right:
+    <a href="https://vimeo.com/1258209259"
+       target="_blank" rel="noopener noreferrer">Duga</a>
+    by Jessica A. Rodríguez, in collaboration with Alejandro Brianza, an experimental visual-music composition combining archival imagery, digital editing, monoprinting, and generative AI in TouchDesigner.
+    <br>
+    These artworks demonstrate two approaches to media transformation in TouchDesigner: motion tracking to control visuals and generative AI to reinterpret imagery. For Project 3, your group will explore either approach or combine both to develop an original interactive artwork.
+  </figcaption>
+
+</figure>
+
+---
+
 Use [TouchDesigner](https://derivative.ca/){:target="_blank" rel="noopener noreferrer"} to create an **experimental interactive visual or audiovisual artwork** combining real-time media manipulation with **AI-based motion tracking, generative AI, or both**.
 
 **Main challenge:** Learning to build an interactive system that connects audience input, AI-based processes, and media transformations to create a meaningful artistic experience.
@@ -221,6 +266,49 @@ Interactive Game — Microsoft PowerPoint
     <span class="section-description">Design a complete, playable game with original graphics, meaningful decisions, and interactive mechanics.</span>
   </summary>
 <div class="section-content" markdown="1">
+
+
+<figure style="max-width: 900px; margin: 1.5em auto;">
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: stretch;">
+
+    <a href="https://www.tinachan.ca/?utm_source=chatgpt.com"
+       target="_blank" rel="noopener noreferrer">
+      <img
+        src="media/hit-esc.png"
+        alt="Hit ESC by Tina Chan and David Dufour, an interactive PowerPoint escape-room game"
+        style="width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 6px;"
+        loading="lazy">
+    </a>
+
+    <a href="https://gorypixels.itch.io/adventurepptx"
+       target="_blank" rel="noopener noreferrer">
+      <img
+        src="media/adventure-pptx.png"
+        alt="Adventure.pptx by Gorypixels and Paranoia Games, a PowerPoint exploration game"
+        style="width: 100%; height: 260px; object-fit: cover; display: block; border-radius: 6px;"
+        loading="lazy">
+    </a>
+
+  </div>
+
+  <figcaption style="text-align: center; font-style: italic; font-size: 0.9em; margin-top: 0.75em;">
+    Left:
+    <a href="https://www.tinachan.ca/?utm_source=chatgpt.com"
+       target="_blank" rel="noopener noreferrer">Hit ESC</a>
+    by Tina Chan and David Dufour (2019), an interactive escape-room adventure combining puzzles, object searches, dialogue choices, and mini-games.
+    <br>
+    Right:
+    <a href="https://gorypixels.itch.io/adventurepptx"
+       target="_blank" rel="noopener noreferrer">Adventure.pptx</a>
+    by Gorypixels and Paranoia Games, an exploration game using PowerPoint animations, interactive navigation, and multiple endings.
+    <br>
+    These projects demonstrate how PowerPoint can be used to create playable games rather than conventional presentations. Explore how the artists use graphics, navigation, player choices, and game mechanics to build interactive experiences. For Project 3, your group must develop its own original game concept, visual design, and interactive mechanics.
+  </figcaption>
+
+</figure>
+
+---
 
 Use the **desktop version of Microsoft PowerPoint (not PowerPoint Online)** to create an **original interactive video game** combining slides, hyperlinks, animations, triggers, and visual design to develop a complete, playable experience.
 
