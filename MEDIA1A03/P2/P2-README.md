@@ -30,7 +30,7 @@
 
 
   <figcaption style="text-align: center; font-style: italic; font-size: 0.9em; margin-top: 0.75em;">
-  This assignment was inspired by the 2023 Wes Anderson social media trend, in which creators transformed everyday moments into short films using symmetrical framing, distinctive colour palettes, stylized compositions, and music associated with Anderson's cinematic style.
+  This assignment was inspired by the 2023 Wes Anderson social media trend, in which creators transformed everyday moments into short films using symmetrical framing, distinctive colour palettes, stylized compositions, and music associated with Anderson's cinematic style. <br>
   Videos (left to right): <strong>1.</strong> <a href="https://www.tiktok.com/@avawillyums" target="_blank" rel="noopener noreferrer">@avawillyums</a> (TikTok, original trend video);
   <strong>2.</strong> <a href="https://www.instagram.com/wesandersonfc/" target="_blank" rel="noopener noreferrer">@wesandersonfc</a> (Instagram);
   <strong>3.</strong> <a href="https://www.instagram.com/qmike/" target="_blank" rel="noopener noreferrer">@qmike</a> (Instagram).

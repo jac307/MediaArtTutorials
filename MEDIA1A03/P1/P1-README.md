@@ -7,25 +7,36 @@
 
 *Individual research-creation project*
 
+<figure style="max-width: 900px; margin: 1.5em auto;">
 
-<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; max-width: 900px; margin: 1.5em auto;">
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;">
 
-  <video controls muted playsinline preload="metadata"
-         style="width: 100%; aspect-ratio: 9/16; object-fit: contain;">
-    <source src="videos/Example-1.mp4" type="video/mp4">
-  </video>
+    <video controls muted playsinline preload="metadata"
+           style="width: 100%; aspect-ratio: 9/16; object-fit: contain;">
+      <source src="videos/Example-1.mp4" type="video/mp4">
+    </video>
 
-  <video controls muted playsinline preload="metadata"
-         style="width: 100%; aspect-ratio: 9/16; object-fit: contain;">
-    <source src="videos/Example-2.mp4" type="video/mp4">
-  </video>
+    <video controls muted playsinline preload="metadata"
+           style="width: 100%; aspect-ratio: 9/16; object-fit: contain;">
+      <source src="videos/Example-2.mp4" type="video/mp4">
+    </video>
 
-  <video controls muted playsinline preload="metadata"
-         style="width: 100%; aspect-ratio: 9/16; object-fit: contain;">
-    <source src="videos/Example-3.mp4" type="video/mp4">
-  </video>
+    <video controls muted playsinline preload="metadata"
+           style="width: 100%; aspect-ratio: 9/16; object-fit: contain;">
+      <source src="videos/Example-3.mp4" type="video/mp4">
+    </video>
 
-</div>
+  </div>
+
+
+  <figcaption style="text-align: center; font-style: italic; font-size: 0.9em; margin-top: 0.75em;">
+  Videos (left to right): <strong>1.</strong> <a href="https://www.instagram.com/_.mxazz._/?g=5" target="_blank" rel="noopener noreferrer">@_.mxazz._</a> (Instagram).;
+  <strong>2.</strong> <a href="https://www.instagram.com/tugbba.irem/?g=5" target="_blank" rel="noopener noreferrer">@tugbba.irem</a> (Instagram);
+  <strong>3.</strong> <a href="https://www.instagram.com/_.mxazz._/?g=5" target="_blank" rel="noopener noreferrer">@_.mxazz._</a> (Instagram).
+  </figcaption>
+
+
+</figure>
 
 ---
 
