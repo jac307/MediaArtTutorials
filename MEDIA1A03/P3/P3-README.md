@@ -294,9 +294,9 @@ Interactive Game — Microsoft PowerPoint
 
   <figcaption style="text-align: center; font-style: italic; font-size: 0.9em; margin-top: 0.75em;">
     Left:
-    <a href="https://www.tinachan.ca/?utm_source=chatgpt.com"
+    <a href="https://www.tinachan.ca/"
        target="_blank" rel="noopener noreferrer">Hit ESC</a>
-    by Tina Chan and David Dufour (2019), an interactive escape-room adventure combining puzzles, object searches, dialogue choices, and mini-games.
+    (open "PowerPoint programming") by Tina Chan and David Dufour (2019), an interactive escape-room adventure combining puzzles, object searches, dialogue choices, and mini-games.
     <br>
     Right:
     <a href="https://gorypixels.itch.io/adventurepptx"
