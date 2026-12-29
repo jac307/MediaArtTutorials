@@ -1,0 +1,490 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DaVinci Resolve — Step-by-Step Tutorials</title>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --pink: #d94b85;
+      --lightpink: #fff0f6;
+      --ink: #25212b;
+      --muted: #675f6b;
+      --line: #f0d7e2;
+      --bg: #fffafc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .viewer {
+      max-width: 1440px;
+      min-height: 100dvh;
+      margin: auto;
+      padding: clamp(18px, 3vw, 40px);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .eyebrow {
+      margin: 0;
+      color: var(--pink);
+      font-weight: 700;
+      font-size: .81rem;
+      text-transform: uppercase;
+      letter-spacing: .09em;
+    }
+
+    h1 {
+      margin: 6px 0 7px;
+      font-size: clamp(1.5rem, 3vw, 2.3rem);
+      line-height: 1.16;
+    }
+
+    .intro {
+      margin: 0;
+      max-width: 860px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+
+    .new-note {
+      margin: 0;
+      padding: 12px 15px;
+      background: var(--lightpink);
+      border-left: 3px solid var(--pink);
+      border-radius: 5px;
+      line-height: 1.45;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      background: #fff;
+      border: 1px solid var(--pink);
+      border-radius: 8px;
+      color: var(--pink);
+      padding: 11px 16px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:hover,
+    button:focus-visible {
+      background: var(--lightpink);
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid #db7aa6;
+      outline-offset: 3px;
+    }
+
+    .counter {
+      color: var(--muted);
+      font-size: .92rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stage {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      min-height: 540px;
+    }
+
+    .stage-header {
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .stage-heading {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .step-label {
+      margin: 0;
+      font-size: .76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: var(--pink);
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.08rem, 2vw, 1.4rem);
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: .72rem;
+      font-weight: 700;
+      color: var(--pink);
+      background: var(--lightpink);
+      padding: 5px 9px;
+      border-radius: 999px;
+    }
+
+    .tutorial-frame {
+      display: block;
+      flex: 1;
+      width: 100%;
+      min-height: 470px;
+      border: 0;
+      background: #fff;
+    }
+
+    .missing {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .missing strong {
+      color: var(--ink);
+    }
+
+    .missing code {
+      display: block;
+      padding: 7px;
+      background: var(--lightpink);
+      color: var(--ink);
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .direct-link {
+      color: var(--pink);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .hint {
+      color: var(--muted);
+      font-size: .84rem;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (max-width: 600px) {
+      .viewer {
+        padding: 14px;
+        gap: 13px;
+      }
+
+      .stage {
+        min-height: 480px;
+      }
+
+      .tutorial-frame {
+        min-height: 420px;
+      }
+
+      .nav button {
+        padding: 9px 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="viewer">
+
+    <header>
+      <p class="eyebrow">Media Arts · Software Tutorials</p>
+
+      <h1>DaVinci Resolve: Step-by-Step Tutorials</h1>
+
+      <p class="intro">
+        Explore the tutorials in order or navigate to the topic
+        you need. Use the Previous and Next buttons to move
+        between tutorials.
+      </p>
+    </header>
+
+    <p class="new-note">
+      <strong>Two new tutorials added:</strong>
+      <strong>Basic Colour Correction</strong> introduces tools
+      for adjusting the look of your video, and
+      <strong>Audio Editing II: Basic Effects and Mixing</strong>
+      covers noise reduction, De-Hummer, Limiter, and balancing
+      audio with the Mixer.
+    </p>
+
+    <div class="nav" aria-label="Tutorial navigation">
+
+      <button type="button" id="previous">
+        ← Previous
+      </button>
+
+      <span class="counter" id="counter" aria-live="polite">
+        Tutorial 1 of 7
+      </span>
+
+      <button type="button" id="next">
+        Next →
+      </button>
+
+    </div>
+
+    <section class="stage" aria-label="Tutorial viewer">
+
+      <div class="stage-header">
+        <div class="stage-heading">
+
+          <p class="step-label" id="step-label">
+            Tutorial 1
+          </p>
+
+          <h2 id="tutorial-title">
+            Getting Started
+          </h2>
+
+        </div>
+
+        <span class="pill" id="new-badge" hidden>
+          New tutorial
+        </span>
+      </div>
+
+      <iframe
+        class="tutorial-frame"
+        id="tutorial-frame"
+        title="Interactive iorad tutorial"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="camera; microphone; clipboard-write"
+        sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation allow-top-navigation-by-user-activation"
+        allowfullscreen
+        hidden>
+      </iframe>
+
+      <div class="missing" id="missing" hidden>
+        <p>
+          <strong>This tutorial needs its iorad link.</strong>
+        </p>
+
+        <p>
+          Replace the placeholder in the tutorials array
+          with the corresponding iorad player URL.
+        </p>
+
+        <code>PASTE_IORAD_URL_HERE</code>
+      </div>
+
+      <footer class="footer">
+
+        <a
+          class="direct-link"
+          id="direct-link"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden>
+          Open this tutorial in a new tab
+        </a>
+
+        <span class="hint">
+          Tip: Use ← and → keys to navigate between tutorials.
+        </span>
+
+      </footer>
+    </section>
+
+  </main>
+
+  <script>
+    // TUTORIAL LIST
+    // Replace placeholders with the original iorad URLs.
+
+    const tutorials = [
+
+      {
+        title: 'Getting Started: Workspaces, Timeline, and Media Import',
+        embedUrl: 'PASTE_IORAD_URL_HERE',
+        isNew: false
+      },
+
+      {
+        title: 'Working with Media, Layers, and the Timeline',
+        embedUrl: 'PASTE_IORAD_URL_HERE',
+        isNew: false
+      },
+
+      // NEW: BASIC COLOUR CORRECTION
+      {
+        title: 'Basic Colour Correction',
+        embedUrl: 'https://www.iorad.com/player/2808880/DaVinci-Resolve--Basic-Colour-Correction?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1',
+        isNew: true
+      },
+
+      {
+        title: 'Masking Videos with Ellipse and Polygon Tools',
+        embedUrl: 'PASTE_IORAD_URL_HERE',
+        isNew: false
+      },
+
+      {
+        title: 'Basic Audio Editing, Volume, and Fades',
+        embedUrl: 'PASTE_IORAD_URL_HERE',
+        isNew: false
+      },
+
+      // NEW: AUDIO EDITING II
+      {
+        title: 'Audio Editing II: Basic Effects and Mixing',
+        embedUrl: 'https://www.iorad.com/player/2808888/DaVinci-Resolve--Basic-Audio-Editing-II--Basic-Effects-and-Mixing?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1',
+        isNew: true
+      },
+
+      {
+        title: 'Exporting Your Final Video',
+        embedUrl: 'PASTE_IORAD_URL_HERE',
+        isNew: false
+      }
+
+    ];
+
+    // ELEMENTS
+
+    const frame = document.getElementById('tutorial-frame');
+    const missing = document.getElementById('missing');
+    const title = document.getElementById('tutorial-title');
+    const label = document.getElementById('step-label');
+    const counter = document.getElementById('counter');
+    const link = document.getElementById('direct-link');
+    const badge = document.getElementById('new-badge');
+
+    let currentIndex = 0;
+
+    // DISPLAY TUTORIAL
+
+    function showTutorial(index) {
+
+      currentIndex =
+        (index + tutorials.length) % tutorials.length;
+
+      const item = tutorials[currentIndex];
+
+      title.textContent = item.title;
+
+      label.textContent =
+        `Tutorial ${currentIndex + 1}`;
+
+      counter.textContent =
+        `Tutorial ${currentIndex + 1} of ${tutorials.length}`;
+
+      badge.hidden = !item.isNew;
+
+      const valid =
+        /^https:\/\/www\.iorad\.com\/player\//.test(item.embedUrl);
+
+      frame.hidden = !valid;
+      missing.hidden = valid;
+      link.hidden = !valid;
+
+      if (valid) {
+
+        frame.title = item.title;
+        frame.src = item.embedUrl;
+        link.href = item.embedUrl;
+
+      } else {
+
+        frame.removeAttribute('src');
+        link.removeAttribute('href');
+
+      }
+    }
+
+    // BUTTON NAVIGATION
+
+    document.getElementById('previous')
+      .addEventListener('click', () => {
+        showTutorial(currentIndex - 1);
+      });
+
+    document.getElementById('next')
+      .addEventListener('click', () => {
+        showTutorial(currentIndex + 1);
+      });
+
+    // KEYBOARD NAVIGATION
+
+    document.addEventListener('keydown', event => {
+
+      if (
+        event.target.closest('button, a, input, textarea, select') ||
+        event.altKey ||
+        event.ctrlKey ||
+        event.metaKey
+      ) {
+        return;
+      }
+
+      if (event.key === 'ArrowLeft') {
+        showTutorial(currentIndex - 1);
+      }
+
+      if (event.key === 'ArrowRight') {
+        showTutorial(currentIndex + 1);
+      }
+
+    });
+
+    // INITIALIZE
+
+    showTutorial(0);
+  </script>
+
+</body>
+</html>
