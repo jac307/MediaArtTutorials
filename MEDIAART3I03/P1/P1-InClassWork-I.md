@@ -1,8 +1,10 @@
 [← MEDIAART 3I03](README.md) | [Project 1 Overview](p1AutoDoc.md)
 
-# P1 — In-Class Work I: Analogue experimentation and brainstorming
+# P1 — In-Class Work I
 
 <img src="imgs/02.JPG" alt="Analogue media experimentation." style="width: 80%; height: auto;">
+
+## Analogue experimentation and brainstorming
 
 Test analogue media processes using your personal archives, then use your findings to develop an initial documentary idea. Focus on purposeful experimentation, observation, and planning.
 
@@ -18,11 +20,11 @@ Choose materials you feel comfortable working with and arrive ready to use them.
 
 ## Stage 1: Experiment with the equipment
 
-*During class · Approximately 40 minutes*
+*During class · Approximately 60 minutes*
 
-1. Visit **at least two stations**.
+1. Experiment with **at least three types of media equipment**.
 2. Carry out your own tests using archival materials from your USB and/or personal objects.
-3. Produce **at least one test outcome at each station**: a short video clip (5–30 seconds), a short audio recording, or a series of process photographs.
+3. Produce **at least one test outcome with each type of equipment**: a short video clip (5–30 seconds), a short audio recording, or a series of process photographs.
 
 Keep your test files for reference when developing your project.
 
@@ -65,23 +67,19 @@ Use the portable audio recorders to test voice, ambient sounds, or spoken notes.
 
 ## Stage 2: Develop your documentary idea
 
-Use your experiments to identify a personal story, memory, or theme and choose promising analogue processes.
+*Start during class · Complete at home*
 
-Complete the **Brainstorm template provided by the instructor**. Include:
+Use your brainstorm notes and equipment tests to begin a **first draft of your documentary narration**.
 
-- **Tentative project title**
-- **Story or focus description:** 2–3 lines
-- **Planned analogue technologies**
-- **Narrative outline:** introduction, middle, and ending, with 1–2 sentences for each
-- **Planned archival materials**
+Complete the **Brainstorm and Narration Work-in-Progress template**:
 
-Complete every section as a working draft that you can develop during recording and editing.
+1. Identify your personal story, memory, or theme and the archival materials and analogue processes you plan to use.
+2. Draft a **beginning, middle, and ending**. Write in a voice and tone that feel natural when spoken.
+3. Read your draft aloud to check its pacing. You may mark pauses, silence, or moments when images and sound will carry the story.
 
-### <span class="step-label">Final checklist</span>
+**Length guideline:** Allow approximately **90–110 words of narration per minute of documentary**. For a 2–3 minute film, this is roughly **180–330 words**, leaving room for pauses, silence, and visual moments. Use this as a planning guide rather than a strict word count.
 
-- [ ] I tested at least two stations and produced an outcome at each.
-- [ ] I completed every required section of the Brainstorm template.
-- [ ] I exported the draft as a PDF using the required filename.
+**This is a work in progress.** Write an initial version of each section and mark any passages you still need to develop. You will revise the script during the following sessions.
 
 ---
 
