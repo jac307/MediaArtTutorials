@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DaVinci Resolve Tutorials</title>
+
+  <style>
+    :root {
+      --paper: #DFE4D1;
+      --ink: #24202B;
+      --muted: #566038;
+      --line: #98A869;
+      --accent: #566038;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+
+    .viewer {
+      width: min(1200px, calc(100% - 32px));
+      margin: 30px auto;
+    }
+
+    .intro {
+      margin-bottom: 20px;
+    }
+
+    .intro h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.3rem, 3vw, 1.8rem);
+    }
+
+    .intro p {
+      margin: 0;
+      max-width: 780px;
+    }
+
+    .stage {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .tutorial-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tutorial-title {
+      margin: 0;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .counter {
+      flex-shrink: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .iframe-container {
+      position: relative;
+      width: 100%;
+      height: clamp(480px, 65vw, 720px);
+      background: #F5F5F5;
+    }
+
+    .iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 16px 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .navigation {
+      display: flex;
+      gap: 10px;
+    }
+
+    button {
+      padding: 10px 18px;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      background: var(--accent);
+      color: var(--white);
+      font: inherit;
+      cursor: pointer;
+    }
+
+    button:hover:not(:disabled) {
+      background: #414B29;
+    }
+
+    button:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .direct {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .direct:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid var(--line);
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 600px) {
+      .viewer {
+        width: calc(100% - 20px);
+        margin: 16px auto;
+      }
+
+      .tutorial-header {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .iframe-container {
+        height: 520px;
+      }
+
+      .controls {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .navigation {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .direct {
+        text-align: center;
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="viewer">
+
+    <section class="intro">
+      <h2>DaVinci Resolve Tutorials</h2>
+      <p>
+        Follow these five step-by-step tutorials to learn
+        how to import, arrange, transform, and mask media,
+        edit audio, and export your final audiovisual composition.
+      </p>
+    </section>
+
+    <section class="stage" aria-label="Tutorial viewer">
+
+      <div class="tutorial-header">
+        <h3 class="tutorial-title" id="tutorialTitle">
+          Getting Started
+        </h3>
+
+        <span class="counter" id="counter"
+              aria-live="polite">
+          1 of 5
+        </span>
+      </div>
+
+      <div class="iframe-container">
+        <iframe
+          id="tutorialFrame"
+          title="Interactive DaVinci Resolve tutorial"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="camera; microphone; clipboard-write"
+          sandbox="allow-scripts allow-forms allow-same-origin allow-presentation allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <div class="controls">
+
+        <div class="navigation">
+          <button type="button" id="previousBtn">
+            ← Previous
+          </button>
+
+          <button type="button" id="nextBtn">
+            Next →
+          </button>
+        </div>
+
+        <a
+          class="direct"
+          id="directLink"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer">
+          Open tutorial in new tab ↗
+        </a>
+
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+    const tutorials = [
+      {
+        title: "1. Getting Started: Workspaces, Timeline, and Media Import",
+        url: "https://www.iorad.com/player/2581771/DaVinci-Resolve---Getting-Started--Workspaces--Timeline--and-Media-Import"
+      },
+      {
+        title: "2. Working with Media, Layers, and the Timeline",
+        url: "https://www.iorad.com/player/2581785/DaVinci-Resolve--Working-with-Media--Layers--and-the-Timeline"
+      },
+      {
+        title: "3. Masking Videos with Ellipse and Polygon Tools",
+        url: "https://www.iorad.com/player/2582811/DaVinci-Resolve--Masking-Videos-with-Ellipse-and-Polygon-Tools"
+      },
+      {
+        title: "4. Basic Audio Editing, Volume, and Fades",
+        url: "https://www.iorad.com/player/2808866/DaVinci-Resolve--Basic-Audio-Editing--Volume--and-Fades"
+      },
+      {
+        title: "5. Exporting Your Final Video",
+        url: "https://www.iorad.com/player/2808872/DaVinci-Resolve--Exporting-Your-Final-Video"
+      }
+    ];
+
+    let currentIndex = 0;
+
+    const frame = document.getElementById("tutorialFrame");
+    const title = document.getElementById("tutorialTitle");
+    const counter = document.getElementById("counter");
+    const directLink = document.getElementById("directLink");
+    const previousBtn = document.getElementById("previousBtn");
+    const nextBtn = document.getElementById("nextBtn");
+
+    function showTutorial(index) {
+      if (index < 0 || index >= tutorials.length) {
+        return;
+      }
+
+      currentIndex = index;
+
+      const tutorial = tutorials[currentIndex];
+
+      const embedUrl = new URL(tutorial.url);
+      embedUrl.searchParams.set("iframeHash", "watchsteps-1");
+      embedUrl.searchParams.set("lang", "en");
+      embedUrl.searchParams.set("src", "iframe");
+      embedUrl.searchParams.set("oembed", "1");
+
+      frame.src = embedUrl.toString();
+      frame.title = tutorial.title;
+
+      title.textContent = tutorial.title;
+
+      counter.textContent =
+        `${currentIndex + 1} of ${tutorials.length}`;
+
+      directLink.href = tutorial.url;
+
+      previousBtn.disabled = currentIndex === 0;
+      nextBtn.disabled = currentIndex === tutorials.length - 1;
+    }
+
+    previousBtn.addEventListener("click", () => {
+      showTutorial(currentIndex - 1);
+    });
+
+    nextBtn.addEventListener("click", () => {
+      showTutorial(currentIndex + 1);
+    });
+
+    showTutorial(0);
+  </script>
+</body>
+</html>
