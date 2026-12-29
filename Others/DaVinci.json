@@ -1,59 +1,87 @@
+
 [
   {
-    "title": "Intro to Linear Video Editing",
-    "description": "",
+    "title": "Intro to Video Editing",
+    "description": "Learn the basics of DaVinci Resolve, from creating a project and working with the timeline to adding transitions, effects, text, and exporting your final video.",
     "children": [
       {
-        "title": "Basics: open new, import, timeline, export, and save",
-        "description": "In this tutorial, you’ll learn the basics of DaVinci Resolve, a professional video editing software. We’ll cover how to create a new project, import your video recordings, edit using the timeline, and export your finished video.",
-        "tutorialEmbedCode": "https://www.iorad.com/player/2581771/DaVinci-Resolve-1--Basics--open-new--import--timeline--export--and-save-?src=iframe&oembed=1"
+        "title": "Getting Started: Workspaces, Timeline, and Media Import",
+        "description": "Learn how to navigate DaVinci Resolve, create a project, import media, and get started with the timeline.",
+        "tutorialEmbedCode": ""
       },
       {
-        "title": "Basics: cut and split clips",
-        "description": "In this tutorial, you’ll learn how to cut and split video clips in DaVinci Resolve to trim unwanted parts, rearrange scenes, or create sharper edits in your timeline.",
-        "tutorialEmbedCode": "https://www.iorad.com/player/2581785/DaVinci-Resolve-2--Basics--cut-and-split-clips-?src=iframe&oembed=1"
+        "title": "Working with Media, Layers, and the Timeline",
+        "description": "Learn how to organize media, edit clips on the timeline, work with multiple video layers, and adjust their position and size.",
+        "tutorialEmbedCode": ""
       },
       {
-        "title": "Basics: apply transitions",
-        "description": "In this tutorial, you’ll learn how to add transitions between video clips in DaVinci Resolve to create smoother and more polished edits.",
-        "tutorialEmbedCode": "https://www.iorad.com/player/2581773/DaVinci-Resolve-3--Basics--apply-transitions?src=iframe&oembed=1"
+        "title": "Apply Transitions",
+        "description": "Learn how to add transitions at the beginning, end, or between video clips. Preview different transitions, apply them to the timeline, and adjust their settings in the Inspector.",
+        "tutorialEmbedCode": "https://www.iorad.com/player/2581773/DaVinci-Resolve--Apply-Transitions?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1"
       },
       {
-        "title": "Basics: apply effects",
-        "description": "In this tutorial, you’ll learn how to add effects between video clips in DaVinci Resolve to enhance your video with visual styles.",
-        "tutorialEmbedCode": "https://www.iorad.com/player/2581776/DaVinci-Resolve-4--Basics--apply-effects?src=iframe&oembed=1"
+        "title": "Apply Effects",
+        "description": "Learn how to preview and apply video effects, combine multiple effects on one clip, and adjust, disable, or remove them using the Inspector.",
+        "tutorialEmbedCode": "https://www.iorad.com/player/2581776/DaVinci-Resolve--Apply-Effects?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1"
+      },
+      {
+        "title": "Add Text",
+        "description": "Learn how to add text and titles to your video, including text overlays for names, messages, and creative captions.",
+        "tutorialEmbedCode": "https://www.iorad.com/player/2582828/DaVinci-Resolve--Add-Text?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1"
+      },
+      {
+        "title": "Exporting Your Final Video",
+        "description": "Learn how to export a completed video from DaVinci Resolve, select the appropriate settings, and save your final file.",
+        "tutorialEmbedCode": ""
       }
     ]
   },
   {
-    "title": "Intro to Video Collage",
-    "description": "",
+    "title": "Intro to Colour Correction",
+    "description": "Explore tools for adjusting the colour, contrast, and overall visual appearance of your videos.",
     "children": [
       {
-        "title": "Working with multiple layers + transform clips",
-        "description": "In this tutorial, you’ll learn how to work with multiple video layers and how to transform them—including resizing, cropping, moving, rotating, as well as adjusting pitch and yaw.",
-        "tutorialEmbedCode": "https://www.iorad.com/player/2582811/DaVinci-Resolve-5--Working-with-multiple-layers---transform-clips?src=iframe&oembed=1"
+        "title": "Basic Colour Correction",
+        "description": "Learn how to use the Colour workspace to adjust temperature, tint, contrast, lift, gamma, gain, and saturation. Experiment with these controls to change the appearance of your video.",
+        "tutorialEmbedCode": "https://www.iorad.com/player/2808880/DaVinci-Resolve--Basic-Colour-Correction?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1"
+      }
+    ]
+  },
+  {
+    "title": "Intro to Video Masking",
+    "description": "Explore masking techniques to isolate parts of a video and combine multiple visual elements into one composition.",
+    "children": [
+      {
+        "title": "Masking Videos with Ellipse and Polygon Tools",
+        "description": "Learn how to use Ellipse and Polygon masks in the Fusion workspace to isolate specific areas of a video and combine multiple video layers.",
+        "tutorialEmbedCode": ""
+      }
+    ]
+  },
+  {
+    "title": "Intro to Audio Editing",
+    "description": "Learn how to adjust audio levels, apply effects, reduce unwanted noise, and balance multiple audio tracks.",
+    "children": [
+      {
+        "title": "Basic Audio Editing I: Volume and Fades",
+        "description": "Learn how to edit audio clips, adjust their volume, and apply fade-ins and fade-outs to create smoother transitions between sounds.",
+        "tutorialEmbedCode": ""
       },
       {
-        "title": "Transforming Clips: Adding Transitions, Effects, and working with Composite Mode",
-        "description": "In this tutorial, you’ll start applying effects and transitions, and you’ll also learn about composite modes to blend video layers creatively.",
-        "tutorialEmbedCode": "https://www.iorad.com/player/2582818/DaVinci-Resolve-6--Transforming-Clips--Adding-Transitions--Effects--and-working-with-Composite-Mode?src=iframe&oembed=1"
-      },
-      {
-        "title": "Titles: Adding text",
-        "description": "In this tutorial, you’ll learn how to add Titles, or text overlays, to your video to display names, messages, or creative captions.",
-        "tutorialEmbedCode": "https://www.iorad.com/player/2582828/DaVinci-Resolve-7--Titles--Adding-text-?src=iframe&oembed=1"
+        "title": "Basic Audio Editing II: Basic Effects and Mixing",
+        "description": "Learn how to apply Noise Reduction, De-Hummer, and Limiter in Fairlight. Use the Mixer to monitor track levels, balance your audio, and control the overall output through Bus 1.",
+        "tutorialEmbedCode": "https://www.iorad.com/player/2808888/DaVinci-Resolve--Basic-Audio-Editing-II--Basic-Effects-and-Mixing?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1"
       }
     ]
   },
   {
     "title": "Intro to Keyframe Animation",
-    "description": "",
+    "description": "Learn how to animate video elements over time by changing properties such as position, scale, and opacity.",
     "children": [
       {
         "title": "Intro to Keyframe Animation",
-        "description": "In this tutorial, you’ll learn the basics of keyframe animation in DaVinci Resolve. Keyframes let you add movement to video elements like position, scale, and opacity, helping you create more dynamic and engaging compositions.",
-        "tutorialEmbedCode": "https://www.iorad.com/player/2600761/DaVinci-Resolve-8--Intro-to-Keyframe-Animation?src=iframe&oembed=1"
+        "description": "Learn how to use keyframes in DaVinci Resolve to animate the position, scale, and opacity of video elements, creating movement and changes over time.",
+        "tutorialEmbedCode": "https://www.iorad.com/player/2600761/DaVinci-Resolve--Intro-to-Keyframe-Animation?iframeHash=watchsteps-1&lang=en&src=iframe&oembed=1"
       }
     ]
   }
