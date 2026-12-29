@@ -37,7 +37,7 @@
     ]
   },
   {
-    "title": "Intro to Colour Correction",
+    "title": "Colour Correction",
     "description": "Explore tools for adjusting the colour, contrast, and overall visual appearance of your videos.",
     "children": [
       {
@@ -48,7 +48,7 @@
     ]
   },
   {
-    "title": "Intro to Video Masking",
+    "title": "Video Masking",
     "description": "Explore masking techniques to isolate parts of a video and combine multiple visual elements into one composition.",
     "children": [
       {
@@ -59,7 +59,7 @@
     ]
   },
   {
-    "title": "Intro to Audio Editing",
+    "title": "Audio Editing",
     "description": "Learn how to adjust audio levels, apply effects, reduce unwanted noise, and balance multiple audio tracks.",
     "children": [
       {
@@ -75,7 +75,7 @@
     ]
   },
   {
-    "title": "Intro to Keyframe Animation",
+    "title": "Keyframe Animation",
     "description": "Learn how to animate video elements over time by changing properties such as position, scale, and opacity.",
     "children": [
       {

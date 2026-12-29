@@ -1,122 +1,55 @@
 [MEDIAART 3I03](README.md)
 
--------------------------------------------------------------------------------
+# Project 1 — Autobiographical Documentary
 
-<h1 style="color: darkred;">Project 1 - Autobiographical Documentary</h1> 
-*Individual Project*
+*Individual project*
 
-<figure style="width: 100%; margin: auto;">
-  <img src="imgs/01.png" style="width: 100%; height: auto;">
-  <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
-    Examples (Stills) by previous students.
-  </figcaption>
+<figure>
+  <img src="imgs/01.png" alt="Stills from autobiographical documentaries by previous students." style="width: 100%; height: auto;">
+  <figcaption>Examples of stills from previous students’ projects.</figcaption>
 </figure>
 
----
+Create a **2–3 minute autobiographical documentary** exploring a personal story, memory, or theme connected to your identity. Use **auto-ethnographic research** and **personal archival materials**, re-mediated through the analogue media technologies provided in class.
 
-## Overview
+### Concepts from the lecture
 
-In this project, you will create a **2–3 minute autobiographical documentary** that explores a personal story, memory, or theme connected to one or more layers of your identity.
+**Auto-ethnographic research** connects your experiences to your identity and social or cultural context.
 
-The project is grounded in **auto-ethnographic research** and the use of **personal archival materials**, which must be **re-mediated through analogue media technologies** provided in class.
+**Re-mediation** transforms materials by presenting or recording them through another medium. As discussed in class and in **Rosas & Dittus (2019)**, selection, montage, and mediation shape how personal archives become an autobiographical documentary.
 
-This project unfolds across **three structured class-work sessions**, each requiring a **submission** so the instructor can provide feedback and track your creative process.
+Consider:
 
-<!-- 
-
-## Index
-
-+ [Class Work I - Analogue Experimentation & Brainstorming](P1-InClassWork-I.md)
-+ [Class Work II - Narrative Development, Scratch Voice, & Visual Recording](P1-InClassWork-II.md)
-+ [Class Work III - Final Voice Recording, Editing, & Rough Cut Assembly](P1-InClassWork-III.md)
-+ [Rough Cut Submission + Critique Activity](P1-RoughCut.md)
-+ [Class Exhibition — Final Presentation of Project 1](P1-Exhibition.md)
-+ [Final Submission — Project 1 Documentation Package](P1-Final.md)
--->
----
-
-## Analogue Media Technologies (Provided in Class)
-
-You will work with some of the following tools:
-
-- CRT TVs  
-- Overhead projector  
-- Cassette recorders  
-- Scanners
-- Light Table 
-
-<img src="imgs/02.png" style="width: 50%; height: auto;">
-
-Examples of valid re-mediation include:
-- Recording images or videos playing on **a screen** (CRT TV or Projection)
-- Filming interactions with photos, letters, or objects
-- Recording narration or ambient sounds onto cassette, then re-recording
-- Scanning photos or objects while moving them to create distortions
-
-If you would like to test a different approach, discuss it with the instructor **before recording**.
-
----
-
-## Conceptual Framework
-
-As discussed in class and in *Rosas & Dittus (2019)*, autobiographical documentary involves re-contextualizing personal archives through **selection, montage, and mediation**.
-
-Rather than presenting everything, you are asked to **curate, transform, and frame** your materials for an imagined audience.
-
-Guiding questions:
 - What do I want the audience to understand about me?
 - How does analogue mediation change the meaning of my archive?
 - What happens when memory passes through obsolete or imperfect technologies?
 
 ---
 
-## Recording Equipment Requirements
+## <span class="step-label">Project stages</span>
 
-While **Class Work I** uses smartphones for exploratory testing and documentation, the **final documentary must be recorded using professional audio-visual equipment**.
+| Session or checkpoint | Stage | Required work |
+|---|---|---|
+| **Class Work I** | **Experimentation and planning** | Explore possible stories, select personal archival materials, and use your smartphone to test re-mediation with the class equipment. |
+| **Class Work II** | **Narrative development and recording** | Develop your narrative, record a scratch voice (temporary narration) to test structure and pacing, and capture visuals using professional equipment. |
+| **Class Work III** | **Editing and rough cut** | Record your final voice track, edit your materials, and assemble a rough cut. |
+| **Rough cut and critique** | **Review and revision** | Submit your rough cut, participate in the critique, and use feedback to refine the documentary. |
+| **Class exhibition** | **Presentation and production** | Present your final documentary and complete your exhibition production responsibilities. |
+| **Final submission** | **Documentation** | Complete and submit the final Project 1 documentation package. |
 
-- **Video:** Professional cameras provided by the department (or approved equivalents)
-- **Audio:** Professional audio equipment provided in class
-  > Audio recorded with Cassette recorders must be re-recorded using professional audio equipment too.
+### Required submissions
 
-Smartphone recordings are:
-- ✔️ Appropriate for **Class Work I** experimentation
-- ❌ **Not acceptable** as primary footage for the final documentary
+Each of the **three class-work sessions** requires a submission for feedback. You will also submit a **rough cut** and **final documentation package**.
 
-Professional recording workflows will be introduced and supported during:
-- **Class Work II — Recording Session**
-- **Class Work III — Assembly & Editing**
+Follow each stage’s instructions for the required files, filenames, and submission details. Check **Avenue to Learn** for current dates and updates.
 
-> This progression is intentional: you will move from **exploration → commitment → refinement** across the three class-work sessions.
+### Grading and participation expectations
 
----
+**Your grade reflects both the completed documentary and your work throughout the process.** Missing or incomplete submissions, limited in-class engagement, and unfulfilled exhibition responsibilities will be reflected in the relevant rubric areas, subject to approved accommodations.
 
-<h2 style="color: darkred;"> Creative Production & Event Support (Required) </h2>
+### Weekly deadlines and submission window
 
-The exhibition is a **collective production**, and all students are expected to contribute beyond their individual project.
-
-### Production Roles
-
-Each student will:
-- Be assigned (or volunteer for) a **specific production role**
-- Work collaboratively with peers and the instructor
-- Complete their responsibilities reliably and on time
-
-Roles may include:
-- **Design & Visual Materials** (posters, signage, digital assets)
-- **Communications / Text Editing**
-- **Technical Preparation**
-- **Transportation**
-- **Setup & Cleanup**
-- **Event Support**
-
-One student will be invited by the instructor to act as the **student coordinator**, helping manage communication and workflow.
-
-A **sign-up spreadsheet** for roles will be available on **Avenue to Learn** early in the term.
-
-This component emphasizes:
-- professionalism
-- collaboration
-- care for shared resources
-- respect for collective labor
+**Weekly class-work submissions are due on Wednesdays.** The submission folder remains open until the following **Tuesday at 11:59 PM**. Submit within this window to receive feedback and have the work considered in your **Creative Work** grade.
 
 ---
+
+Credits: Jessica A. Rodríguez
