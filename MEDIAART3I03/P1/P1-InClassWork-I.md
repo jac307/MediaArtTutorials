@@ -1,4 +1,6 @@
-[← MEDIAART 3I03](README.md) | [Project 1 Overview](p1AutoDoc.md)
+[← Project 1 Overview](P1-Overview.md)
+
+---
 
 # P1 — In-Class Work I
 
@@ -31,19 +33,64 @@ Choose materials you feel comfortable working with and arrive ready to use them.
 
 Keep your test files for reference when developing your project.
 
-<details class="tutorial-section" id="p1-class-work-i-stations">
+## Available Technology
+
+<details class="tutorial-section" id="scanner-artistic-examples">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">Available stations</span>
-    <span class="section-description">Review the equipment and possible experiments at each station.</span>
+    <span class="section-title" role="heading" aria-level="3">Scanner</span>
+    <span class="section-description">Learn the scanning process and explore three artistic approaches.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
-### Station 1: Scanner
+<img src="imgs/Scanners.jpg" alt="Scanners" style="width: 50%; height: auto;">
 
-Scan photographs, letters, or objects. Move the materials during scanning to explore distortion.
+Scan photographs, letters, or objects. You can also move materials during scanning to explore distortion (see examples below).
 
-<img src="imgs/03-1.JPG" alt="Scanner station." style="width: 50%; height: auto;">
+**Tutorial:** [Flatbed Scanners](tutorials/Scanners.md)
+
+Available scanners to rent: 
+
+- Canon CanoScan LiDE220
+- Epson Perfection V39 II
+
+---
+
+#### 1. Objects and detail — Katinka Matson
+
+Katinka Matson uses a flatbed scanner to create images of flowers and other natural objects. Consider how placement, light, and surface detail can make a recognizable object the subject of an artwork.
+
+![Flower scan by Katinka Matson](imgs/KATINKA-MATSON-IMAGE.jpg)
+
+> Source: [Katinka Matson — Artist’s statement](https://www.katinkamatson.com/the-artist){:target="_blank" rel="noopener noreferrer"}.
+
+#### 2. Experimental textures — Bronte Palmer
+
+Use these examples to consider how scanned textures can become images, backgrounds, or layers in a larger composition. In your own experiments, you can test how moving or layering materials changes the result.
+
+![Examples of scanned textures by Bronte Palmer](imgs/BRONTE-PALMER.jpg)
+
+> Source: [@brontepalmer on Instagram](https://www.instagram.com/brontepalmer/){:target="_blank" rel="noopener noreferrer"}.
+
+#### 3. Personal materials and memory — afrontaciones
+
+Use these scans from *afrontaciones* to consider how physical materials can carry traces of memory into a digital artwork. Notice what remains of the original material after digitization.
+
+![Scanned materials from afrontaciones by Jessica A. Rodríguez](imgs/JESSICA-RODRIGUEZ.jpg)
+
+> Source: Jessica A. Rodríguez, [*afrontaciones*](http://afrontaciones.com/){:target="_blank" rel="noopener noreferrer"}.
+
+---
+
+> **For your tests:** Decide what you want the scan to preserve, emphasize, or transform.
+
+</div>
+</details>
+
+
+
+
+
 
 ### Station 2: Light table
 
@@ -63,8 +110,9 @@ Use the portable audio recorders to test voice, ambient sounds, or spoken notes.
 
 <img src="imgs/03-4.JPG" alt="Portable audio recorder station." style="width: 50%; height: auto;">
 
-</div>
-</details>
+
+
+
 
 ---
 
