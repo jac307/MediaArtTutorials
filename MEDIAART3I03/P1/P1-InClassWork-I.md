@@ -260,7 +260,7 @@ In this self-testimony from *afrontaciones*, Jessica A. Rodríguez recorded her 
 
 *Start during class · Complete at home*
 
-Create a **Brainstorm and Narration Work-in-Progress** document using the required headings below. Include your **name and working project title** at the beginning.
+Create a **Brainstorm and Narration** document using the required headings below. Include your **name and working project title** at the beginning.
 
 <details class="tutorial-section" id="p1-brainstorm-and-narration">
   <summary>
@@ -302,6 +302,8 @@ Write the **actual words you intend to say**, rather than a description of what 
 Add brief notes where images or sounds will carry the story, such as **[pause]**, **[show photograph]**, or **[sound without narration]**.
 
 > Read your draft aloud to check its tone and pacing. Allow approximately **90–110 words of narration per minute of documentary**, or roughly **180–330 words for a 2–3 minute film**. This is a planning guide, not a strict word count; leave room for silence, sound, and visual moments.
+>
+> **This is a work in progress.** You will revise the script during the following session.
 
 ### 4. Recording plan and preparation for next class
 
@@ -320,15 +322,13 @@ Identify any missing materials, unfinished passages, or questions, and explain h
 </div>
 </details>
 
-**This is a work in progress.** Write an initial version of each section and mark any passages you still need to develop. You will revise the script during the following sessions.
-
 ### <span class="step-label">Submission files</span>
 
-Submit your **completed Brainstorm as a PDF** to the corresponding submission folder on **Avenue to Learn** after class.
+Submit your **completed Brainstorm and Narration as a PDF** to the corresponding submission folder on **Avenue to Learn** after class.
 
 | Required submission | Required filename |
 |---|---|
-| Completed Brainstorm template — PDF | `Lastname-Name-Brainstorm.pdf` |
+| Completed Brainstorm and Narration — PDF | `Lastname-Name-Brainstorm.pdf` |
 
 Your test recordings and photographs are working files to keep for reference.
 
@@ -336,7 +336,9 @@ Your test recordings and photographs are working files to keep for reference.
 
 ### Prepare for Class Work II
 
-Gather the personal archival materials and objects you plan to use in your documentary. Bring these materials and your completed Brainstorm draft to [**Class Work II**](P1-InClassWork-II.md), where you will develop the narrative and record project materials.
+**Arrive ready to record.** Bring the materials identified in your recording plan to [**Class Work II**](P1-InClassWork-II.md), including personal archives and objects, prepared prints, and digital files on a USB drive. Bring your recording plan and first narration draft to guide the development of your narrative and the recording of your planned images and sounds.
+
+**If you need transparencies for the overhead projector, send your files to the instructor in advance of class for printing.**
 
 ---
 
