@@ -103,7 +103,7 @@ Light and projection
 
 <div class="section-content" markdown="1">
 
-<img src="imgs/Light&Projection.jpg" alt="Light table." style="width: 50%; height: auto;">
+<img src="imgs/Light&Projection.jpg" alt="Light and Projection Equipment." style="width: 100%; height: auto;">
 
 There are three available technologies using ligh and projection: Light table (left), Overhead projector (centre), and Document camera (right).
 
