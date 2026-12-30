@@ -211,7 +211,7 @@ Cassette Recorders and Players
 
 <div class="section-content" markdown="1">
 
-<img src="imgs/Audio-Recorders.webp" alt="Cassette players, recorders, and a USB cassette capture device available in class." style="width: 100%; height: auto;">
+<img src="imgs/Audio-Recorders.jpg" alt="Cassette players, recorders, and a USB cassette capture device available in class." style="width: 100%; height: auto;">
 
 Use the cassette equipment to test voice, ambient sounds, or spoken memories. **Some units can record and play cassettes; others are for playback only.** Check the unit's functions before starting.
 
@@ -243,7 +243,7 @@ For *300 Tapes*, a production with Public Recordings, Anna Friz performed the so
 
 ![Documentation of 300 Tapes, with sound design and live cassette playback by Anna Friz](imgs/ANNA-FRIZ.jpg)
 
-> Source: Anna Friz, [*300 Tapes*](https://nicelittlestatic.com/2010/12/03/300-tapes-dec-1-12-2010-the-theatre-centre-toronto/){:target="_blank" rel="noopener noreferrer"}.
+> Source: Anna Friz, [*300 Tapes*](https://www.publicrecordings.org/300-tapes/){:target="_blank" rel="noopener noreferrer"}.
 
 #### 3. Voice and cassette texture — afrontaciones
 
