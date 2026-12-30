@@ -200,17 +200,59 @@ Wolf Vostell’s *Sun in Your Head (Television Décollage)* (1963) uses televisi
 </details>
 
 <!-- ///////
-Hand recorders
+Cassette Recorders and Players
 /////// -->
 
+<details class="tutorial-section" id="cassette-recorders-and-players">
+  <summary>
+    <span class="section-title" role="heading" aria-level="3">Cassette Recorders and Players — Voice and Sound</span>
+    <span class="section-description">Explore how cassette recording and playback transform a voice, sound, or memory.</span>
+  </summary>
 
+<div class="section-content" markdown="1">
 
-<!-- 
-### Station 4: Hand recorders — Voice and sound
+<img src="imgs/Audio-Recorders.webp" alt="Cassette players, recorders, and a USB cassette capture device available in class." style="width: 100%; height: auto;">
 
-Use the portable audio recorders to test voice, ambient sounds, or spoken notes.
+Use the cassette equipment to test voice, ambient sounds, or spoken memories. **Some units can record and play cassettes; others are for playback only.** Check the unit's functions before starting.
 
-<img src="imgs/03-4.JPG" alt="Portable audio recorder station." style="width: 50%; height: auto;"> -->
+Try the following:
+
+- Record a short voice or sound test using a unit with a recording function.
+- Play the cassette through a built-in or connected speaker, then record the playback with your phone.
+- Compare the cassette playback with a direct phone recording of the same voice or sound. Listen for changes in clarity, background hiss, and room sound.
+
+If you are using a playback-only unit, work with a cassette recorded on another device.
+
+**Tutorial:** [Cassette Recorders and Players](tutorials/CassetteRecorders&Players.md){:target="_blank"}
+
+> **For your tests:** How does hearing a voice through cassette playback change its atmosphere or connection to memory?
+
+### Examples
+
+#### 1. Personal recordings as a sound archive — Aki Onda
+
+In *Cassette Memories*, Aki Onda uses recordings of everyday life as a sound diary. He manipulates portable cassette players during live performances, bringing recordings from different moments into new relationships.
+
+![Aki Onda performing Cassette Memories](imgs/AKI-ONDA.jpg)
+
+> Source: Aki Onda, [*Cassette Memories*](https://akionda.net/Cassette-Memories){:target="_blank" rel="noopener noreferrer"}.
+
+#### 2. Cassette playback in live performance — Anna Friz
+
+For *300 Tapes*, a production with Public Recordings, Anna Friz performed the sound score using cassette players and electronic effects. Consider how selecting, starting, and stopping recordings can become part of a live performance.
+
+![Documentation of 300 Tapes, with sound design and live cassette playback by Anna Friz](imgs/ANNA-FRIZ.jpg)
+
+> Source: Anna Friz, [*300 Tapes*](https://nicelittlestatic.com/2010/12/03/300-tapes-dec-1-12-2010-the-theatre-centre-toronto/){:target="_blank" rel="noopener noreferrer"}.
+
+#### 3. Voice and cassette texture — afrontaciones
+
+In this self-testimony from *afrontaciones*, Jessica A. Rodríguez recorded her voice alongside other sounds using a cassette recorder-player. She then played the cassette back and re-recorded it through another microphone into her computer. This process captured the sound of the cassette equipment itself, rather than using digital effects to imitate it.
+
+> Source: Jessica A. Rodríguez, [*afrontaciones* — Self-testimony](https://vimeo.com/911183763){:target="_blank" rel="noopener noreferrer"}.
+
+</div>
+</details>
 
 ---
 
