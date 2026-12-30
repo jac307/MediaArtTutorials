@@ -260,9 +260,7 @@ In this self-testimony from *afrontaciones*, Jessica A. Rodríguez recorded her 
 
 *Start during class · Complete at home*
 
-Use your brainstorm notes and equipment tests to begin a **first draft of your documentary narration**.
-
-Create a **Brainstorm and Narration Work-in-Progress document** using the required headings below. Include your **name and working project title** at the beginning. No template is required.
+Create a **Brainstorm and Narration Work-in-Progress** document using the required headings below. Include your **name and working project title** at the beginning.
 
 <details class="tutorial-section" id="p1-brainstorm-and-narration">
   <summary>
@@ -280,7 +278,7 @@ Write a **developed paragraph** explaining:
 - Why it matters to you and how it connects to your identity or social or cultural context.
 - What you want the audience to understand or experience.
 
-Choose a focus that can be explored within **2–3 minutes**. A topic such as “my family” needs a more specific memory, relationship, or experience to guide the film.
+> Choose a focus that can be explored within **2–3 minutes**. A topic such as “my family” needs a more specific memory, relationship, or experience to guide the film.
 
 ### 2. Archival materials and analogue approach
 
@@ -303,24 +301,30 @@ Write the **actual words you intend to say**, rather than a description of what 
 
 Add brief notes where images or sounds will carry the story, such as **[pause]**, **[show photograph]**, or **[sound without narration]**.
 
-Read your draft aloud to check its tone and pacing. Allow approximately **90–110 words of narration per minute of documentary**, or roughly **180–330 words for a 2–3 minute film**. This is a planning guide, not a strict word count; leave room for silence, sound, and visual moments.
+> Read your draft aloud to check its tone and pacing. Allow approximately **90–110 words of narration per minute of documentary**, or roughly **180–330 words for a 2–3 minute film**. This is a planning guide, not a strict word count; leave room for silence, sound, and visual moments.
 
-### 4. Questions and next steps
+### 4. Recording plan and preparation for next class
 
-Identify what still needs development and what you will do next. This might include finding a photograph, revising the ending, testing a recording approach, or asking the instructor a specific question.
+**The next class is a recording session.** Create a concrete plan identifying:
 
-**Expected depth:** Give enough detail for someone unfamiliar with your idea to understand what you plan to make and why. Use specific examples and explain your choices. Your ideas may change, but this submission must show a developed first attempt at each section. Mark uncertainties and describe how you will work through them.
+- **What you will bring:** List the specific photographs, objects, letters, audio, and digital files you need. Identify which materials will be physical and which will be on your USB drive.
+- **What you will prepare or print:** List any images or documents that need printing or other preparation. **If you need transparencies for the overhead projector, identify the files and send them to the instructor in advance of the next class.**
+- **What you will record:** List the specific shots, actions, voice tests or temporary narration, and other sounds you plan to capture. Identify the equipment or analogue process for each recording.
+
+> **Example:** “I will bring the original recipe and a digital family photograph on my USB. I will send the recipe scan to the instructor for transparency printing. Next class, I will film the projected recipe with my hand tracing the writing, record the photograph on a CRT screen, and record a first voice test from my narration draft.”
+
+Identify any missing materials, unfinished passages, or questions, and explain how you will address them before the recording session.
+
+**Expected depth:** Your submission must include a **defined recording plan and a first written narration draft**. Give enough detail for someone unfamiliar with your idea to understand what you plan to make and why. Explain your choices and preparation. Your ideas may change as you work, but each section must show a developed first attempt.
 
 </div>
 </details>
 
-**Length guideline:** Allow approximately **90–110 words of narration per minute of documentary**. For a 2–3 minute film, this is roughly **180–330 words**, leaving room for pauses, silence, and visual moments. Use this as a planning guide rather than a strict word count.
-
 **This is a work in progress.** Write an initial version of each section and mark any passages you still need to develop. You will revise the script during the following sessions.
 
-## <span class="step-label">Submission files</span>
+### <span class="step-label">Submission files</span>
 
-Submit your **completed Brainstorm template as a PDF** to the corresponding submission folder on **Avenue to Learn** after class.
+Submit your **completed Brainstorm as a PDF** to the corresponding submission folder on **Avenue to Learn** after class.
 
 | Required submission | Required filename |
 |---|---|
@@ -330,7 +334,7 @@ Your test recordings and photographs are working files to keep for reference.
 
 **The submission is due on Wednesday.** The folder remains open until the following **Tuesday at 11:59 PM**. Submit within this window to receive feedback and have the work considered in your **Creative Work** grade.
 
-## Prepare for Class Work II
+### Prepare for Class Work II
 
 Gather the personal archival materials and objects you plan to use in your documentary. Bring these materials and your completed Brainstorm draft to [**Class Work II**](P1-InClassWork-II.md), where you will develop the narrative and record project materials.
 
@@ -348,8 +352,6 @@ This session contributes to your midterm assessment. The instructor will assess 
 | **Artistic Development** | Explore different approaches, observe their effects, and use your findings to inform your documentary idea. |
 
 Missing preparation, required tests, or a completed submission will be reflected in the relevant rubric areas, subject to approved accommodations.
-
----
 
 
 
