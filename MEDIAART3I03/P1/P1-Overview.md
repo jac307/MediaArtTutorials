@@ -5,7 +5,7 @@
 *Individual project*
 
 <figure>
-  <img src="imgs/01.png" alt="Stills from autobiographical documentaries by previous students." style="width: 100%; height: auto;">
+  <img src="imgs/P1-Examples.jpg" alt="Stills from autobiographical documentaries by previous students." style="width: 100%; height: auto;">
   <figcaption>Examples of stills from previous students’ projects.</figcaption>
 </figure>
 
