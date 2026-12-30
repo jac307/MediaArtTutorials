@@ -180,21 +180,21 @@ Display images or videos from your USB using the classroom playback setup, then 
 
 ### Examples
 
-#### 1. Personal archives and screen texture — afrontaciones
-
-Use this example from *afrontaciones* to consider how a screen’s colour, texture, and reflections can change the way an archival image is experienced.
-
-![CRT screen example from afrontaciones by Jessica A. Rodríguez](imgs/JESSICA-RODRIGUEZ-3.jpg)
-
-> Source: Jessica A. Rodríguez, [*afrontaciones*](http://afrontaciones.com/){:target="_blank" rel="noopener noreferrer"}.
-
-#### 2. Re-recording television imagery — Wolf Vostell
+#### 1. Re-recording television imagery — Wolf Vostell
 
 Wolf Vostell’s *Sun in Your Head (Television Décollage)* (1963) uses television images filmed directly from the screen. The work shows how distortion and editing can transform existing imagery into a new moving-image composition.
 
 ![Still from Sun in Your Head by Wolf Vostell](imgs/WOLF-VOSTELL.jpg)
 
 > Source: [Wolf Vostell - SUN IN YOUR HEAD(1963)](https://www.youtube.com/watch?v=VJaMHGIw188){:target="_blank" rel="noopener noreferrer"}.
+
+#### 2. Personal archives and screen texture — afrontaciones
+
+Use this example from *afrontaciones* to consider how a screen’s colour, texture, and reflections can change the way an archival image is experienced.
+
+![CRT screen example from afrontaciones by Jessica A. Rodríguez](imgs/JESSICA-RODRIGUEZ-3.jpg)
+
+> Source: Jessica A. Rodríguez, [*afrontaciones*](http://afrontaciones.com/){:target="_blank" rel="noopener noreferrer"}.
 
 </div>
 </details>
@@ -262,15 +262,77 @@ In this self-testimony from *afrontaciones*, Jessica A. Rodríguez recorded her 
 
 Use your brainstorm notes and equipment tests to begin a **first draft of your documentary narration**.
 
-Complete the **Brainstorm and Narration Work-in-Progress template**:
+Create a **Brainstorm and Narration Work-in-Progress document** using the required headings below. Include your **name and working project title** at the beginning. No template is required.
 
-1. Identify your personal story, memory, or theme and the archival materials and analogue processes you plan to use.
-2. Draft a **beginning, middle, and ending**. Write in a voice and tone that feel natural when spoken.
-3. Read your draft aloud to check its pacing. You may mark pauses, silence, or moments when images and sound will carry the story.
+<details class="tutorial-section" id="p1-brainstorm-and-narration">
+  <summary>
+    <span class="section-title" role="heading" aria-level="3">Brainstorm and Narration — Required Content</span>
+    <span class="section-description">Develop your story, explain your material choices, and write a first narration draft.</span>
+  </summary>
+
+<div class="section-content" markdown="1">
+
+### 1. Story and focus
+
+Write a **developed paragraph** explaining:
+
+- The specific memory, experience, or theme your documentary will explore.
+- Why it matters to you and how it connects to your identity or social or cultural context.
+- What you want the audience to understand or experience.
+
+Choose a focus that can be explored within **2–3 minutes**. A topic such as “my family” needs a more specific memory, relationship, or experience to guide the film.
+
+### 2. Archival materials and analogue approach
+
+Identify the **specific photographs, recordings, letters, objects, or other materials** you plan to use. For each main material, explain:
+
+- What it is and how it connects to your story.
+- Whether you already have access to it or still need to gather it.
+- How you plan to record or transform it using the analogue equipment.
+- Why that process supports your idea, drawing on what you observed during your tests.
+
+> **Example:** “I will use a photograph of our kitchen and a handwritten recipe to explore how cooking connects me to my childhood home. During my scanner test, movement broke up the handwriting. I want to develop this effect to suggest the details of that place that I can no longer clearly remember.”
+
+### 3. First narration draft
+
+Write the **actual words you intend to say**, rather than a description of what you will talk about. Develop a first version of all three parts:
+
+- **Beginning:** Introduce the memory, situation, or question.
+- **Middle:** Develop it through specific details, experiences, or changes.
+- **Ending:** Bring this version of the story to a close through a reflection, image, or question.
+
+Add brief notes where images or sounds will carry the story, such as **[pause]**, **[show photograph]**, or **[sound without narration]**.
+
+Read your draft aloud to check its tone and pacing. Allow approximately **90–110 words of narration per minute of documentary**, or roughly **180–330 words for a 2–3 minute film**. This is a planning guide, not a strict word count; leave room for silence, sound, and visual moments.
+
+### 4. Questions and next steps
+
+Identify what still needs development and what you will do next. This might include finding a photograph, revising the ending, testing a recording approach, or asking the instructor a specific question.
+
+**Expected depth:** Give enough detail for someone unfamiliar with your idea to understand what you plan to make and why. Use specific examples and explain your choices. Your ideas may change, but this submission must show a developed first attempt at each section. Mark uncertainties and describe how you will work through them.
+
+</div>
+</details>
 
 **Length guideline:** Allow approximately **90–110 words of narration per minute of documentary**. For a 2–3 minute film, this is roughly **180–330 words**, leaving room for pauses, silence, and visual moments. Use this as a planning guide rather than a strict word count.
 
 **This is a work in progress.** Write an initial version of each section and mark any passages you still need to develop. You will revise the script during the following sessions.
+
+## <span class="step-label">Submission files</span>
+
+Submit your **completed Brainstorm template as a PDF** to the corresponding submission folder on **Avenue to Learn** after class.
+
+| Required submission | Required filename |
+|---|---|
+| Completed Brainstorm template — PDF | `Lastname-Name-Brainstorm.pdf` |
+
+Your test recordings and photographs are working files to keep for reference.
+
+**The submission is due on Wednesday.** The folder remains open until the following **Tuesday at 11:59 PM**. Submit within this window to receive feedback and have the work considered in your **Creative Work** grade.
+
+## Prepare for Class Work II
+
+Gather the personal archival materials and objects you plan to use in your documentary. Bring these materials and your completed Brainstorm draft to [**Class Work II**](P1-InClassWork-II.md), where you will develop the narrative and record project materials.
 
 ---
 
@@ -289,21 +351,7 @@ Missing preparation, required tests, or a completed submission will be reflected
 
 ---
 
-## <span class="step-label">Submission files</span>
 
-Submit your **completed Brainstorm template as a PDF** to the corresponding submission folder on **Avenue to Learn** after class.
-
-| Required submission | Required filename |
-|---|---|
-| Completed Brainstorm template — PDF | `Lastname-Name-Brainstorm.pdf` |
-
-Your test recordings and photographs are working files to keep for reference.
-
-**The submission is due on Wednesday.** The folder remains open until the following **Tuesday at 11:59 PM**. Submit within this window to receive feedback and have the work considered in your **Creative Work** grade.
-
-## Prepare for Class Work II
-
-Gather the personal archival materials and objects you plan to use in your documentary. Bring these materials and your completed Brainstorm draft to [**Class Work II**](P1-InClassWork-II.md), where you will develop the narrative and record project materials.
 
 ---
 
