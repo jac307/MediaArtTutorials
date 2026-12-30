@@ -129,8 +129,6 @@ In *Sand, or Peter and the Wolf*, Caroline Leaf created animation by manipulatin
 
 An **overhead projector** projects light through transparent materials, such as printed acetate sheets. Layer or move the sheets to change the projected image. Use your phone to record the projection on the wall.
 
-<img src="imgs/OVERHEAD-PROJECTOR.jpg" alt="Overhead projector for acetate sheets and transparencies." style="width: 50%; height: auto;">
-
 **Artist example — afrontaciones**
 
 Use this example from *afrontaciones* to consider how light, enlargement, layering, and hand movements can change the way an archival image is experienced.
@@ -166,17 +164,17 @@ CRT TVs
 
 <details class="tutorial-section" id="crt-tvs-and-monitors">
   <summary>
-    <span class="section-title" role="heading" aria-level="3">CRT TVs and monitors</span>
+    <span class="section-title" role="heading" aria-level="3">CRT TVs and Monitors</span>
     <span class="section-description">Explore how recording a television screen transforms your images.</span>
   </summary>
 
 <div class="section-content" markdown="1">
 
-<img src="imgs/CRTTVs.JPG" alt="CRT televisions and Sony video monitors available in class." style="width: 100%; height: auto;">
+<img src="imgs/CRTTVs.jpg" alt="Two Toshiba CRT televisions and two Sony Trinitron video monitors available in class." style="width: 100%; height: auto;">
 
 Display images or videos from your USB using the classroom playback setup, then record the screen with your phone. Test framing, focus, glare, and screen texture. Compare your recording with the original file to notice what the screen and camera add.
 
-**Tutorial:** [CRT TVs](tutorials/CRTTVs.md){:target="_blank"}
+**Tutorial:** [CRT TVs and Monitors](tutorials/CRTTVs.md){:target="_blank"}
 
 > **For your tests:** Consider what the screen changes in the meaning or atmosphere of your original image.
 
