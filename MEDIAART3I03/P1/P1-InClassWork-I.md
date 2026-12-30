@@ -2,7 +2,10 @@
 
 # P1 — In-Class Work I
 
-<img src="imgs/02.JPG" alt="Analogue media experimentation." style="width: 80%; height: auto;">
+<figure>
+  <img src="imgs/P1-WI.jpg" alt="Documentation of technological experimentation" style="width: 100%; height: auto;">
+  <figcaption>Documentation of this session from a previous class</figcaption>
+</figure>
 
 ## Analogue experimentation and brainstorming
 
