@@ -164,6 +164,43 @@ Hiraku Suzuki uses document cameras to capture his hands and drawings from above
 CRT TVs
 /////// -->
 
+<details class="tutorial-section" id="crt-tvs-and-monitors">
+  <summary>
+    <span class="section-title" role="heading" aria-level="3">CRT TVs and monitors</span>
+    <span class="section-description">Explore how recording a television screen transforms your images.</span>
+  </summary>
+
+<div class="section-content" markdown="1">
+
+<img src="imgs/CRTTVs.JPG" alt="CRT televisions and Sony video monitors available in class." style="width: 100%; height: auto;">
+
+Display images or videos from your USB using the classroom playback setup, then record the screen with your phone. Test framing, focus, glare, and screen texture. Compare your recording with the original file to notice what the screen and camera add.
+
+**Tutorial:** [CRT TVs](tutorials/CRTTVs.md){:target="_blank"}
+
+> **For your tests:** Consider what the screen changes in the meaning or atmosphere of your original image.
+
+### Examples
+
+#### 1. Personal archives and screen texture — afrontaciones
+
+Use this example from *afrontaciones* to consider how a screen’s colour, texture, and reflections can change the way an archival image is experienced.
+
+![CRT screen example from afrontaciones by Jessica A. Rodríguez](imgs/JESSICA-RODRIGUEZ-3.jpg)
+
+> Source: Jessica A. Rodríguez, [*afrontaciones*](http://afrontaciones.com/){:target="_blank" rel="noopener noreferrer"}.
+
+#### 2. Re-recording television imagery — Wolf Vostell
+
+Wolf Vostell’s *Sun in Your Head (Television Décollage)* (1963) uses television images filmed directly from the screen. The work shows how distortion and editing can transform existing imagery into a new moving-image composition.
+
+![Still from Sun in Your Head by Wolf Vostell](imgs/WOLF-VOSTELL.jpg)
+
+> Source: [Wolf Vostell - SUN IN YOUR HEAD(1963)](https://www.youtube.com/watch?v=VJaMHGIw188){:target="_blank" rel="noopener noreferrer"}.
+
+</div>
+</details>
+
 <!-- ///////
 Hand recorders
 /////// -->
@@ -171,16 +208,6 @@ Hand recorders
 
 
 <!-- 
-Explore how light passes through photographs, letters, or drawings. Use your phone to record surface details.
-
-<img src="imgs/03-2.JPG" alt="Light table station." style="width: 50%; height: auto;">
-
-### Station 3: CRT TVs
-
-Display images or videos from your USB on the CRT televisions and record the screen with your phone. Test framing, focus, glare, and screen texture.
-
-<img src="imgs/03-3.JPG" alt="CRT television station." style="width: 50%; height: auto;">
-
 ### Station 4: Hand recorders — Voice and sound
 
 Use the portable audio recorders to test voice, ambient sounds, or spoken notes.
