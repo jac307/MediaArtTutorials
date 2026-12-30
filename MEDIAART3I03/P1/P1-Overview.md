@@ -4,9 +4,11 @@
 
 *Individual project*
 
-<figure>
-  <img src="imgs/P1-Examples.jpg" alt="Stills from autobiographical documentaries by previous students." style="width: 100%; height: auto;">
-  <figcaption>Examples of stills from previous students’ projects.</figcaption>
+<figure style="width: 80%; margin: auto;">
+  <img src="imgs/P1-Examples.jpg" style="width: 100%; height: auto;" alt="Stills from autobiographical documentaries by previous students.">
+  <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
+    Stills from autobiographical documentaries by previous students.
+  </figcaption>
 </figure>
 
 Create a **2–3 minute autobiographical documentary** exploring a personal story, memory, or theme connected to your identity. Use **auto-ethnographic research** and **personal archival materials**, re-mediated through the analogue media technologies provided in class.

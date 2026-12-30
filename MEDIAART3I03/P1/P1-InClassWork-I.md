@@ -4,9 +4,11 @@
 
 # P1 — In-Class Work I
 
-<figure>
-  <img src="imgs/P1-WI.jpg" alt="Documentation of technological experimentation" style="width: 100%; height: auto;">
-  <figcaption>Documentation of this session from a previous class</figcaption>
+<figure style="width: 80%; margin: auto;">
+  <img src="imgs/P1-WI.jpg" style="width: 100%; height: auto;" alt="Documentation of technological experimentation">
+  <figcaption style="text-align: center; font-style: italic; margin-top: 0.5em;">
+    Documentation of this session from a previous class
+  </figcaption>
 </figure>
 
 ## Analogue experimentation and brainstorming
@@ -23,7 +25,7 @@ Choose materials you feel comfortable working with and arrive ready to use them.
 
 ---
 
-## Stage 1: Experiment with the equipment
+## <span class="step-label">Stage 1: Experiment with the equipment</span>
 
 *During class · Approximately 60 minutes*
 
@@ -35,6 +37,10 @@ Keep your test files for reference when developing your project.
 
 ## Available Technology
 
+<!-- ///////
+Scanners
+/////// -->
+
 <details class="tutorial-section" id="scanner-artistic-examples">
   <summary>
     <span class="section-title" role="heading" aria-level="3">Scanner</span>
@@ -43,24 +49,26 @@ Keep your test files for reference when developing your project.
 
 <div class="section-content" markdown="1">
 
-<img src="imgs/Scanners.jpg" alt="Scanners" style="width: 50%; height: auto;">
+<img src="imgs/Scanners.jpg" alt="Scanners" style="width: 100%; height: auto;">
 
 Scan photographs, letters, or objects. You can also move materials during scanning to explore distortion (see examples below).
 
-**Tutorial:** [Flatbed Scanners](tutorials/Scanners.md)
+**Tutorial:** [Flatbed Scanners](tutorials/Scanners.md){:target="_blank"}
 
 Available scanners to rent: 
 
 - Canon CanoScan LiDE220
 - Epson Perfection V39 II
 
----
+> **For your tests:** Decide what you want the scan to preserve, emphasize, or transform.
+
+### Examples
 
 #### 1. Objects and detail — Katinka Matson
 
 Katinka Matson uses a flatbed scanner to create images of flowers and other natural objects. Consider how placement, light, and surface detail can make a recognizable object the subject of an artwork.
 
-![Flower scan by Katinka Matson](imgs/KATINKA-MATSON-IMAGE.jpg)
+![Flower scan by Katinka Matson](imgs/KATINKA-MATSON.jpg)
 
 > Source: [Katinka Matson — Artist’s statement](https://www.katinkamatson.com/the-artist){:target="_blank" rel="noopener noreferrer"}.
 
@@ -80,20 +88,89 @@ Use these scans from *afrontaciones* to consider how physical materials can carr
 
 > Source: Jessica A. Rodríguez, [*afrontaciones*](http://afrontaciones.com/){:target="_blank" rel="noopener noreferrer"}.
 
+</div>
+</details>
+
+<!-- ///////
+Light and projection
+/////// -->
+
+<details class="tutorial-section" id="light-and-projection">
+  <summary>
+    <span class="section-title" role="heading" aria-level="3">Light and projection</span>
+    <span class="section-description">Explore backlighting, projected transparencies, and live camera images.</span>
+  </summary>
+
+<div class="section-content" markdown="1">
+
+<img src="imgs/Light&Projection.jpg" alt="Light table." style="width: 50%; height: auto;">
+
+There are three available technologies using ligh and projection: Light table (left), Overhead projector (centre), and Document camera (right).
+
+> **Printing transparencies:** To have your own images or documents printed on transparency sheets, you must send your file to the instructor.
+
 ---
 
-> **For your tests:** Decide what you want the scan to preserve, emphasize, or transform.
+#### 1. Light table
+
+Place photographs, letters, or drawings on the light table and observe how backlighting affects their appearance. Explore translucent materials and overlapping layers. Use your phone to record surface details and changes in the image.
+
+**Artist example — Caroline Leaf**
+
+In *Sand, or Peter and the Wolf*, Caroline Leaf created animation by manipulating sand on a backlit glass surface. Consider how the material’s density and the spaces between shapes control what the light reveals.
+
+![Example of Caroline Leaf’s sand animation](imgs/CAROLINE-LEAF.jpg)
+
+> Source: [Caroline Leaf — Artist discussion, Harvard Film Archive](https://harvardfilmarchive.org/programs/the-animated-art-of-caroline-leaf){:target="_blank" rel="noopener noreferrer"}.
+
+---
+
+#### 2. Overhead projector — Transparencies
+
+An **overhead projector** projects light through transparent materials, such as printed acetate sheets. Layer or move the sheets to change the projected image. Use your phone to record the projection on the wall.
+
+<img src="imgs/OVERHEAD-PROJECTOR.jpg" alt="Overhead projector for acetate sheets and transparencies." style="width: 50%; height: auto;">
+
+**Artist example — afrontaciones**
+
+Use this example from *afrontaciones* to consider how light, enlargement, layering, and hand movements can change the way an archival image is experienced.
+
+![Overhead projection example from afrontaciones by Jessica A. Rodríguez](imgs/JESSICA-RODRIGUEZ-2.jpg)
+
+> Source: Jessica A. Rodríguez, [*afrontaciones*](http://afrontaciones.com/){:target="_blank" rel="noopener noreferrer"}.
+
+---
+
+#### 3. Document camera — Live images
+
+A **document camera**, also called a **visualiser**, captures a live image of photographs, documents, drawings, or objects. A connected projector displays this image on the wall.
+
+Place your materials under the camera and experiment with framing, movement, and transitions between objects. Use your phone to record the projected result.
+
+**Artist example — Hiraku Suzuki**
+
+Hiraku Suzuki uses document cameras to capture his hands and drawings from above and project them live. His work shows how gestures and marks can become part of a moving image.
+
+![Live drawing and projection by Hiraku Suzuki](imgs/HIRAKU-SUZUKI.jpg)
+
+> Source: [Hiraku Suzuki and Daijiro Ohara — Interview about Drawing Orchestra, TOKION](https://www.tokion.jp/en/2021/04/28/drawing-orchestra/){:target="_blank" rel="noopener noreferrer"}.
+
+**For your tests:** Consider how light, framing, and movement change the meaning or atmosphere of your archival materials.
 
 </div>
 </details>
 
+<!-- ///////
+CRT TVs
+/////// -->
+
+<!-- ///////
+Hand recorders
+/////// -->
 
 
 
-
-
-### Station 2: Light table
-
+<!-- 
 Explore how light passes through photographs, letters, or drawings. Use your phone to record surface details.
 
 <img src="imgs/03-2.JPG" alt="Light table station." style="width: 50%; height: auto;">
@@ -108,15 +185,11 @@ Display images or videos from your USB on the CRT televisions and record the scr
 
 Use the portable audio recorders to test voice, ambient sounds, or spoken notes.
 
-<img src="imgs/03-4.JPG" alt="Portable audio recorder station." style="width: 50%; height: auto;">
-
-
-
-
+<img src="imgs/03-4.JPG" alt="Portable audio recorder station." style="width: 50%; height: auto;"> -->
 
 ---
 
-## Stage 2: Develop your documentary idea
+## <span class="step-label">Stage 2: Develop your documentary idea</span>
 
 *Start during class · Complete at home*
 
