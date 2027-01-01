@@ -40,13 +40,40 @@ The photograph shows **five types of equipment**. There are **two white KLIM uni
 
 ## Instructions
 
-<img src="../imgs/ComputerConverters.jpg" alt="HDMI-to-BNC converter, BNC video cable, and USB-to-DC power cable." style="width: 70%; height: auto;">
+<img src="../imgs/Audio-Recorders-2.jpg" alt="Cassette Recorders and Players with cables" style="width: 70%; height: auto;">
 
 ### Recording
 
+Use a **white KLIM, pink ByronStatics, or Coby recorder** for recording onto tape.
+
+1. Check that the unit has power. Insert a **blank or reusable cassette** of the correct format and close the compartment gently.
+2. Select **TAPE** mode if available. Release **PAUSE** and turn **VAS / voice activation OFF**, if present, for continuous recording.
+3. Place the recorder near your voice or sound source. Keep the built-in microphone uncovered and avoid handling the recorder while recording.
+4. Press **REC / RECORD (●)**. Some units engage **PLAY** automatically; others require **PLAY and RECORD together**. Check that the tape is moving.
+5. **Wait a few seconds**, then speak or make the sound you want to record.
+6. **Press STOP** when finished.
+
+Make a **short test recording** before a longer take. Listen back and adjust the recorder's distance from the sound source if needed.
+
+> **Recording overwrites existing audio.** Use only tapes you have permission to record over. If RECORD will not press down, check the cassette's recording-protection tabs; do not force the button.
 
 ### Playing Back
 
+1. Insert the recorded cassette and select **TAPE** mode if available.
+2. Use the built-in speaker, connect headphones, or connect external speakers. For the **Realistic player**, follow the connection instructions below.
+3. Press **REW / REWIND** to return to the recording's starting point, then press **STOP**.
+4. Press **PLAY (▶)**. Start with a low volume and increase it gradually.
+5. Use **REWIND** or **FAST FORWARD** to find another section, pressing **STOP** before changing modes. Always stop the tape before opening the compartment.
+
+**Connecting the Cassette Player to speakers**
+
+The supplied cable has **RCA audio connectors**: **white carries the left channel (L)** and **red carries the right channel (R)**.
+
+Connect the player's audio output to the matching **AUDIO IN, LINE IN, or AUX IN** connections on **powered speakers or an amplifier**. If the speaker has a **3.5 mm AUX input**, use a compatible **RCA-to-3.5 mm stereo adapter**.
+
+Turn on the speakers or amplifier, select the connected input if necessary, and start with the volume low.
+
+> **Microcassette playback:** If the Coby has a tape-speed selector, use the same speed setting for playback that you used when recording.
 
 
 
